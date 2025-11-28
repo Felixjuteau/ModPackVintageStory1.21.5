@@ -1,0 +1,153 @@
+{
+	"code": "creature",
+	"class": "ItemCreature",
+	"maxstacksize": 64,
+	"variantgroups": [
+		{
+			"code": "type",
+			"states": [
+				"elephantidae-carcass",
+				"elephantidae-adult-female-elephasmaximus","elephantidae-adult-male-elephasmaximus","elephantidae-baby-female-elephasmaximus", "elephantidae-baby-male-elephasmaximus",
+				"elephantidae-adult-female-elephasmaximusborneensis","elephantidae-adult-male-elephasmaximusborneensis","elephantidae-baby-female-elephasmaximusborneensis", "elephantidae-baby-male-elephasmaximusborneensis",
+				"elephantidae-adult-female-loxodontaafricana","elephantidae-adult-male-loxodontaafricana","elephantidae-baby-female-loxodontaafricana", "elephantidae-baby-male-loxodontaafricana",
+				"elephantidae-adult-female-loxodontacyclotis","elephantidae-adult-male-loxodontacyclotis","elephantidae-baby-female-loxodontacyclotis", "elephantidae-baby-male-loxodontacyclotis",
+				"elephantidae-adult-female-mammuthuscolumbi","elephantidae-adult-male-mammuthuscolumbi","elephantidae-baby-female-mammuthuscolumbi", "elephantidae-baby-male-mammuthuscolumbi",
+				"elephantidae-adult-female-mammuthusexilis","elephantidae-adult-male-mammuthusexilis","elephantidae-baby-female-mammuthusexilis", "elephantidae-baby-male-mammuthusexilis",
+				"elephantidae-adult-female-mammuthusprimigenius","elephantidae-adult-male-mammuthusprimigenius","elephantidae-baby-female-mammuthusprimigenius", "elephantidae-baby-male-mammuthusprimigenius",
+				"elephantidae-adult-female-palaeoloxodoncypriotes","elephantidae-adult-male-palaeoloxodoncypriotes","elephantidae-baby-female-palaeoloxodoncypriotes", "elephantidae-baby-male-palaeoloxodoncypriotes"
+
+			]
+		}
+		
+		],
+
+	"shapeByType": {
+		"*-carcass": {
+			"base": "game:block/bone/carcass/large"
+		},
+		"*-adult-male-elephasmaximus": {"base": "entity/land/elephantidae/elephasmaximus/adult"},
+		"*-adult-female-elephasmaximus": {"base": "entity/land/elephantidae/elephasmaximus/adult"},
+		"*-baby-female-elephasmaximus": {"base": "entity/land/elephantidae/elephasmaximusborneensis/baby"},
+		"*-baby-male-elephasmaximus": {"base": "entity/land/elephantidae/elephasmaximusborneensis/baby"},
+
+		"*-adult-male-elephasmaximusborneensis": {"base": "entity/land/elephantidae/elephasmaximusborneensis/adult"},
+		"*-adult-female-elephasmaximusborneensis": {"base": "entity/land/elephantidae/elephasmaximusborneensis/adult"},
+		"*-baby-female-elephasmaximusborneensis": {"base": "entity/land/elephantidae/elephasmaximusborneensis/baby"},
+		"*-baby-male-elephasmaximusborneensis": {"base": "entity/land/elephantidae/elephasmaximusborneensis/baby"},
+
+		"*-adult-male-loxodontaafricana": {"base": "entity/land/elephantidae/loxodontaafricana/adult"},
+		"*-adult-female-loxodontaafricana": {"base": "entity/land/elephantidae/loxodontaafricana/adult"},
+		"*-baby-female-loxodontaafricana": {"base": "entity/land/elephantidae/loxodontacyclotis/baby"},
+		"*-baby-male-loxodontaafricana": {"base": "entity/land/elephantidae/loxodontacyclotis/baby"},
+
+		"*-adult-male-loxodontacyclotis": {"base": "entity/land/elephantidae/loxodontacyclotis/adult"},
+		"*-adult-female-loxodontacyclotis": {"base": "entity/land/elephantidae/loxodontacyclotis/adult"},
+		"*-baby-female-loxodontacyclotis": {"base": "entity/land/elephantidae/loxodontacyclotis/baby"},
+		"*-baby-male-loxodontacyclotis": {"base": "entity/land/elephantidae/loxodontacyclotis/baby"},
+
+		"*-adult-male-mammuthuscolumbi": {"base": "entity/land/elephantidae/mammuthuscolumbi/adult"},
+		"*-adult-female-mammuthuscolumbi": {"base": "entity/land/elephantidae/mammuthuscolumbi/adult"},
+		"*-baby-female-mammuthuscolumbi": {"base": "entity/land/elephantidae/mammuthuscolumbi/baby"},
+		"*-baby-male-mammuthuscolumbi": {"base": "entity/land/elephantidae/mammuthuscolumbi/baby"},
+
+		"*-adult-male-mammuthusexilis": {"base": "entity/land/elephantidae/mammuthusexilis/adult"},
+		"*-adult-female-mammuthusexilis": {"base": "entity/land/elephantidae/mammuthusexilis/adult"},
+		"*-baby-female-mammuthusexilis": {"base": "entity/land/elephantidae/mammuthusexilis/baby"},
+		"*-baby-male-mammuthusexilis": {"base": "entity/land/elephantidae/mammuthusexilis/baby"},
+
+		"*-adult-male-mammuthusprimigenius": {"base": "entity/land/elephantidae/mammuthusprimigenius/adult"},
+		"*-adult-female-mammuthusprimigenius": {"base": "entity/land/elephantidae/mammuthusprimigenius/adult"},
+		"*-baby-female-mammuthusprimigenius": {"base": "entity/land/elephantidae/mammuthusprimigenius/baby"},
+		"*-baby-male-mammuthusprimigenius": {"base": "entity/land/elephantidae/mammuthusprimigenius/baby"},
+
+		"*-adult-male-palaeoloxodoncypriotes": {"base": "entity/land/elephantidae/palaeoloxodoncypriotes/adult"},
+		"*-adult-female-palaeoloxodoncypriotes": {"base": "entity/land/elephantidae/palaeoloxodoncypriotes/adult"},
+		"*-baby-female-palaeoloxodoncypriotes": {"base": "entity/land/elephantidae/palaeoloxodoncypriotes/baby"},
+		"*-baby-male-palaeoloxodoncypriotes": {"base": "entity/land/elephantidae/palaeoloxodoncypriotes/baby"}
+	},
+	"texturesByType": {
+		"*-carcass": {
+			"skin": { "base": "game:block/creature/bone" }
+		},
+		"*adult-male-elephasmaximus": {"skin": { "base": "entity/elephantidae/elephasmaximus-adult" }},
+		"*adult-female-elephasmaximus": {"skin": { "base": "entity/elephantidae/elephasmaximus-adult" }},
+		"*-baby-female-elephasmaximus": {"skin": { "base": "entity/elephantidae/elephasmaximusborneensis-baby" }},
+		"*-baby-male-elephasmaximus": {"skin": { "base": "entity/elephantidae/elephasmaximusborneensis-baby" }},
+
+		"*adult-male-elephasmaximusborneensis": {"skin": { "base": "entity/elephantidae/elephasmaximusborneensis-adult" }},
+		"*adult-female-elephasmaximusborneensis": {"skin": { "base": "entity/elephantidae/elephasmaximusborneensis-adult" }},
+		"*-baby-female-elephasmaximusborneensis": {"skin": { "base": "entity/elephantidae/elephasmaximusborneensis-baby" }},
+		"*-baby-male-elephasmaximusborneensis": {"skin": { "base": "entity/elephantidae/elephasmaximusborneensis-baby" }},
+		
+		"*adult-male-loxodontaafricana": {"skin": { "base": "entity/elephantidae/loxodontaafricana-adult" }},
+		"*adult-female-loxodontaafricana": {"skin": { "base": "entity/elephantidae/loxodontaafricana-adult" }}, 
+		"*-baby-female-loxodontaafricana": {"skin": { "base": "entity/elephantidae/loxodontacyclotis-baby" }},
+		"*-baby-male-loxodontaafricana": {"skin": { "base": "entity/elephantidae/loxodontacyclotis-baby" }},
+		
+		"*adult-male-loxodontacyclotis": {"skin": { "base": "entity/elephantidae/loxodontacyclotis-adult" }},
+		"*adult-female-loxodontacyclotis": {"skin": { "base": "entity/elephantidae/loxodontacyclotis-adult" }}, 
+		"*-baby-female-loxodontacyclotis": {"skin": { "base": "entity/elephantidae/loxodontacyclotis-baby" }},
+		"*-baby-male-loxodontacyclotis": {"skin": { "base": "entity/elephantidae/loxodontacyclotis-baby" }},
+
+		"*adult-male-mammuthuscolumbi": {"skin": { "base": "entity/elephantidae/mammuthuscolumbi-adult" }},
+		"*adult-female-mammuthuscolumbi": {"skin": { "base": "entity/elephantidae/mammuthuscolumbi-adult" }}, 
+		"*-baby-female-mammuthuscolumbi": {"skin": { "base": "entity/elephantidae/mammuthuscolumbi-baby" }},
+		"*-baby-male-mammuthuscolumbi": {"skin": { "base": "entity/elephantidae/mammuthuscolumbi-baby" }},
+
+		"*adult-male-mammuthusexilis": {"skin": { "base": "entity/elephantidae/mammuthusexilis-adult" }},
+		"*adult-female-mammuthusexilis": {"skin": { "base": "entity/elephantidae/mammuthusexilis-adult" }}, 
+		"*-baby-female-mammuthusexilis": {"skin": { "base": "entity/elephantidae/mammuthusexilis-baby" }},
+		"*-baby-male-mammuthusexilis": {"skin": { "base": "entity/elephantidae/mammuthusexilis-baby" }},
+
+		"*adult-male-mammuthusprimigenius": {"skin": { "base": "entity/elephantidae/mammuthusprimigenius-adult" }},
+		"*adult-female-mammuthusprimigenius": {"skin": { "base": "entity/elephantidae/mammuthusprimigenius-adult" }}, 
+		"*-baby-female-mammuthusprimigenius": {"skin": { "base": "entity/elephantidae/mammuthusprimigenius-baby" }},
+		"*-baby-male-mammuthusprimigenius": {"skin": { "base": "entity/elephantidae/mammuthusprimigenius-baby" }},
+
+		"*adult-male-palaeoloxodoncypriotes": {"skin": { "base": "entity/elephantidae/palaeoloxodoncypriotes-adult" }},
+		"*adult-female-palaeoloxodoncypriotes": {"skin": { "base": "entity/elephantidae/palaeoloxodoncypriotes-adult" }}, 
+		"*-baby-female-palaeoloxodoncypriotes": {"skin": { "base": "entity/elephantidae/palaeoloxodoncypriotes-baby" }},
+		"*-baby-male-palaeoloxodoncypriotes": {"skin": { "base": "entity/elephantidae/palaeoloxodoncypriotes-baby" }}
+	},
+	
+	
+	
+	
+	"creativeinventory": { "general": ["*"], "items": ["*"], "creatures": ["*-elephantidae-*"] },
+	"materialDensity": 600,
+	"guiTransformByType": {
+
+		
+		"creature-elephantidae-*": {
+			"rotate": true,
+			"translation": { "x": 3, "y": 0, "z": 0 },
+			"rotation": { "x": -11, "y": -52, "z": -180 },
+			"origin": { "x": 0.5, "y": 0.5, "z": 0.5 },
+			"scale": 0.75
+		}				
+	},
+	
+	"tpHandTransformByType": {
+		"creature-elephantidae-*": {
+			"translation": { "x": -0.9, "y": -0.9, "z": -0.7 },
+			"rotation": { "x": -180, "y": 0, "z": -156 },
+			"scale": 0.45
+		}		
+	},
+	
+	"fpHandTransformByType": {
+		"creature-elephantidae-*": {
+			"translation": { "x": 0.2, "y": 0, "z": 0 },
+			"rotation": { "x": -8, "y": -63, "z": -7 }
+		}
+	}}
+	
+
+	
+	
+	
+	
+
+
+
+

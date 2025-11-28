@@ -1,0 +1,4 @@
+[
+{"ingredientPattern": "LK","ingredients": {"K": { "type": "item", "code": "game:sewingkit" },"L": { "type": "item", "code": "game:hoovedwearables-blanket-*", "name": "type", "quantity": 2 }},"width": 2,"height": 1,"output": { "type": "item", "code": "elephant-blanket-{type}", "quantity": 1  }}
+
+]

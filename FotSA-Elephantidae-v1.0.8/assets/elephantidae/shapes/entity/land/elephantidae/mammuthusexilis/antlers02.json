@@ -1,0 +1,230 @@
+{
+	"editor": {
+		"backDropShape": "entity/land/elephantidae/mammuthusexilis/adult",
+		"collapsedPaths": "Root/Hip",
+		"allAngles": true,
+		"entityTextureMode": true
+	},
+	"textureWidth": 140,
+	"textureHeight": 132,
+	"textureSizes": {
+		"skin": [140,132]
+	},
+	"textures": {
+		"skin": "entity/elephantidae/mammuthusexilis-adult"
+	},
+	"elements": [
+		{
+			"name": "Tusk base",
+			"stepParentName": "Head",
+			"from": [ -1.0, 2.5, 2.6 ],
+			"to": [ -1.0, 2.5, 2.6 ],
+			"uv": [ 3.5, 2.5 ],
+			"rotationOrigin": [ 0.0, 2.5, 2.6 ],
+			"rotationZ": 10.0,
+			"faces": {
+			},
+			"children": [
+				{
+					"name": "R Tusk Socket",
+					"from": [ -4.0, -2.5, -1.9 ],
+					"to": [ 2.0, -0.5, 0.1 ],
+					"unwrapMode": 5,
+					"unwrapRotation": 1,
+					"uv": [ 107.5, 76.5 ],
+					"rotationOrigin": [ 2.0, -2.5, -1.9 ],
+					"rotationY": -20.0,
+					"faces": {
+						"north": { "texture": "#skin", "uv": [ 107.5, 78.5, 109.5, 84.5 ], "rotation": 270 },
+						"east": { "texture": "#skin", "uv": [ 109.5, 76.5, 111.5, 78.5 ], "rotation": 180 },
+						"south": { "texture": "#skin", "uv": [ 111.5, 78.5, 113.5, 84.5 ], "rotation": 90 },
+						"west": { "texture": "#skin", "uv": [ 109.5, 84.5, 111.5, 86.5 ] },
+						"up": { "texture": "#skin", "uv": [ 109.5, 78.5, 111.5, 84.5 ], "rotation": 90 },
+						"down": { "texture": "#skin", "uv": [ 113.5, 78.5, 115.5, 84.5 ], "rotation": 270 }
+					},
+					"children": [
+						{
+							"name": "R Tusk 1",
+							"from": [ -0.6, 0.3, 0.3 ],
+							"to": [ 4.4, 1.7, 1.7 ],
+							"unwrapMode": 5,
+							"unwrapRotation": 1,
+							"uv": [ 107.5, 94.0 ],
+							"rotationOrigin": [ 2.4, 1.0, 1.0 ],
+							"faces": {
+								"north": { "texture": "#skin", "uv": [ 107.5, 95.0, 108.5, 100.0 ], "rotation": 270 },
+								"east": { "texture": "#skin", "uv": [ 108.5, 94.0, 109.5, 95.0 ], "rotation": 180 },
+								"south": { "texture": "#skin", "uv": [ 109.5, 95.0, 110.5, 100.0 ], "rotation": 90 },
+								"west": { "texture": "#skin", "uv": [ 108.5, 100.0, 109.5, 101.0 ] },
+								"up": { "texture": "#skin", "uv": [ 108.5, 95.0, 109.5, 100.0 ], "rotation": 90 },
+								"down": { "texture": "#skin", "uv": [ 110.5, 95.0, 111.5, 100.0 ], "rotation": 270 }
+							},
+							"children": [
+								{
+									"name": "R Tusk 2",
+									"from": [ -1.6, 0.1, 0.2 ],
+									"to": [ 0.4, 1.1, 1.2 ],
+									"unwrapMode": 5,
+									"unwrapRotation": 1,
+									"uv": [ 109.5, 118.0 ],
+									"rotationOrigin": [ 0.4, 0.7, 0.7 ],
+									"rotationY": 4.0,
+									"rotationZ": -4.0,
+									"faces": {
+										"north": { "texture": "#skin", "uv": [ 109.5, 119.0, 110.5, 121.0 ], "rotation": 270 },
+										"east": { "texture": "#skin", "uv": [ 110.5, 118.0, 111.5, 119.0 ], "rotation": 180 },
+										"south": { "texture": "#skin", "uv": [ 111.5, 119.0, 112.5, 121.0 ], "rotation": 90 },
+										"west": { "texture": "#skin", "uv": [ 110.5, 121.0, 111.5, 122.0 ] },
+										"up": { "texture": "#skin", "uv": [ 110.5, 119.0, 111.5, 121.0 ], "rotation": 90 },
+										"down": { "texture": "#skin", "uv": [ 112.5, 119.0, 113.5, 121.0 ], "rotation": 270 }
+									},
+									"children": [
+										{
+											"name": "R Tusk 3",
+											"from": [ -0.6, 0.0, 0.1 ],
+											"to": [ 0.4, 0.8, 0.9 ],
+											"unwrapMode": 5,
+											"unwrapRotation": 1,
+											"uv": [ 111.0, 121.5 ],
+											"rotationOrigin": [ 0.4, 0.4, 0.5 ],
+											"rotationY": 4.0,
+											"rotationZ": -8.0,
+											"faces": {
+												"north": { "texture": "#skin", "uv": [ 111.0, 122.0, 111.5, 123.0 ], "rotation": 270 },
+												"east": { "texture": "#skin", "uv": [ 111.5, 121.5, 112.0, 122.0 ], "rotation": 180 },
+												"south": { "texture": "#skin", "uv": [ 112.0, 122.0, 112.5, 123.0 ], "rotation": 90 },
+												"west": { "texture": "#skin", "uv": [ 111.5, 123.0, 112.0, 123.5 ] },
+												"up": { "texture": "#skin", "uv": [ 111.5, 122.0, 112.0, 123.0 ], "rotation": 90 },
+												"down": { "texture": "#skin", "uv": [ 112.5, 122.0, 113.0, 123.0 ], "rotation": 270 }
+											},
+											"children": [
+												{
+													"name": "R Tusk 4",
+													"from": [ -0.6, 0.0, 0.1 ],
+													"to": [ 0.4, 0.6, 0.7 ],
+													"unwrapMode": 5,
+													"unwrapRotation": 1,
+													"uv": [ 111.5, 123.5 ],
+													"rotationOrigin": [ 0.4, 0.3, 0.4 ],
+													"rotationY": 4.0,
+													"rotationZ": -12.0,
+													"faces": {
+														"north": { "texture": "#skin", "uv": [ 111.5, 124.0, 112.0, 125.0 ], "rotation": 270 },
+														"east": { "texture": "#skin", "uv": [ 112.0, 123.5, 112.5, 124.0 ], "rotation": 180 },
+														"south": { "texture": "#skin", "uv": [ 112.5, 124.0, 113.0, 125.0 ], "rotation": 90 },
+														"west": { "texture": "#skin", "uv": [ 112.0, 125.0, 112.5, 125.5 ] },
+														"up": { "texture": "#skin", "uv": [ 112.0, 124.0, 112.5, 125.0 ], "rotation": 90 },
+														"down": { "texture": "#skin", "uv": [ 113.0, 124.0, 113.5, 125.0 ], "rotation": 270 }
+													}
+												}
+											]
+										}
+									]
+								}
+							]
+						}
+					]
+				},
+				{
+					"name": "L Tusk Socket",
+					"from": [ -4.0, -2.5, -0.2 ],
+					"to": [ 2.0, -0.5, 1.8 ],
+					"unwrapMode": 5,
+					"unwrapRotation": 1,
+					"uv": [ 106.0, 63.5 ],
+					"rotationOrigin": [ 2.0, -1.5, 1.8 ],
+					"rotationY": 20.0,
+					"faces": {
+						"north": { "texture": "#skin", "uv": [ 106.0, 65.5, 108.0, 71.5 ], "rotation": 270 },
+						"east": { "texture": "#skin", "uv": [ 108.0, 63.5, 110.0, 65.5 ], "rotation": 180 },
+						"south": { "texture": "#skin", "uv": [ 110.0, 65.5, 112.0, 71.5 ], "rotation": 90 },
+						"west": { "texture": "#skin", "uv": [ 108.0, 71.5, 110.0, 73.5 ], "windMode": [-1,-1,-1,-1] },
+						"up": { "texture": "#skin", "uv": [ 108.0, 65.5, 110.0, 71.5 ], "rotation": 90 },
+						"down": { "texture": "#skin", "uv": [ 112.0, 65.5, 114.0, 71.5 ], "rotation": 270 }
+					},
+					"children": [
+						{
+							"name": "L Tusk 1",
+							"from": [ -0.6, 0.3, 0.3 ],
+							"to": [ 4.4, 1.7, 1.7 ],
+							"unwrapMode": 5,
+							"unwrapRotation": 1,
+							"uv": [ 115.5, 94.0 ],
+							"rotationOrigin": [ 2.4, 1.0, 1.0 ],
+							"faces": {
+								"north": { "texture": "#skin", "uv": [ 115.5, 95.0, 116.5, 100.0 ], "rotation": 270 },
+								"east": { "texture": "#skin", "uv": [ 116.5, 94.0, 117.5, 95.0 ], "rotation": 180 },
+								"south": { "texture": "#skin", "uv": [ 117.5, 95.0, 118.5, 100.0 ], "rotation": 90 },
+								"west": { "texture": "#skin", "uv": [ 116.5, 100.0, 117.5, 101.0 ] },
+								"up": { "texture": "#skin", "uv": [ 116.5, 95.0, 117.5, 100.0 ], "rotation": 90 },
+								"down": { "texture": "#skin", "uv": [ 118.5, 95.0, 119.5, 100.0 ], "rotation": 270 }
+							},
+							"children": [
+								{
+									"name": "L Tusk 2",
+									"from": [ -1.6, 0.1, 0.2 ],
+									"to": [ 0.4, 1.1, 1.2 ],
+									"unwrapMode": 5,
+									"unwrapRotation": 1,
+									"uv": [ 114.0, 118.0 ],
+									"rotationOrigin": [ 0.4, 0.7, 0.7 ],
+									"rotationY": -4.0,
+									"rotationZ": -4.0,
+									"faces": {
+										"north": { "texture": "#skin", "uv": [ 114.0, 119.0, 115.0, 121.0 ], "rotation": 270 },
+										"east": { "texture": "#skin", "uv": [ 115.0, 118.0, 116.0, 119.0 ], "rotation": 180 },
+										"south": { "texture": "#skin", "uv": [ 116.0, 119.0, 117.0, 121.0 ], "rotation": 90 },
+										"west": { "texture": "#skin", "uv": [ 115.0, 121.0, 116.0, 122.0 ] },
+										"up": { "texture": "#skin", "uv": [ 115.0, 119.0, 116.0, 121.0 ], "rotation": 90 },
+										"down": { "texture": "#skin", "uv": [ 117.0, 119.0, 118.0, 121.0 ], "rotation": 270 }
+									},
+									"children": [
+										{
+											"name": "L Tusk 3",
+											"from": [ -0.6, 0.0, 0.1 ],
+											"to": [ 0.4, 0.8, 0.9 ],
+											"unwrapMode": 5,
+											"unwrapRotation": 1,
+											"uv": [ 115.5, 121.5 ],
+											"rotationOrigin": [ 0.4, 0.4, 0.5 ],
+											"rotationY": -4.0,
+											"rotationZ": -8.0,
+											"faces": {
+												"north": { "texture": "#skin", "uv": [ 115.5, 122.0, 116.0, 123.0 ], "rotation": 270 },
+												"east": { "texture": "#skin", "uv": [ 116.0, 121.5, 116.5, 122.0 ], "rotation": 180 },
+												"south": { "texture": "#skin", "uv": [ 116.5, 122.0, 117.0, 123.0 ], "rotation": 90 },
+												"west": { "texture": "#skin", "uv": [ 116.0, 123.0, 116.5, 123.5 ] },
+												"up": { "texture": "#skin", "uv": [ 116.0, 122.0, 116.5, 123.0 ], "rotation": 90 },
+												"down": { "texture": "#skin", "uv": [ 117.0, 122.0, 117.5, 123.0 ], "rotation": 270 }
+											},
+											"children": [
+												{
+													"name": "L Tusk 4",
+													"from": [ -0.6, 0.0, 0.1 ],
+													"to": [ 0.4, 0.6, 0.7 ],
+													"unwrapMode": 5,
+													"unwrapRotation": 1,
+													"uv": [ 115.5, 123.5 ],
+													"rotationOrigin": [ 0.4, 0.3, 0.4 ],
+													"rotationY": -4.0,
+													"rotationZ": -12.0,
+													"faces": {
+														"north": { "texture": "#skin", "uv": [ 115.5, 124.0, 116.0, 125.0 ], "rotation": 270 },
+														"east": { "texture": "#skin", "uv": [ 116.0, 123.5, 116.5, 124.0 ], "rotation": 180 },
+														"south": { "texture": "#skin", "uv": [ 116.5, 124.0, 117.0, 125.0 ], "rotation": 90 },
+														"west": { "texture": "#skin", "uv": [ 116.0, 125.0, 116.5, 125.5 ] },
+														"up": { "texture": "#skin", "uv": [ 116.0, 124.0, 116.5, 125.0 ], "rotation": 90 },
+														"down": { "texture": "#skin", "uv": [ 117.0, 124.0, 117.5, 125.0 ], "rotation": 270 }
+													}
+												}
+											]
+										}
+									]
+								}
+							]
+						}
+					]
+				}
+			]
+		}
+	]}

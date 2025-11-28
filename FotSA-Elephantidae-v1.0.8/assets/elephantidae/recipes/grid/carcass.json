@@ -1,0 +1,3 @@
+[
+  {"name": "Elephant Carcass", "ingredientPattern": "ABC","ingredients": {"A": { "type": "item", "code": "elephantidae:pelt-*", "quantity": "1" },"B": { "type": "item", "code": "game:bone", "quantity": "16" },"C": { "type": "item", "code": "game:redmeat-raw", "quantity": "16" }},"width": 3,"height": 1,"output": { "type": "item", "code": "elephantidae:creature-elephantidae-carcass", "quantity": 1  }},
+]

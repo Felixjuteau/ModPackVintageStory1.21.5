@@ -1,0 +1,101 @@
+{
+  "code": "taxidermy",
+	"maxstacksize": 4,
+		"behaviors": [
+		{ "name": "GroundStorable", "properties": { "layout": "SingleCenter"}}
+	],
+  "variantgroups": [
+    {"code": "type","states": [ "baby","female","male" ]},
+    {"code": "species","states": [ "tragelaphuseurycerus"]},
+    {"code": "size","states": [ "00","01", "02", "03", "04", "05", "06", "07", "08", "09"]}
+  ],
+	"allowedVariants": [
+		"*-male-tragelaphuseurycerus-01","*-male-tragelaphuseurycerus-02","*-male-tragelaphuseurycerus-03","*-male-tragelaphuseurycerus-04","*-male-tragelaphuseurycerus-05","*-male-tragelaphuseurycerus-06",
+		"*-female-tragelaphuseurycerus-01","*-female-tragelaphuseurycerus-02","*-female-tragelaphuseurycerus-03","*-female-tragelaphuseurycerus-04","*-female-tragelaphuseurycerus-05",
+		"*-00"
+	],
+  "attributes": {
+    "handbook": {
+      "groupBy": [ "taxidermy-*" ]
+    },
+		"displaycaseable": false, 
+		"shelvable": false,
+		"groundStorageTransformByType": {
+			"*-male-tragelaphuseurycerus-*": {"rotation": { "x": 0, "y": 90, "z": 0 },"origin": { "x": 0.5, "y": 0.0, "z": 0.5 },"scale": 1.05},"*-female-tragelaphuseurycerus-*": {"rotation": { "x": 0, "y": 90, "z": 0 },"origin": { "x": 0.5, "y": 0.0, "z": 0.5 },"scale": 0.95},
+			"*": {"rotation": { "x": 0, "y": 90, "z": 0 },"origin": { "x": 0.5, "y": 0.0, "z": 0.5 },"scale": 1}
+	}
+  },
+  "shapebytype": {
+    "*-baby-*": {"base": "item/bovinae/{species}/taxidermy-baby-00"},
+    "*-male-*": {"base": "item/bovinae/{species}/taxidermy-male-{size}"},
+    "*-female-*": {"base": "item/bovinae/{species}/taxidermy-male-{size}"},
+    "*": {
+      "base": "item/{tribe}/taxidermy-{species}-{type}"
+    }
+  },
+  "creativeinventory": {"general": [ "*" ], "decorative": [ "*" ]
+  },
+  "texturesByType": {
+    "*-baby-*": {"skin": {"base": "entity/bovinae/{species}-baby"}},
+    "*-female-*": {"skin": {"base": "entity/bovinae/{species}-female"}},
+    "*-male-*": {"skin": {"base": "entity/bovinae/{species}-male"}}
+  },
+  "combustibleProps": {
+    "burnTemperature": 400,
+    "burnDuration": 10
+  },
+  "sounds": {
+    "place": "game:block/cloth",
+    "walk": "game:walk/cloth"
+  },
+	"guiTransformByType": {
+		
+		"*-male-*": {
+			"rotate": true,
+			"translation": { "x": 0, "y": 0, "z": 0 },
+			"rotation": {"x": 0,"y": -60,"z": 180},
+			"origin": { "x": 0.5, "y": 1.1, "z": 0.5 },
+			"scale": 0.75
+		},
+		"*-female-*": {
+			"rotate": true,
+			"translation": { "x": 0, "y": 0, "z": 0 },
+			"rotation": {"x": 0,"y": -60,"z": 180},
+			"origin": { "x": 0.5, "y": 1, "z": 0.5 },
+			"scale": 0.8
+		},
+		"*-baby-*": {
+			"rotate": true,
+			"translation": { "x": 0, "y": 0, "z": 0 },
+			"rotation": {"x": 0,"y": -60,"z": 180},
+			"origin": { "x": 0.5, "y": 0.5, "z": 0.5 },
+			"scale": 1.5
+		},
+		"*": {
+			"rotate": true,
+			"translation": { "x": 0, "y": 0, "z": 0 },
+			"rotation": {"x": 0,"y": -60,"z": 180},
+			"origin": { "x": 0.5, "y": 0, "z": 0.5 },
+			"scale": 2.0
+		}			
+	},
+  "groundTransform": {
+    "translation": {"x": 0.5,"y": 0,"z": 0},
+    "rotation": {"x": 0,"y": 135,"z": 0},
+    "origin": {"x": 0.5,"y": -0.02,"z": 0.5},
+    "scale": 0.5
+  },
+  "tpHandTransform": {
+    "translation": {"x": -1,"y": -0.8,"z": -1},
+    "rotation": {"x": -46,"y": 300,"z": -2},
+    "origin": {"x": 0.5,"y": 1,"z": 0.5},
+    "scale": 0.5
+  },
+  "fpHandTransform": {
+		"translation": { "x": 0.4, "y": 0, "z": 0 },
+		"rotation": { "x": -8, "y": -63, "z": -7 },
+    "origin": {"x": 0.5,"y": 0.1,"z": 0.5},
+    "scale": 0.5
+  },
+  "materialDensity": 200
+}

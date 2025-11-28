@@ -1,0 +1,2 @@
+[{"name": "Bovine Carcass", "ingredientPattern": "ABC","ingredients": {"A": { "type": "item", "code": "bovinae:pelt-*", "quantity": "1" },"B": { "type": "item", "code": "game:bone", "quantity": "4" },"C": { "type": "item", "code": "game:redmeat-raw", "quantity": "4" }},"width": 3,"height": 1,"output": { "type": "item", "code": "bovinae:creature-bovinae-carcass", "quantity": 1  }},
+]

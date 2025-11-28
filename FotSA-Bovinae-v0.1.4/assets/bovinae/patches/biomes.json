@@ -1,0 +1,47 @@
+[
+  {
+    "file": "bovinae:entities/land/bovinae-carcass.json",
+    "op": "addmerge",
+    "path": "/attributesByType",
+    "side": "Server",
+    "value": {
+      "*": {
+        "biorealm": [
+         "pacific nearctic",
+         "atlantic nearctic",
+         "atlantic palearctic",
+         "central palearctic",
+         "eastern palearctic",
+         "pacific palearctic",
+         "eastern afrotropic",
+         "atlantic afrotropic"
+        ]
+      }
+    },
+    "dependsOn": [
+      {
+        "modid": "biomes"
+      }
+    ]
+  },
+  {
+    "file": "bovinae:entities/land/bovinae.json",
+    "op": "addmerge",
+    "path": "/attributesByType",
+    "side": "Server",
+    "value": {
+      "*-tragelaphuseurycerus": {
+        "biorealm": [
+         "atlantic palearctic",
+         "eastern afrotropic",
+         "atlantic afrotropic"
+        ]
+      }
+    },
+    "dependsOn": [
+      {
+        "modid": "biomes"
+      }
+    ]
+  }
+]

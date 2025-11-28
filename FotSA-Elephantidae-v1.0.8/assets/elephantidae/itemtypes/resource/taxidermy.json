@@ -1,0 +1,100 @@
+{
+  "code": "taxidermy",
+	"maxstacksize": 4,
+		"behaviors": [
+		{ "name": "GroundStorable", "properties": { "layout": "SingleCenter"}}
+	],
+  "variantgroups": [
+    {"code": "type","states": [ "baby","female","male" ]},
+    {"code": "species","states": [ "elephasmaximus","elephasmaximusborneensis","loxodontaafricana","loxodontacyclotis","mammuthuscolumbi","mammuthusexilis","mammuthusprimigenius","palaeoloxodoncypriotes"]},
+    {"code": "size","states": [ "00","01", "02", "03", "04", "05", "06", "07", "08", "09"]}
+  ],
+	"allowedVariants": [
+		"*-baby-*-00",
+		"*-female-elephasmaximus-00",
+		"*-female-elephasmaximusborneensis-00",
+		"*-female-loxodontaafricana-00","*-female-loxodontaafricana-01","*-female-loxodontaafricana-02","*-female-loxodontaafricana-03","*-female-loxodontaafricana-04","*-female-loxodontaafricana-05",
+		"*-female-loxodontacyclotis-00","*-female-loxodontacyclotis-01","*-female-loxodontacyclotis-02","*-female-loxodontacyclotis-03","*-female-loxodontacyclotis-04","*-female-loxodontacyclotis-05","*-female-loxodontacyclotis-06",
+		"*-female-mammuthuscolumbi-00","*-female-mammuthuscolumbi-01","*-female-mammuthuscolumbi-02","*-female-mammuthuscolumbi-03","*-female-mammuthuscolumbi-04","*-female-mammuthuscolumbi-05","*-female-mammuthuscolumbi-06",
+		"*-female-mammuthusexilis-00","*-female-mammuthusexilis-01","*-female-mammuthusexilis-02","*-female-mammuthusexilis-03","*-female-mammuthusexilis-04","*-female-mammuthusexilis-05",
+		"*-female-mammuthusprimigenius-00","*-female-mammuthusprimigenius-01","*-female-mammuthusprimigenius-02","*-female-mammuthusprimigenius-03","*-female-mammuthusprimigenius-04",
+		"*-female-palaeoloxodoncypriotes-00",
+		"*-male-*"
+	],
+  "skipVariants": [
+		"*-male-palaeoloxodoncypriotes-06","*-male-palaeoloxodoncypriotes-07","*-male-palaeoloxodoncypriotes-08","*-male-palaeoloxodoncypriotes-09"
+	],
+  "attributes": {
+    "handbook": {"groupBy": [ "taxidermy-*" ]},
+		"displaycaseable": false, 
+		"shelvable": false,
+		"groundStorageTransformByType": {
+			"*-female-elephasmaximus-*": {"rotation": { "x": 0, "y": 90, "z": 0 },"origin": { "x": 0.5, "y": 0.0, "z": 0.5 },"scale": 0.89},"*male-elephasmaximus-*": {"rotation": { "x": 0, "y": 90, "z": 0 },"origin": { "x": 0.5, "y": 0.0, "z": 0.5 },"scale": 1.13},"*baby-elephasmaximus-*": {"rotation": { "x": 0, "y": 90, "z": 0 },"origin": { "x": 0.5, "y": 0.0, "z": 0.5 },"scale": 1.05},
+			"*-female-elephasmaximusborneensis-*": {"rotation": { "x": 0, "y": 90, "z": 0 },"origin": { "x": 0.5, "y": 0.0, "z": 0.5 },"scale": 0.85},"*male-elephasmaximusborneensis-*": {"rotation": { "x": 0, "y": 90, "z": 0 },"origin": { "x": 0.5, "y": 0.0, "z": 0.5 },"scale": 1.03},"*baby-elephasmaximusborneensis-*": {"rotation": { "x": 0, "y": 90, "z": 0 },"origin": { "x": 0.5, "y": 0.0, "z": 0.5 },"scale": 1.0},
+			"*-female-loxodontaafricana-*": {"rotation": { "x": 0, "y": 90, "z": 0 },"origin": { "x": 0.5, "y": 0.0, "z": 0.5 },"scale": 0.93},"*male-loxodontaafricana-*": {"rotation": { "x": 0, "y": 90, "z": 0 },"origin": { "x": 0.5, "y": 0.0, "z": 0.5 },"scale": 1.18},"*baby-loxodontaafricana-*": {"rotation": { "x": 0, "y": 90, "z": 0 },"origin": { "x": 0.5, "y": 0.0, "z": 0.5 },"scale": 1.05},
+			"*-female-loxodontacyclotis-*": {"rotation": { "x": 0, "y": 90, "z": 0 },"origin": { "x": 0.5, "y": 0.0, "z": 0.5 },"scale": 1.0},"*male-loxodontacyclotis-*": {"rotation": { "x": 0, "y": 90, "z": 0 },"origin": { "x": 0.5, "y": 0.0, "z": 0.5 },"scale": 1.13},"*baby-loxodontacyclotis-*": {"rotation": { "x": 0, "y": 90, "z": 0 },"origin": { "x": 0.5, "y": 0.0, "z": 0.5 },"scale": 1.0},
+			"*-female-mammuthuscolumbi-*": {"rotation": { "x": 0, "y": 90, "z": 0 },"origin": { "x": 0.5, "y": 0.0, "z": 0.5 },"scale": 1.11},"*male-mammuthuscolumbi-*": {"rotation": { "x": 0, "y": 90, "z": 0 },"origin": { "x": 0.5, "y": 0.0, "z": 0.5 },"scale": 1.23},"*baby-mammuthuscolumbi-*": {"rotation": { "x": 0, "y": 90, "z": 0 },"origin": { "x": 0.5, "y": 0.0, "z": 0.5 },"scale": 1.1},
+			"*-female-mammuthusexilis-*": {"rotation": { "x": 0, "y": 90, "z": 0 },"origin": { "x": 0.5, "y": 0.0, "z": 0.5 },"scale": 0.85},"*male-mammuthusexilis-*": {"rotation": { "x": 0, "y": 90, "z": 0 },"origin": { "x": 0.5, "y": 0.0, "z": 0.5 },"scale": 1.0},"*baby-mammuthusexilis-*": {"rotation": { "x": 0, "y": 90, "z": 0 },"origin": { "x": 0.5, "y": 0.0, "z": 0.5 },"scale": 1.0},
+			"*-female-mammuthusprimigenius-*": {"rotation": { "x": 0, "y": 90, "z": 0 },"origin": { "x": 0.5, "y": 0.0, "z": 0.5 },"scale": 0.84},"*male-mammuthusprimigenius-*": {"rotation": { "x": 0, "y": 90, "z": 0 },"origin": { "x": 0.5, "y": 0.0, "z": 0.5 },"scale": 1.01},"*baby-mammuthusprimigenius-*": {"rotation": { "x": 0, "y": 90, "z": 0 },"origin": { "x": 0.5, "y": 0.0, "z": 0.5 },"scale": 1.0},
+			"*-female-palaeoloxodoncypriotes-*": {"rotation": { "x": 0, "y": 90, "z": 0 },"origin": { "x": 0.5, "y": 0.0, "z": 0.5 },"scale": 0.85},"*male-palaeoloxodoncypriotes-*": {"rotation": { "x": 0, "y": 90, "z": 0 },"origin": { "x": 0.5, "y": 0.0, "z": 0.5 },"scale": 1.1},"*baby-palaeoloxodoncypriotes-*": {"rotation": { "x": 0, "y": 90, "z": 0 },"origin": { "x": 0.5, "y": 0.0, "z": 0.5 },"scale": 0.9},
+			"*": {"rotation": { "x": 0, "y": 90, "z": 0 },"origin": { "x": 0.5, "y": 0.0, "z": 0.5 },"scale": 1}
+	}
+  },
+  "shapebytype": {
+    "*-female-*": {"base": "item/elephantidae/{species}/taxidermy-male-{size}"},
+    "*": {"base": "item/elephantidae/{species}/taxidermy-{type}-{size}"}
+  },
+  "creativeinventory": {"general": [ "*" ], "decorative": [ "*" ]
+  },
+  "texturesByType": {
+    "*-baby-elephasmaximus-*": {"skin": {"base": "entity/elephantidae/elephasmaximusborneensis-baby"}},
+    "*-baby-loxodontaafricana-*": {"skin": {"base": "entity/elephantidae/loxodontacyclotis-baby"}},
+    "*-baby-*": {"skin": {"base": "entity/elephantidae/{species}-baby"}},
+    "*": {"skin": {"base": "entity/elephantidae/{species}-adult"}}
+  },
+  "combustibleProps": {
+    "burnTemperature": 400,
+    "burnDuration": 10
+  },
+  "sounds": {
+    "place": "game:block/cloth",
+    "walk": "game:walk/cloth"
+  },
+  "guiTransformByType": {
+    "*-baby-*": {
+     "translation": {"x": 0,"y": 0,"z": 0},
+    "rotation": {"x": -180,"y": -110,"z": 0},
+    "origin": {"x": 1,"y": 0.5,"z": 0.5},
+    "scale": 1.0
+      },
+    "*-palaeoloxodoncypriotes-*": {
+     "translation": {"x": 0,"y": 0,"z": 0},
+    "rotation": {"x": -180,"y": -110,"z": 0},
+    "origin": {"x": 1,"y": 0.5,"z": 0.5},
+    "scale": 1.0
+      },
+    "*": {
+     "translation": {"x": 0,"y": 0,"z": 0},
+    "rotation": {"x": -180,"y": -110,"z": 0},
+    "origin": {"x": 1,"y": 0.5,"z": 0.5},
+    "scale": 0.5
+      }
+  },
+  "groundTransform": {
+    "translation": {"x": 0.5,"y": 0,"z": 0},
+    "rotation": {"x": 0,"y": 135,"z": 0},
+    "origin": {"x": 1,"y": 0.5,"z": 0.5},
+    "scale": 1
+  },
+  "tpHandTransform": {
+    "translation": {"x": -0.55,"y": -0.6,"z": -0.15},
+    "rotation": {"x": 0,"y": 0,"z": 0},
+    "origin": {"x": 0.5,"y": 0.5,"z": 0.1},
+    "scale": 0.1
+  },
+  "fpHandTransform": {
+    "rotation": {"x": 0,"y": 0,"z": 0},
+    "origin": {"x": 0.5,"y": -1,"z": 1.5}
+  },
+  "materialDensity": 200
+}

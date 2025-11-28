@@ -1,0 +1,5 @@
+[
+{"ingredientPattern": "LK","ingredients": {"K": { "type": "item", "code": "game:knife-*", "isTool": true },"L": { "type": "item", "code": "bovinae:pelt-*", "allowedVariants": ["baby-tragelaphuseurycerus"] }},"width": 2,"height": 1,"output": { "type": "item", "code": "game:hide-raw-large", "quantity": 1  }},
+{"ingredientPattern": "LK","ingredients": {"K": { "type": "item", "code": "game:knife-*", "isTool": true },"L": { "type": "item", "code": "bovinae:pelt-*", "allowedVariants": ["female-tragelaphuseurycerus"] }},"width": 2,"height": 1,"output": { "type": "item", "code": "game:hide-raw-large", "quantity": 3  }},
+{"ingredientPattern": "LK","ingredients": {"K": { "type": "item", "code": "game:knife-*", "isTool": true },"L": { "type": "item", "code": "bovinae:pelt-*", "allowedVariants": ["male-tragelaphuseurycerus"] }},"width": 2,"height": 1,"output": { "type": "item", "code": "game:hide-raw-large", "quantity": 4  }}
+]

@@ -1,0 +1,40 @@
+{
+	"editor": {
+		"backDropShape": "entity/land/elephantidae/mammuthuscolumbi/adult",
+		"allAngles": false,
+		"entityTextureMode": false
+	},
+	"textureWidth": 16,
+	"textureHeight": 16,
+	"textureSizes": {
+		"rope": [16,16]
+	},
+	"textures": {
+	},
+	"elements": [
+		{
+			"name": "ORIGIN",
+			"stepParentName": "Neck 2",
+			"from": [ 3.0, 0.0, 4.5 ],
+			"to": [ 4.0, 1.0, 5.5 ],
+			"rotationOrigin": [ 3.0, 0.0, 4.5 ],
+			"faces": {
+			},
+			"children": [
+				{
+					"name": "Rope1",
+					"from": [ 0.0, -0.6, -5.0 ],
+					"to": [ 1.0, 15.4, 5.0 ],
+					"rotationOrigin": [ 0.0, -0.6, 0.0 ],
+					"faces": {
+						"north": { "texture": "#rope", "uv": [ 0.0, 0.0, 1.0, 16.0 ] },
+						"east": { "texture": "#rope", "uv": [ 0.0, 0.0, 10.0, 16.0 ] },
+						"south": { "texture": "#rope", "uv": [ 0.0, 0.0, 1.0, 16.0 ] },
+						"west": { "texture": "#rope", "uv": [ 0.0, 0.0, 10.0, 16.0 ] },
+						"up": { "texture": "#rope", "uv": [ 0.0, 0.0, 1.0, 10.0 ] },
+						"down": { "texture": "#rope", "uv": [ 0.0, 0.0, 1.0, 10.0 ] }
+					}
+				}
+			]
+		}
+	]}

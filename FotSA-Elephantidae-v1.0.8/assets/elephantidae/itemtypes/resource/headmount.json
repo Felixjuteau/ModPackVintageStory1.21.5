@@ -1,0 +1,107 @@
+{
+  "code": "headmount",
+	"maxstacksize": 4,
+  "variantgroups": [
+    {"code": "type","states": [ "baby","female","male" ]},
+    {"code": "species","states": [ "elephasmaximus","elephasmaximusborneensis","loxodontaafricana","loxodontacyclotis","mammuthuscolumbi","mammuthusexilis","mammuthusprimigenius","palaeoloxodoncypriotes"]},
+    {"code": "size","states": [ "00","01", "02", "03", "04", "05", "06", "07", "08", "09"]}
+  ],
+	"allowedVariants": [
+		"*-baby-*-00",
+		"*-female-elephasmaximus-00",
+		"*-female-elephasmaximusborneensis-00",
+		"*-female-loxodontaafricana-00","*-female-loxodontaafricana-01","*-female-loxodontaafricana-02","*-female-loxodontaafricana-03","*-female-loxodontaafricana-04","*-female-loxodontaafricana-05",
+		"*-female-loxodontacyclotis-00","*-female-loxodontacyclotis-01","*-female-loxodontacyclotis-02","*-female-loxodontacyclotis-03","*-female-loxodontacyclotis-04","*-female-loxodontacyclotis-05","*-female-loxodontacyclotis-06",
+		"*-female-mammuthuscolumbi-00","*-female-mammuthuscolumbi-01","*-female-mammuthuscolumbi-02","*-female-mammuthuscolumbi-03","*-female-mammuthuscolumbi-04","*-female-mammuthuscolumbi-05","*-female-mammuthuscolumbi-06",
+		"*-female-mammuthusexilis-00","*-female-mammuthusexilis-01","*-female-mammuthusexilis-02","*-female-mammuthusexilis-03","*-female-mammuthusexilis-04","*-female-mammuthusexilis-05",
+		"*-female-mammuthusprimigenius-00","*-female-mammuthusprimigenius-01","*-female-mammuthusprimigenius-02","*-female-mammuthusprimigenius-03","*-female-mammuthusprimigenius-04",
+		"*-female-palaeoloxodoncypriotes-00",
+		"*-male-*"
+	],
+  "skipVariants": [
+		"*-male-palaeoloxodoncypriotes-06","*-male-palaeoloxodoncypriotes-07","*-male-palaeoloxodoncypriotes-08","*-male-palaeoloxodoncypriotes-09"
+	],
+  "attributes": {
+    "handbook": {
+      "groupBy": [ "headmount-*" ]
+    },
+		"antlerMountableByType": {
+			"*": true
+		},
+		"onAntlerMountTransformByType": {
+			"*-female-mammuthusprimigenius-*": {
+				"translation": { "x": -1, "y": 0, "z": 0 },
+				"rotation": { "x": 0, "y": 180, "z": 0 },
+				"origin": { "x": 1, "y": 0.5, "z": 0.5 },
+        "scale": 1.0
+			},
+			"*-male-mammuthusprimigenius-*": {
+				"translation": { "x": -1, "y": 0, "z": 0 },
+				"rotation": { "x": 0, "y": 180, "z": 0 },
+				"origin": { "x": 1, "y": 0.5, "z": 0.5 },
+        "scale": 1.1
+			},
+			"*-female-*": {
+				"translation": { "x": -1, "y": 0, "z": 0 },
+				"rotation": { "x": 0, "y": 180, "z": 0 },
+				"origin": { "x": 1, "y": 0.5, "z": 0.5 },
+        "scale": 0.9
+			},
+			"*-male-*": {
+				"translation": { "x": -1, "y": 0, "z": 0 },
+				"rotation": { "x": 0, "y": 180, "z": 0 },
+				"origin": { "x": 1, "y": 0.5, "z": 0.5 }
+			}	,
+			"*": {
+				"translation": { "x": -0.9, "y": 0, "z": 0 },
+				"rotation": { "x": 0, "y": 180, "z": 0 },
+				"origin": { "x": 1, "y": 0.5, "z": 0.5 }
+			}			
+		}
+  },
+  "shapebytype": {
+    "*-female-*": {"base": "item/elephantidae/{species}/headmount-male-{size}"},
+    "*": {"base": "item/elephantidae/{species}/headmount-{type}-{size}"}
+  },
+  "creativeinventory": {"general": [ "*" ], "decorative": [ "*" ]
+  },
+  "texturesByType": {
+    "*-baby-elephasmaximus-*": {"skin": {"base": "entity/elephantidae/elephasmaximusborneensis-baby"}},
+    "*-baby-loxodontaafricana-*": {"skin": {"base": "entity/elephantidae/loxodontacyclotis-baby"}},
+    "*-baby-*": {"skin": {"base": "entity/elephantidae/{species}-baby"}},
+    "*": {"skin": {"base": "entity/elephantidae/{species}-adult"}}
+  },
+  "combustibleProps": {
+    "burnTemperature": 400,
+    "burnDuration": 10
+  },
+  "sounds": {
+    "place": "game:block/cloth",
+    "walk": "game:walk/cloth"
+  },
+  "guiTransformByType": {
+    "*": {
+     "translation": {"x": 0,"y": 0,"z": 0},
+    "rotation": {"x": -180,"y": -110,"z": 0},
+    "origin": {"x": 1,"y": 0.5,"z": 0.5},
+    "scale": 1.0
+      }
+  },
+  "groundTransform": {
+    "translation": {"x": 0.5,"y": 0,"z": 0},
+    "rotation": {"x": 0,"y": 135,"z": 0},
+    "origin": {"x": 1,"y": 0.5,"z": 0.5},
+    "scale": 1
+  },
+  "tpHandTransform": {
+    "translation": {"x": -0.55,"y": -0.6,"z": -0.15},
+    "rotation": {"x": 0,"y": 0,"z": 0},
+    "origin": {"x": 0.5,"y": 0.5,"z": 0.1},
+    "scale": 1.0
+  },
+  "fpHandTransform": {
+    "rotation": {"x": 0,"y": 0,"z": 0},
+    "origin": {"x": 0.5,"y": -1,"z": 1.5}
+  },
+  "materialDensity": 200
+}
