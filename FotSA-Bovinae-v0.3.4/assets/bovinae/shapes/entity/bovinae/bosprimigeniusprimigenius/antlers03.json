@@ -1,0 +1,293 @@
+{
+	"editor": {
+		"backDropShape": "entity/bovinae/bosprimigeniusprimigenius/female",
+		"allAngles": true,
+		"entityTextureMode": true
+	},
+	"textureWidth": 108,
+	"textureHeight": 100,
+	"textureSizes": {
+		"bosprimigeniusprimigenius-female": [84,88]
+	},
+	"textures": {
+		"bosprimigeniusprimigenius-female": "entity/bovinae/bosprimigeniusprimigenius-female"
+	},
+	"elements": [
+		{
+			"name": "RHorn1",
+			"stepParentName": "AntlerBase",
+			"from": [ -0.4, 0.4, -2.0 ],
+			"to": [ 1.0, 2.4, -0.6 ],
+			"unwrapMode": 2,
+			"uv": [ 64.5, 80.5 ],
+			"rotationOrigin": [ 0.3, 0.4, -1.3 ],
+			"rotationX": -76.0,
+			"rotationZ": -10.0,
+			"faces": {
+				"north": { "texture": "#bosprimigeniusprimigenius-female", "uv": [ 66.5, 81.5, 67.5, 83.5 ] },
+				"east": { "texture": "#bosprimigeniusprimigenius-female", "uv": [ 65.5, 81.5, 66.5, 83.5 ] },
+				"south": { "texture": "#bosprimigeniusprimigenius-female", "uv": [ 64.5, 81.5, 65.5, 83.5 ] },
+				"west": { "texture": "#bosprimigeniusprimigenius-female", "uv": [ 67.5, 81.5, 68.5, 83.5 ] },
+				"up": { "texture": "#bosprimigeniusprimigenius-female", "uv": [ 65.5, 80.5, 66.5, 81.5 ], "rotation": 270 }
+			},
+			"children": [
+				{
+					"name": "RHorn2",
+					"from": [ 0.05, 1.7, 0.05 ],
+					"to": [ 1.35, 3.2, 1.35 ],
+					"unwrapMode": 2,
+					"uv": [ 64.5, 78.0 ],
+					"rotationOrigin": [ 0.8, 1.7, 0.8 ],
+					"rotationX": 10.0,
+					"rotationY": 4.0,
+					"rotationZ": -5.0,
+					"faces": {
+						"north": { "texture": "#bosprimigeniusprimigenius-female", "uv": [ 66.5, 79.0, 67.5, 80.5 ] },
+						"east": { "texture": "#bosprimigeniusprimigenius-female", "uv": [ 65.5, 79.0, 66.5, 80.5 ] },
+						"south": { "texture": "#bosprimigeniusprimigenius-female", "uv": [ 64.5, 79.0, 65.5, 80.5 ] },
+						"west": { "texture": "#bosprimigeniusprimigenius-female", "uv": [ 67.5, 79.0, 68.5, 80.5 ] },
+						"up": { "texture": "#bosprimigeniusprimigenius-female", "uv": [ 65.5, 78.0, 66.5, 79.0 ], "rotation": 270 }
+					},
+					"children": [
+						{
+							"name": "RHorn3",
+							"from": [ 0.15, 1.2, 0.05 ],
+							"to": [ 1.35, 2.2, 1.25 ],
+							"unwrapMode": 2,
+							"uv": [ 64.5, 76.0 ],
+							"rotationOrigin": [ 0.75, 1.2, 0.65 ],
+							"rotationY": 10.0,
+							"rotationZ": 36.0,
+							"faces": {
+								"north": { "texture": "#bosprimigeniusprimigenius-female", "uv": [ 66.5, 77.0, 67.5, 78.0 ] },
+								"east": { "texture": "#bosprimigeniusprimigenius-female", "uv": [ 65.5, 77.0, 66.5, 78.0 ] },
+								"south": { "texture": "#bosprimigeniusprimigenius-female", "uv": [ 64.5, 77.0, 65.5, 78.0 ] },
+								"west": { "texture": "#bosprimigeniusprimigenius-female", "uv": [ 67.5, 77.0, 68.5, 78.0 ] },
+								"up": { "texture": "#bosprimigeniusprimigenius-female", "uv": [ 65.5, 76.0, 66.5, 77.0 ], "rotation": 270 }
+							},
+							"children": [
+								{
+									"name": "RHorn5",
+									"from": [ 0.1, 0.8, 0.1 ],
+									"to": [ 1.1, 2.3, 1.1 ],
+									"unwrapMode": 1,
+									"uv": [ 64.5, 72.5 ],
+									"rotationOrigin": [ 0.6, 0.8, 0.6 ],
+									"rotationX": 10.0,
+									"rotationY": 4.0,
+									"rotationZ": 14.0,
+									"faces": {
+										"north": { "texture": "#bosprimigeniusprimigenius-female", "uv": [ 65.5, 73.5, 66.5, 75.0 ] },
+										"east": { "texture": "#bosprimigeniusprimigenius-female", "uv": [ 64.5, 73.5, 65.5, 75.0 ] },
+										"south": { "texture": "#bosprimigeniusprimigenius-female", "uv": [ 67.5, 73.5, 68.5, 75.0 ] },
+										"west": { "texture": "#bosprimigeniusprimigenius-female", "uv": [ 66.5, 73.5, 67.5, 75.0 ] },
+										"up": { "texture": "#bosprimigeniusprimigenius-female", "uv": [ 65.5, 72.5, 66.5, 73.5 ], "rotation": 180 }
+									},
+									"children": [
+										{
+											"name": "RHorn6",
+											"from": [ 0.2, 1.3, 0.1 ],
+											"to": [ 1.0, 2.8, 0.9 ],
+											"unwrapMode": 1,
+											"uv": [ 65.5, 71.5 ],
+											"rotationOrigin": [ 0.6, 1.3, 0.5 ],
+											"rotationX": 12.0,
+											"rotationY": 4.0,
+											"rotationZ": 16.0,
+											"faces": {
+												"north": { "texture": "#bosprimigeniusprimigenius-female", "uv": [ 66.0, 72.0, 66.5, 73.5 ] },
+												"east": { "texture": "#bosprimigeniusprimigenius-female", "uv": [ 65.5, 72.0, 66.0, 73.5 ] },
+												"south": { "texture": "#bosprimigeniusprimigenius-female", "uv": [ 67.0, 72.0, 67.5, 73.5 ] },
+												"west": { "texture": "#bosprimigeniusprimigenius-female", "uv": [ 66.5, 72.0, 67.0, 73.5 ] },
+												"up": { "texture": "#bosprimigeniusprimigenius-female", "uv": [ 66.0, 71.5, 66.5, 72.0 ], "rotation": 180 }
+											},
+											"children": [
+												{
+													"name": "RHorn7",
+													"from": [ 0.2, 1.3, 0.1 ],
+													"to": [ 0.8, 2.8, 0.7 ],
+													"unwrapMode": 1,
+													"uv": [ 65.0, 70.0 ],
+													"rotationOrigin": [ 0.5, 1.3, 0.4 ],
+													"rotationX": 10.0,
+													"rotationY": 4.0,
+													"rotationZ": 16.0,
+													"faces": {
+														"north": { "texture": "#bosprimigeniusprimigenius-female", "uv": [ 65.5, 70.5, 66.0, 72.0 ] },
+														"east": { "texture": "#bosprimigeniusprimigenius-female", "uv": [ 65.0, 70.5, 65.5, 72.0 ] },
+														"south": { "texture": "#bosprimigeniusprimigenius-female", "uv": [ 66.5, 70.5, 67.0, 72.0 ] },
+														"west": { "texture": "#bosprimigeniusprimigenius-female", "uv": [ 66.0, 70.5, 66.5, 72.0 ] },
+														"up": { "texture": "#bosprimigeniusprimigenius-female", "uv": [ 65.5, 70.0, 66.0, 70.5 ], "rotation": 180 }
+													},
+													"children": [
+														{
+															"name": "RHorn8",
+															"from": [ 0.1, 1.4, 0.1 ],
+															"to": [ 0.5, 2.4, 0.5 ],
+															"unwrapMode": 1,
+															"uv": [ 65.0, 69.0 ],
+															"rotationOrigin": [ 0.3, 1.4, 0.3 ],
+															"rotationX": 20.0,
+															"rotationY": 4.0,
+															"rotationZ": 20.0,
+															"faces": {
+																"north": { "texture": "#bosprimigeniusprimigenius-female", "uv": [ 65.5, 69.5, 66.0, 70.5 ] },
+																"east": { "texture": "#bosprimigeniusprimigenius-female", "uv": [ 65.0, 69.5, 65.5, 70.5 ] },
+																"south": { "texture": "#bosprimigeniusprimigenius-female", "uv": [ 66.5, 69.5, 67.0, 70.5 ] },
+																"west": { "texture": "#bosprimigeniusprimigenius-female", "uv": [ 66.0, 69.5, 66.5, 70.5 ] },
+																"up": { "texture": "#bosprimigeniusprimigenius-female", "uv": [ 65.5, 69.0, 66.0, 69.5 ], "rotation": 180 }
+															}
+														}
+													]
+												}
+											]
+										}
+									]
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "LHorn1",
+			"stepParentName": "AntlerBase",
+			"from": [ -0.4, 0.4, 0.5 ],
+			"to": [ 1.0, 2.4, 1.9 ],
+			"unwrapMode": 2,
+			"uv": [ 60.5, 80.5 ],
+			"rotationOrigin": [ 0.3, 0.4, 1.2 ],
+			"rotationX": 76.0,
+			"rotationZ": -10.0,
+			"faces": {
+				"north": { "texture": "#bosprimigeniusprimigenius-female", "uv": [ 62.5, 81.5, 63.5, 83.5 ] },
+				"east": { "texture": "#bosprimigeniusprimigenius-female", "uv": [ 61.5, 81.5, 62.5, 83.5 ] },
+				"south": { "texture": "#bosprimigeniusprimigenius-female", "uv": [ 60.5, 81.5, 61.5, 83.5 ] },
+				"west": { "texture": "#bosprimigeniusprimigenius-female", "uv": [ 63.5, 81.5, 64.5, 83.5 ] },
+				"up": { "texture": "#bosprimigeniusprimigenius-female", "uv": [ 61.5, 80.5, 62.5, 81.5 ], "rotation": 270 }
+			},
+			"children": [
+				{
+					"name": "LHorn2",
+					"from": [ 0.05, 1.7, 0.05 ],
+					"to": [ 1.35, 3.2, 1.35 ],
+					"unwrapMode": 2,
+					"uv": [ 60.5, 78.0 ],
+					"rotationOrigin": [ 0.8, 1.7, 0.8 ],
+					"rotationX": -10.0,
+					"rotationY": -4.0,
+					"rotationZ": -5.0,
+					"faces": {
+						"north": { "texture": "#bosprimigeniusprimigenius-female", "uv": [ 62.5, 79.0, 63.5, 80.5 ] },
+						"east": { "texture": "#bosprimigeniusprimigenius-female", "uv": [ 61.5, 79.0, 62.5, 80.5 ] },
+						"south": { "texture": "#bosprimigeniusprimigenius-female", "uv": [ 60.5, 79.0, 61.5, 80.5 ] },
+						"west": { "texture": "#bosprimigeniusprimigenius-female", "uv": [ 63.5, 79.0, 64.5, 80.5 ] },
+						"up": { "texture": "#bosprimigeniusprimigenius-female", "uv": [ 61.5, 78.0, 62.5, 79.0 ], "rotation": 270 }
+					},
+					"children": [
+						{
+							"name": "LHorn3",
+							"from": [ 0.15, 1.2, 0.05 ],
+							"to": [ 1.35, 2.2, 1.25 ],
+							"unwrapMode": 2,
+							"uv": [ 60.5, 76.0 ],
+							"rotationOrigin": [ 0.75, 1.2, 0.65 ],
+							"rotationY": -10.0,
+							"rotationZ": 36.0,
+							"faces": {
+								"north": { "texture": "#bosprimigeniusprimigenius-female", "uv": [ 62.5, 77.0, 63.5, 78.0 ] },
+								"east": { "texture": "#bosprimigeniusprimigenius-female", "uv": [ 61.5, 77.0, 62.5, 78.0 ] },
+								"south": { "texture": "#bosprimigeniusprimigenius-female", "uv": [ 60.5, 77.0, 61.5, 78.0 ] },
+								"west": { "texture": "#bosprimigeniusprimigenius-female", "uv": [ 63.5, 77.0, 64.5, 78.0 ] },
+								"up": { "texture": "#bosprimigeniusprimigenius-female", "uv": [ 61.5, 76.0, 62.5, 77.0 ], "rotation": 270 }
+							},
+							"children": [
+								{
+									"name": "LHorn5",
+									"from": [ 0.1, 0.8, 0.1 ],
+									"to": [ 1.1, 2.3, 1.1 ],
+									"unwrapMode": 3,
+									"uv": [ 60.5, 72.5 ],
+									"rotationOrigin": [ 0.6, 0.8, 0.6 ],
+									"rotationX": -10.0,
+									"rotationY": -4.0,
+									"rotationZ": 14.0,
+									"faces": {
+										"north": { "texture": "#bosprimigeniusprimigenius-female", "uv": [ 63.5, 73.5, 64.5, 75.0 ] },
+										"east": { "texture": "#bosprimigeniusprimigenius-female", "uv": [ 62.5, 73.5, 63.5, 75.0 ] },
+										"south": { "texture": "#bosprimigeniusprimigenius-female", "uv": [ 61.5, 73.5, 62.5, 75.0 ] },
+										"west": { "texture": "#bosprimigeniusprimigenius-female", "uv": [ 60.5, 73.5, 61.5, 75.0 ] },
+										"up": { "texture": "#bosprimigeniusprimigenius-female", "uv": [ 61.5, 72.5, 62.5, 73.5 ] }
+									},
+									"children": [
+										{
+											"name": "LHorn6",
+											"from": [ 0.2, 1.3, 0.1 ],
+											"to": [ 1.0, 2.8, 0.9 ],
+											"unwrapMode": 3,
+											"uv": [ 61.0, 71.5 ],
+											"rotationOrigin": [ 0.6, 1.3, 0.5 ],
+											"rotationX": -12.0,
+											"rotationY": -4.0,
+											"rotationZ": 16.0,
+											"faces": {
+												"north": { "texture": "#bosprimigeniusprimigenius-female", "uv": [ 62.5, 72.0, 63.0, 73.5 ] },
+												"east": { "texture": "#bosprimigeniusprimigenius-female", "uv": [ 62.0, 72.0, 62.5, 73.5 ] },
+												"south": { "texture": "#bosprimigeniusprimigenius-female", "uv": [ 61.5, 72.0, 62.0, 73.5 ] },
+												"west": { "texture": "#bosprimigeniusprimigenius-female", "uv": [ 61.0, 72.0, 61.5, 73.5 ] },
+												"up": { "texture": "#bosprimigeniusprimigenius-female", "uv": [ 61.5, 71.5, 62.0, 72.0 ] }
+											},
+											"children": [
+												{
+													"name": "LHorn7",
+													"from": [ 0.2, 1.3, 0.1 ],
+													"to": [ 0.8, 2.8, 0.7 ],
+													"unwrapMode": 3,
+													"uv": [ 61.5, 70.0 ],
+													"rotationOrigin": [ 0.5, 1.3, 0.4 ],
+													"rotationX": -10.0,
+													"rotationY": -4.0,
+													"rotationZ": 16.0,
+													"faces": {
+														"north": { "texture": "#bosprimigeniusprimigenius-female", "uv": [ 63.0, 70.5, 63.5, 72.0 ] },
+														"east": { "texture": "#bosprimigeniusprimigenius-female", "uv": [ 62.5, 70.5, 63.0, 72.0 ] },
+														"south": { "texture": "#bosprimigeniusprimigenius-female", "uv": [ 62.0, 70.5, 62.5, 72.0 ] },
+														"west": { "texture": "#bosprimigeniusprimigenius-female", "uv": [ 61.5, 70.5, 62.0, 72.0 ] },
+														"up": { "texture": "#bosprimigeniusprimigenius-female", "uv": [ 62.0, 70.0, 62.5, 70.5 ] }
+													},
+													"children": [
+														{
+															"name": "LHorn8",
+															"from": [ 0.1, 1.4, 0.1 ],
+															"to": [ 0.5, 2.4, 0.5 ],
+															"unwrapMode": 3,
+															"uv": [ 61.5, 69.0 ],
+															"rotationOrigin": [ 0.3, 1.4, 0.3 ],
+															"rotationX": -20.0,
+															"rotationY": -4.0,
+															"rotationZ": 20.0,
+															"faces": {
+																"north": { "texture": "#bosprimigeniusprimigenius-female", "uv": [ 63.0, 69.5, 63.5, 70.5 ] },
+																"east": { "texture": "#bosprimigeniusprimigenius-female", "uv": [ 62.5, 69.5, 63.0, 70.5 ] },
+																"south": { "texture": "#bosprimigeniusprimigenius-female", "uv": [ 62.0, 69.5, 62.5, 70.5 ] },
+																"west": { "texture": "#bosprimigeniusprimigenius-female", "uv": [ 61.5, 69.5, 62.0, 70.5 ] },
+																"up": { "texture": "#bosprimigeniusprimigenius-female", "uv": [ 62.0, 69.0, 62.5, 69.5 ] }
+															}
+														}
+													]
+												}
+											]
+										}
+									]
+								}
+							]
+						}
+					]
+				}
+			]
+		}
+	],
+	"animations": [
+	]
+}

@@ -1,0 +1,9 @@
+[
+  {
+    "op": "addmerge",
+    "path": "/server/behaviors/11/aitasks/3/entityCodes/-",
+    "value": "bovinae-*",
+    "file": "game:entities/animal/mammal/fox-adult.json",
+    "side": "Server"
+  }
+]

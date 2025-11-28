@@ -1,0 +1,16 @@
+[
+  {
+    "op": "addmerge",
+    "path": "/server/behaviors/9/aitasks/2/entityCodesByType/*/-",
+    "value": "bovinae-*",
+    "file": "game:entities/animal/mammal/bear-adult.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/server/behaviors/9/aitasks/3/entityCodes/-",
+    "value": "bovinae-*",
+    "file": "game:entities/animal/mammal/bear-adult.json",
+    "side": "Server"
+  }
+]

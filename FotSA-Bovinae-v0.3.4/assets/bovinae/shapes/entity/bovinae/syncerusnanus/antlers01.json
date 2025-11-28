@@ -1,0 +1,97 @@
+{
+	"editor": {
+		"backDropShape": "entity/bovinae/syncerusnanus/male",
+		"allAngles": true,
+		"entityTextureMode": true
+	},
+	"textureWidth": 64,
+	"textureHeight": 72,
+	"textureSizes": {
+		"horn": [64,72]
+	},
+	"textures": {
+		"horn": "entity/bovinae/syncerusnanus-male"
+	},
+	"elements": [
+		{
+			"name": "RHorn1",
+			"stepParentName": "AntlerBase",
+			"from": [ -0.1, 0.3, -1.0 ],
+			"to": [ 0.6, 1.8, -0.3 ],
+			"unwrapMode": 2,
+			"uv": [ 56.5, 36.0 ],
+			"rotationOrigin": [ 0.2, 0.3, -0.8 ],
+			"rotationX": -83.0,
+			"rotationY": -3.0,
+			"rotationZ": -65.0,
+			"faces": {
+				"north": { "texture": "#horn", "uv": [ 57.5, 36.5, 58.0, 38.0 ] },
+				"east": { "texture": "#horn", "uv": [ 57.0, 36.5, 57.5, 38.0 ] },
+				"south": { "texture": "#horn", "uv": [ 56.5, 36.5, 57.0, 38.0 ] },
+				"west": { "texture": "#horn", "uv": [ 58.0, 36.5, 58.5, 38.0 ] },
+				"up": { "texture": "#horn", "uv": [ 57.0, 36.0, 57.5, 36.5 ], "rotation": 270 }
+			},
+			"children": [
+				{
+					"name": "RHorn2",
+					"from": [ 0.0, 1.3, 0.0 ],
+					"to": [ 0.6, 1.8, 0.6 ],
+					"unwrapMode": 2,
+					"uv": [ 56.5, 34.0 ],
+					"rotationOrigin": [ 0.4, 1.3, 0.4 ],
+					"rotationX": 5.0,
+					"rotationY": -4.0,
+					"rotationZ": -3.0,
+					"faces": {
+						"north": { "texture": "#horn", "uv": [ 57.5, 34.5, 58.0, 35.0 ] },
+						"east": { "texture": "#horn", "uv": [ 57.0, 34.5, 57.5, 35.0 ] },
+						"south": { "texture": "#horn", "uv": [ 56.5, 34.5, 57.0, 35.0 ] },
+						"west": { "texture": "#horn", "uv": [ 58.0, 34.5, 58.5, 35.0 ] },
+						"up": { "texture": "#horn", "uv": [ 57.0, 34.0, 57.5, 34.5 ], "rotation": 270 }
+					}
+				}
+			]
+		},
+		{
+			"name": "LHorn1",
+			"stepParentName": "AntlerBase",
+			"from": [ -0.1, 0.3, 0.3 ],
+			"to": [ 0.6, 1.8, 1.0 ],
+			"unwrapMode": 2,
+			"uv": [ 54.5, 36.0 ],
+			"rotationOrigin": [ 0.2, 0.3, 0.8 ],
+			"rotationX": 83.0,
+			"rotationY": 3.0,
+			"rotationZ": -65.0,
+			"faces": {
+				"north": { "texture": "#horn", "uv": [ 55.5, 36.5, 56.0, 38.0 ] },
+				"east": { "texture": "#horn", "uv": [ 55.0, 36.5, 55.5, 38.0 ] },
+				"south": { "texture": "#horn", "uv": [ 54.5, 36.5, 55.0, 38.0 ] },
+				"west": { "texture": "#horn", "uv": [ 56.0, 36.5, 56.5, 38.0 ] },
+				"up": { "texture": "#horn", "uv": [ 55.0, 36.0, 55.5, 36.5 ], "rotation": 270 }
+			},
+			"children": [
+				{
+					"name": "LHorn2",
+					"from": [ 0.0, 1.3, 0.0 ],
+					"to": [ 0.6, 1.8, 0.6 ],
+					"unwrapMode": 2,
+					"uv": [ 54.5, 34.0 ],
+					"rotationOrigin": [ 0.4, 1.3, 0.4 ],
+					"rotationX": -5.0,
+					"rotationY": 4.0,
+					"rotationZ": -3.0,
+					"faces": {
+						"north": { "texture": "#horn", "uv": [ 55.5, 34.5, 56.0, 35.0 ] },
+						"east": { "texture": "#horn", "uv": [ 55.0, 34.5, 55.5, 35.0 ] },
+						"south": { "texture": "#horn", "uv": [ 54.5, 34.5, 55.0, 35.0 ] },
+						"west": { "texture": "#horn", "uv": [ 56.0, 34.5, 56.5, 35.0 ] },
+						"up": { "texture": "#horn", "uv": [ 55.0, 34.0, 55.5, 34.5 ], "rotation": 270 }
+					}
+				}
+			]
+		}
+	],
+	"animations": [
+	]
+}

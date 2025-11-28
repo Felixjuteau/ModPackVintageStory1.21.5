@@ -1,0 +1,927 @@
+{
+	"editor": {
+		"collapsedPaths": "",
+		"allAngles": true,
+		"entityTextureMode": true
+	},
+	"textureWidth": 76,
+	"textureHeight": 80,
+	"textureSizes": {
+		"skin": [76,80],
+		"horn": [108,116]
+	},
+	"textures": {
+		"horn": "entity/bovinae/taurotragusderbianus-male"
+	},
+	"elements": [
+		{
+			"name": "Neck",
+			"from": [ 14.0, 10.0, 5.4 ],
+			"to": [ 21.0, 16.7, 10.7 ],
+			"unwrapMode": 2,
+			"autoUnwrap": false,
+			"uv": [ 5.5, 5.0 ],
+			"rotationOrigin": [ 19.4, 10.0, 8.0 ],
+			"rotationX": 10.0,
+			"rotationY": 10.0,
+			"rotationZ": 57.0,
+			"faces": {
+				"north": { "texture": "#skin", "uv": [ 18.0, 13.0, 25.0, 19.5 ], "windMode": [-1,-1,-1,-1], "windData": [0,0,1,0] },
+				"east": { "texture": "#skin", "uv": [ 13.0, 13.0, 18.0, 19.5 ], "windMode": [-1,-1,-1,-1], "windData": [1,0,0,1] },
+				"south": { "texture": "#skin", "uv": [ 6.0, 13.0, 13.0, 19.5 ] },
+				"west": { "texture": "#skin", "uv": [ 25.0, 13.0, 30.0, 19.5 ] },
+				"up": { "texture": "#skin", "uv": [ 2.5, 5.0, 7.5, 12.0 ], "rotation": 90 }
+			},
+			"children": [
+				{
+					"name": "Neck2",
+					"from": [ 1.4894, 4.9, 0.75 ],
+					"to": [ 6.4894, 11.6, 4.55 ],
+					"unwrapMode": 2,
+					"uv": [ 8.5, 1.0 ],
+					"rotationOrigin": [ 3.7, 5.1, 2.6 ],
+					"rotationX": 10.0,
+					"rotationY": 30.0,
+					"rotationZ": -22.0,
+					"faces": {
+						"north": { "texture": "#skin", "uv": [ 17.0, 6.0, 22.0, 12.5 ] },
+						"east": { "texture": "#skin", "uv": [ 13.5, 6.0, 17.0, 12.5 ] },
+						"south": { "texture": "#skin", "uv": [ 8.5, 6.0, 13.5, 12.5 ] },
+						"west": { "texture": "#skin", "uv": [ 22.0, 6.0, 25.5, 12.5 ] },
+						"up": { "texture": "#skin", "uv": [ 13.5, 1.0, 17.0, 6.0 ], "rotation": 270 }
+					},
+					"children": [
+						{
+							"name": "Head",
+							"from": [ 2.1, 1.9, -0.05 ],
+							"to": [ 5.2, 6.8, 3.85 ],
+							"unwrapMode": 4,
+							"uv": [ 4.0, 61.5 ],
+							"rotationOrigin": [ 5.0, 6.8, 1.9 ],
+							"rotationZ": -65.0,
+							"faces": {
+								"north": { "texture": "#skin", "uv": [ 4.0, 64.5, 7.0, 69.0 ] },
+								"east": { "texture": "#skin", "uv": [ 13.5, 64.5, 17.0, 69.0 ] },
+								"south": { "texture": "#skin", "uv": [ 10.5, 64.5, 13.5, 69.0 ] },
+								"west": { "texture": "#skin", "uv": [ 7.0, 64.5, 10.5, 69.0 ] },
+								"up": { "texture": "#skin", "uv": [ 7.0, 61.5, 10.5, 64.5 ], "rotation": 90 },
+								"down": { "texture": "#skin", "uv": [ 7.0, 69.0, 10.5, 72.0 ], "rotation": 90 }
+							},
+							"children": [
+								{
+									"name": "MouthUp",
+									"from": [ -4.5, 0.4, 0.95 ],
+									"to": [ 0.3, 1.5, 2.95 ],
+									"unwrapMode": 5,
+									"unwrapRotation": 1,
+									"uv": [ 11.5, 70.0 ],
+									"rotationOrigin": [ -0.4, 1.4, 1.95 ],
+									"rotationZ": 30.0,
+									"faces": {
+										"north": { "texture": "#skin", "uv": [ 11.5, 70.0, 12.5, 74.5 ], "rotation": 270 },
+										"south": { "texture": "#skin", "uv": [ 14.5, 70.0, 15.5, 74.5 ], "rotation": 90 },
+										"west": { "texture": "#skin", "uv": [ 12.5, 74.5, 14.5, 75.5 ] },
+										"up": { "texture": "#skin", "uv": [ 12.5, 70.0, 14.5, 74.5 ], "rotation": 90, "windMode": [-1,-1,-1,-1], "windData": [1,1,1,1] },
+										"down": { "texture": "#skin", "uv": [ 15.5, 70.0, 17.5, 74.5 ], "rotation": 270 }
+									},
+									"children": [
+										{
+											"name": "Nose",
+											"from": [ 0.5, -0.4, 0.1 ],
+											"to": [ 5.0, 1.8, 1.9 ],
+											"unwrapMode": 5,
+											"unwrapRotation": 1,
+											"uv": [ 1.0, 70.0 ],
+											"rotationOrigin": [ 0.5, 1.8, 0.6 ],
+											"rotationZ": 20.0,
+											"faces": {
+												"north": { "texture": "#skin", "uv": [ 1.0, 70.0, 3.0, 74.5 ], "rotation": 270, "windMode": [-1,-1,-1,-1], "windData": [1,1,1,1] },
+												"south": { "texture": "#skin", "uv": [ 4.5, 70.0, 6.5, 74.5 ], "rotation": 90 },
+												"west": { "texture": "#skin", "uv": [ 3.0, 74.5, 4.5, 76.5 ], "windMode": [-1,-1,-1,-1], "windData": [1,1,1,1] },
+												"up": { "texture": "#skin", "uv": [ 3.0, 70.0, 4.5, 74.5 ], "rotation": 90 }
+											},
+											"children": [
+												{
+													"name": "Snout",
+													"from": [ -1.2, 1.1, 0.05 ],
+													"to": [ 0.0, 2.2, 1.75 ],
+													"unwrapMode": 4,
+													"uv": [ 3.0, 58.5 ],
+													"rotationOrigin": [ 0.2, 2.3, 0.9 ],
+													"rotationZ": 8.0,
+													"faces": {
+														"north": { "texture": "#skin", "uv": [ 3.0, 59.5, 4.0, 60.5 ], "windMode": [-1,-1,-1,-1], "windData": [1,1,1,1] },
+														"east": { "texture": "#skin", "uv": [ 6.5, 59.5, 8.0, 60.5 ], "windMode": [-1,-1,-1,-1], "windData": [1,1,1,1] },
+														"south": { "texture": "#skin", "uv": [ 5.5, 59.5, 6.5, 60.5 ], "windMode": [-1,-1,-1,-1], "windData": [1,1,1,1] },
+														"west": { "texture": "#skin", "uv": [ 4.0, 59.5, 5.5, 60.5 ], "windMode": [-1,-1,-1,-1], "windData": [1,1,1,1] },
+														"up": { "texture": "#skin", "uv": [ 4.0, 58.5, 5.5, 59.5 ], "rotation": 90, "windMode": [-1,-1,-1,-1], "windData": [1,1,1,1] },
+														"down": { "texture": "#skin", "uv": [ 4.0, 60.5, 5.5, 61.5 ], "rotation": 90, "windMode": [-1,-1,-1,-1], "windData": [1,1,1,1] }
+													}
+												},
+												{
+													"name": "NoseBridge",
+													"from": [ 4.0, 0.3, -0.75 ],
+													"to": [ 6.1, 2.3, 2.55 ],
+													"unwrapMode": 5,
+													"unwrapRotation": 1,
+													"uv": [ 3.5, 46.5 ],
+													"rotationOrigin": [ 4.0, 2.4, -0.75 ],
+													"rotationZ": -4.0,
+													"faces": {
+														"north": { "texture": "#skin", "uv": [ 3.5, 48.5, 5.5, 50.5 ], "rotation": 270 },
+														"east": { "texture": "#skin", "uv": [ 5.5, 46.5, 8.5, 48.5 ], "rotation": 180 },
+														"south": { "texture": "#skin", "uv": [ 8.5, 48.5, 10.5, 50.5 ], "rotation": 90 },
+														"west": { "texture": "#skin", "uv": [ 5.5, 50.5, 8.5, 52.5 ] },
+														"up": { "texture": "#skin", "uv": [ 5.5, 48.5, 8.5, 50.5 ], "rotation": 90 }
+													},
+													"children": [
+														{
+															"name": "AntlerBase",
+															"from": [ 1.1, 1.1, 1.75 ],
+															"to": [ 1.1, 1.1, 1.75 ],
+															"uv": [ 0.0, 0.0 ],
+															"rotationOrigin": [ 1.1, 1.1, 1.75 ],
+															"faces": {
+															},
+															"children": [
+																{
+																	"name": "L Antler01",
+																	"from": [ 0.7, -1.3, 0.2 ],
+																	"to": [ 2.9, 0.5, 1.7 ],
+																	"unwrapMode": 5,
+																	"unwrapRotation": 1,
+																	"uv": [ 101.5, 61.0 ],
+																	"rotationOrigin": [ 0.7, -0.5, 1.1 ],
+																	"rotationY": -10.0,
+																	"rotationZ": 8.0,
+																	"faces": {
+																		"north": { "texture": "#horn", "uv": [ 101.5, 62.5, 103.0, 64.5 ], "rotation": 270 },
+																		"east": { "texture": "#horn", "uv": [ 103.0, 61.0, 104.5, 62.5 ], "rotation": 180 },
+																		"south": { "texture": "#horn", "uv": [ 104.5, 62.5, 106.0, 64.5 ], "rotation": 90 },
+																		"up": { "texture": "#horn", "uv": [ 103.0, 62.5, 104.5, 64.5 ], "rotation": 90 },
+																		"down": { "texture": "#horn", "uv": [ 106.0, 62.5, 107.5, 64.5 ], "rotation": 270, "windMode": [-1,-1,-1,-1], "windData": [1,1,1,1] }
+																	},
+																	"children": [
+																		{
+																			"name": "L Antler02",
+																			"from": [ 2.1, 0.0, 0.15 ],
+																			"to": [ 2.6, 1.8, 1.35 ],
+																			"unwrapMode": 5,
+																			"unwrapRotation": 1,
+																			"uv": [ 101.5, 59.0 ],
+																			"rotationOrigin": [ 2.1, 0.9, 0.9 ],
+																			"rotationX": 5.0,
+																			"rotationY": -1.0,
+																			"rotationZ": 2.0,
+																			"faces": {
+																				"north": { "texture": "#horn", "uv": [ 101.5, 60.5, 103.0, 61.0 ], "rotation": 270 },
+																				"east": { "texture": "#horn", "uv": [ 103.0, 59.0, 104.0, 60.5 ], "rotation": 180 },
+																				"south": { "texture": "#horn", "uv": [ 104.0, 60.5, 105.5, 61.0 ], "rotation": 90 },
+																				"up": { "texture": "#horn", "uv": [ 103.0, 60.5, 104.0, 61.0 ], "rotation": 90 },
+																				"down": { "texture": "#horn", "uv": [ 105.5, 60.5, 106.5, 61.0 ], "rotation": 270, "windMode": [-1,-1,-1,-1], "windData": [1,1,1,1] }
+																			},
+																			"children": [
+																				{
+																					"name": "L Antler03",
+																					"from": [ 0.3, 0.1, 0.1 ],
+																					"to": [ 0.8, 1.7, 1.2 ],
+																					"unwrapMode": 5,
+																					"unwrapRotation": 1,
+																					"uv": [ 101.5, 56.5 ],
+																					"rotationOrigin": [ 0.3, 0.9, 0.75 ],
+																					"rotationX": 1.0,
+																					"rotationZ": -2.0,
+																					"faces": {
+																						"north": { "texture": "#horn", "uv": [ 101.5, 58.0, 103.0, 58.5 ], "rotation": 270 },
+																						"east": { "texture": "#horn", "uv": [ 103.0, 56.5, 104.0, 58.0 ], "rotation": 180 },
+																						"south": { "texture": "#horn", "uv": [ 104.0, 58.0, 105.5, 58.5 ], "rotation": 90 },
+																						"up": { "texture": "#horn", "uv": [ 103.0, 58.0, 104.0, 58.5 ], "rotation": 90 },
+																						"down": { "texture": "#horn", "uv": [ 105.5, 58.0, 106.5, 58.5 ], "rotation": 270, "windMode": [-1,-1,-1,-1], "windData": [1,1,1,1] }
+																					},
+																					"children": [
+																						{
+																							"name": "L Antler04",
+																							"from": [ 0.2, 0.05, 0.05 ],
+																							"to": [ 0.7, 1.55, 1.05 ],
+																							"unwrapMode": 5,
+																							"unwrapRotation": 1,
+																							"uv": [ 101.5, 54.0 ],
+																							"rotationOrigin": [ 0.2, 0.8, 0.65 ],
+																							"rotationX": 1.0,
+																							"rotationY": -5.0,
+																							"rotationZ": 2.0,
+																							"faces": {
+																								"north": { "texture": "#horn", "uv": [ 101.5, 55.5, 103.0, 56.0 ], "rotation": 270 },
+																								"east": { "texture": "#horn", "uv": [ 103.0, 54.0, 104.0, 55.5 ], "rotation": 180 },
+																								"south": { "texture": "#horn", "uv": [ 104.0, 55.5, 105.5, 56.0 ], "rotation": 90 },
+																								"up": { "texture": "#horn", "uv": [ 103.0, 55.5, 104.0, 56.0 ], "rotation": 90 },
+																								"down": { "texture": "#horn", "uv": [ 105.5, 55.5, 106.5, 56.0 ], "rotation": 270, "windMode": [-1,-1,-1,-1], "windData": [1,1,1,1] }
+																							},
+																							"children": [
+																								{
+																									"name": "L Antler05",
+																									"from": [ 0.2, 0.1, 0.0 ],
+																									"to": [ 0.7, 1.4, 1.0 ],
+																									"unwrapMode": 5,
+																									"unwrapRotation": 1,
+																									"uv": [ 101.5, 52.0 ],
+																									"rotationOrigin": [ 0.2, 0.75, 0.5 ],
+																									"rotationX": 1.0,
+																									"rotationY": -5.0,
+																									"rotationZ": -2.0,
+																									"faces": {
+																										"north": { "texture": "#horn", "uv": [ 101.5, 53.0, 102.5, 53.5 ], "rotation": 270 },
+																										"east": { "texture": "#horn", "uv": [ 102.5, 52.0, 103.5, 53.0 ], "rotation": 180 },
+																										"south": { "texture": "#horn", "uv": [ 103.5, 53.0, 104.5, 53.5 ], "rotation": 90 },
+																										"up": { "texture": "#horn", "uv": [ 102.5, 53.0, 103.5, 53.5 ], "rotation": 90 },
+																										"down": { "texture": "#horn", "uv": [ 104.5, 53.0, 105.5, 53.5 ], "rotation": 270, "windMode": [-1,-1,-1,-1], "windData": [1,1,1,1] }
+																									},
+																									"children": [
+																										{
+																											"name": "L Antler06",
+																											"from": [ 0.2, 0.15, 0.05 ],
+																											"to": [ 0.7, 1.15, 0.95 ],
+																											"unwrapMode": 5,
+																											"unwrapRotation": 1,
+																											"uv": [ 101.5, 49.0 ],
+																											"rotationOrigin": [ 0.2, 0.65, 0.5 ],
+																											"rotationX": 5.0,
+																											"rotationY": -5.0,
+																											"rotationZ": -4.0,
+																											"faces": {
+																												"north": { "texture": "#horn", "uv": [ 101.5, 50.0, 102.5, 50.5 ], "rotation": 270 },
+																												"east": { "texture": "#horn", "uv": [ 102.5, 49.0, 103.0, 50.0 ], "rotation": 180 },
+																												"south": { "texture": "#horn", "uv": [ 103.0, 50.0, 104.0, 50.5 ], "rotation": 90 },
+																												"up": { "texture": "#horn", "uv": [ 102.5, 50.0, 103.0, 50.5 ], "rotation": 90 },
+																												"down": { "texture": "#horn", "uv": [ 104.0, 50.0, 104.5, 50.5 ], "rotation": 270, "windMode": [-1,-1,-1,-1], "windData": [1,1,1,1] }
+																											},
+																											"children": [
+																												{
+																													"name": "L Antler07",
+																													"from": [ 0.2, 0.05, 0.1 ],
+																													"to": [ 1.2, 0.95, 0.8 ],
+																													"unwrapMode": 5,
+																													"unwrapRotation": 1,
+																													"uv": [ 101.5, 48.0 ],
+																													"rotationOrigin": [ 0.2, 0.5, 0.45 ],
+																													"rotationX": 15.0,
+																													"rotationY": 5.0,
+																													"rotationZ": -20.0,
+																													"faces": {
+																														"north": { "texture": "#horn", "uv": [ 101.5, 48.5, 102.0, 49.5 ], "rotation": 270 },
+																														"east": { "texture": "#horn", "uv": [ 102.0, 48.0, 102.5, 48.5 ], "rotation": 180 },
+																														"south": { "texture": "#horn", "uv": [ 102.5, 48.5, 103.0, 49.5 ], "rotation": 90 },
+																														"up": { "texture": "#horn", "uv": [ 102.0, 48.5, 102.5, 49.5 ], "rotation": 90 },
+																														"down": { "texture": "#horn", "uv": [ 103.0, 48.5, 103.5, 49.5 ], "rotation": 270, "windMode": [-1,-1,-1,-1], "windData": [1,1,1,1] }
+																													},
+																													"children": [
+																														{
+																															"name": "L Antler08",
+																															"from": [ 0.7, 0.1, 0.05 ],
+																															"to": [ 1.7, 0.8, 0.65 ],
+																															"unwrapMode": 5,
+																															"unwrapRotation": 1,
+																															"uv": [ 101.5, 46.5 ],
+																															"rotationOrigin": [ 0.7, 0.45, 0.35 ],
+																															"rotationX": 15.0,
+																															"rotationY": 5.0,
+																															"rotationZ": -12.0,
+																															"faces": {
+																																"north": { "texture": "#horn", "uv": [ 101.5, 47.0, 102.0, 48.0 ], "rotation": 270 },
+																																"east": { "texture": "#horn", "uv": [ 102.0, 46.5, 102.5, 47.0 ], "rotation": 180 },
+																																"south": { "texture": "#horn", "uv": [ 102.5, 47.0, 103.0, 48.0 ], "rotation": 90 },
+																																"up": { "texture": "#horn", "uv": [ 102.0, 47.0, 102.5, 48.0 ], "rotation": 90 },
+																																"down": { "texture": "#horn", "uv": [ 103.0, 47.0, 103.5, 48.0 ], "rotation": 270, "windMode": [-1,-1,-1,-1], "windData": [1,1,1,1] }
+																															},
+																															"children": [
+																																{
+																																	"name": "L Antler09",
+																																	"from": [ 0.7, 0.05, 0.05 ],
+																																	"to": [ 1.7, 0.65, 0.55 ],
+																																	"unwrapMode": 5,
+																																	"unwrapRotation": 1,
+																																	"uv": [ 101.5, 45.5 ],
+																																	"rotationOrigin": [ 0.7, 0.35, 0.3 ],
+																																	"rotationX": 15.0,
+																																	"rotationY": 5.0,
+																																	"rotationZ": -5.0,
+																																	"faces": {
+																																		"north": { "texture": "#horn", "uv": [ 101.5, 46.0, 102.0, 47.0 ], "rotation": 270 },
+																																		"east": { "texture": "#horn", "uv": [ 102.0, 45.5, 102.5, 46.0 ], "rotation": 180 },
+																																		"south": { "texture": "#horn", "uv": [ 102.5, 46.0, 103.0, 47.0 ], "rotation": 90 },
+																																		"up": { "texture": "#horn", "uv": [ 102.0, 46.0, 102.5, 47.0 ], "rotation": 90 },
+																																		"down": { "texture": "#horn", "uv": [ 103.0, 46.0, 103.5, 47.0 ], "rotation": 270, "windMode": [-1,-1,-1,-1], "windData": [1,1,1,1] }
+																																	}
+																																}
+																															]
+																														}
+																													]
+																												}
+																											]
+																										}
+																									]
+																								}
+																							]
+																						}
+																					]
+																				}
+																			]
+																		}
+																	]
+																},
+																{
+																	"name": "R Antler01",
+																	"from": [ 0.7, -1.3, -1.7 ],
+																	"to": [ 2.9, 0.5, -0.2 ],
+																	"unwrapMode": 5,
+																	"unwrapRotation": 1,
+																	"uv": [ 101.5, 61.0 ],
+																	"rotationOrigin": [ 0.7, -0.5, -1.1 ],
+																	"rotationY": 10.0,
+																	"rotationZ": 8.0,
+																	"faces": {
+																		"north": { "texture": "#horn", "uv": [ 101.5, 62.5, 103.0, 64.5 ], "rotation": 270 },
+																		"east": { "texture": "#horn", "uv": [ 103.0, 61.0, 104.5, 62.5 ], "rotation": 180 },
+																		"south": { "texture": "#horn", "uv": [ 104.5, 62.5, 106.0, 64.5 ], "rotation": 90 },
+																		"up": { "texture": "#horn", "uv": [ 103.0, 62.5, 104.5, 64.5 ], "rotation": 90 },
+																		"down": { "texture": "#horn", "uv": [ 106.0, 62.5, 107.5, 64.5 ], "rotation": 270, "windMode": [-1,-1,-1,-1], "windData": [1,1,1,1] }
+																	},
+																	"children": [
+																		{
+																			"name": "R Antler02",
+																			"from": [ 2.1, 0.0, 0.15 ],
+																			"to": [ 2.6, 1.8, 1.35 ],
+																			"unwrapMode": 5,
+																			"unwrapRotation": 1,
+																			"uv": [ 101.5, 59.0 ],
+																			"rotationOrigin": [ 2.1, 0.9, 0.6 ],
+																			"rotationX": -5.0,
+																			"rotationY": 1.0,
+																			"rotationZ": 2.0,
+																			"faces": {
+																				"north": { "texture": "#horn", "uv": [ 101.5, 60.5, 103.0, 61.0 ], "rotation": 270 },
+																				"east": { "texture": "#horn", "uv": [ 103.0, 59.0, 104.0, 60.5 ], "rotation": 180 },
+																				"south": { "texture": "#horn", "uv": [ 104.0, 60.5, 105.5, 61.0 ], "rotation": 90 },
+																				"up": { "texture": "#horn", "uv": [ 103.0, 60.5, 104.0, 61.0 ], "rotation": 90 },
+																				"down": { "texture": "#horn", "uv": [ 105.5, 60.5, 106.5, 61.0 ], "rotation": 270, "windMode": [-1,-1,-1,-1], "windData": [1,1,1,1] }
+																			},
+																			"children": [
+																				{
+																					"name": "R Antler03",
+																					"from": [ 0.3, 0.1, 0.1 ],
+																					"to": [ 0.8, 1.7, 1.2 ],
+																					"unwrapMode": 5,
+																					"unwrapRotation": 1,
+																					"uv": [ 102.5, 56.5 ],
+																					"rotationOrigin": [ 0.3, 0.9, 0.45 ],
+																					"rotationX": -1.0,
+																					"rotationZ": -2.0,
+																					"faces": {
+																						"north": { "texture": "#horn", "uv": [ 102.5, 58.0, 104.0, 58.5 ], "rotation": 270 },
+																						"east": { "texture": "#horn", "uv": [ 104.0, 56.5, 105.0, 58.0 ], "rotation": 180 },
+																						"south": { "texture": "#horn", "uv": [ 105.0, 58.0, 106.5, 58.5 ], "rotation": 90 },
+																						"up": { "texture": "#horn", "uv": [ 104.0, 58.0, 105.0, 58.5 ], "rotation": 90 },
+																						"down": { "texture": "#horn", "uv": [ 106.5, 58.0, 107.5, 58.5 ], "rotation": 270, "windMode": [-1,-1,-1,-1], "windData": [1,1,1,1] }
+																					},
+																					"children": [
+																						{
+																							"name": "R Antler04",
+																							"from": [ 0.2, 0.05, 0.15 ],
+																							"to": [ 0.7, 1.55, 1.15 ],
+																							"unwrapMode": 5,
+																							"unwrapRotation": 1,
+																							"uv": [ 102.5, 54.0 ],
+																							"rotationOrigin": [ 0.2, 0.75, 0.75 ],
+																							"rotationX": -1.0,
+																							"rotationY": 5.0,
+																							"rotationZ": 2.0,
+																							"faces": {
+																								"north": { "texture": "#horn", "uv": [ 102.5, 55.5, 104.0, 56.0 ], "rotation": 270 },
+																								"east": { "texture": "#horn", "uv": [ 104.0, 54.0, 105.0, 55.5 ], "rotation": 180 },
+																								"south": { "texture": "#horn", "uv": [ 105.0, 55.5, 106.5, 56.0 ], "rotation": 90 },
+																								"up": { "texture": "#horn", "uv": [ 104.0, 55.5, 105.0, 56.0 ], "rotation": 90 },
+																								"down": { "texture": "#horn", "uv": [ 106.5, 55.5, 107.5, 56.0 ], "rotation": 270, "windMode": [-1,-1,-1,-1], "windData": [1,1,1,1] }
+																							},
+																							"children": [
+																								{
+																									"name": "R Antler05",
+																									"from": [ 0.2, 0.1, 0.0 ],
+																									"to": [ 0.7, 1.4, 1.0 ],
+																									"unwrapMode": 3,
+																									"unwrapRotation": 1,
+																									"uv": [ 103.5, 52.0 ],
+																									"rotationOrigin": [ 0.2, 0.75, 0.5 ],
+																									"rotationX": -1.0,
+																									"rotationY": 5.0,
+																									"rotationZ": -2.0,
+																									"faces": {
+																										"north": { "texture": "#horn", "uv": [ 106.5, 53.0, 107.5, 53.5 ], "rotation": 270 },
+																										"east": { "texture": "#horn", "uv": [ 104.5, 52.0, 105.5, 53.0 ], "rotation": 90 },
+																										"south": { "texture": "#horn", "uv": [ 104.5, 53.0, 105.5, 53.5 ], "rotation": 90 },
+																										"up": { "texture": "#horn", "uv": [ 103.5, 53.0, 104.5, 53.5 ], "rotation": 90 },
+																										"down": { "texture": "#horn", "uv": [ 105.5, 53.0, 106.5, 53.5 ], "rotation": 270, "windMode": [-1,-1,-1,-1], "windData": [1,1,1,1] }
+																									},
+																									"children": [
+																										{
+																											"name": "R Antler06",
+																											"from": [ 0.2, 0.15, 0.05 ],
+																											"to": [ 0.7, 1.15, 0.95 ],
+																											"unwrapMode": 3,
+																											"unwrapRotation": 1,
+																											"uv": [ 104.5, 49.5 ],
+																											"rotationOrigin": [ 0.2, 0.65, 0.5 ],
+																											"rotationX": -5.0,
+																											"rotationY": 5.0,
+																											"rotationZ": -4.0,
+																											"faces": {
+																												"north": { "texture": "#horn", "uv": [ 106.5, 50.0, 107.5, 50.5 ], "rotation": 270 },
+																												"east": { "texture": "#horn", "uv": [ 105.0, 49.5, 106.0, 50.0 ], "rotation": 90 },
+																												"south": { "texture": "#horn", "uv": [ 105.0, 50.0, 106.0, 50.5 ], "rotation": 90 },
+																												"up": { "texture": "#horn", "uv": [ 104.5, 50.0, 105.0, 50.5 ], "rotation": 90 },
+																												"down": { "texture": "#horn", "uv": [ 106.0, 50.0, 106.5, 50.5 ], "rotation": 270, "windMode": [-1,-1,-1,-1], "windData": [1,1,1,1] }
+																											},
+																											"children": [
+																												{
+																													"name": "R Antler07",
+																													"from": [ 0.2, 0.05, 0.1 ],
+																													"to": [ 1.2, 0.95, 0.8 ],
+																													"unwrapMode": 3,
+																													"unwrapRotation": 1,
+																													"uv": [ 105.5, 48.0 ],
+																													"rotationOrigin": [ 0.2, 0.5, 0.45 ],
+																													"rotationX": -15.0,
+																													"rotationY": -5.0,
+																													"rotationZ": -20.0,
+																													"faces": {
+																														"north": { "texture": "#horn", "uv": [ 107.0, 48.5, 107.5, 49.5 ], "rotation": 270 },
+																														"east": { "texture": "#horn", "uv": [ 106.0, 48.0, 106.5, 48.5 ], "rotation": 90 },
+																														"south": { "texture": "#horn", "uv": [ 106.0, 48.5, 106.5, 49.5 ], "rotation": 90 },
+																														"up": { "texture": "#horn", "uv": [ 105.5, 48.5, 106.0, 49.5 ], "rotation": 90 },
+																														"down": { "texture": "#horn", "uv": [ 106.5, 48.5, 107.0, 49.5 ], "rotation": 270, "windMode": [-1,-1,-1,-1], "windData": [1,1,1,1] }
+																													},
+																													"children": [
+																														{
+																															"name": "R Antler08",
+																															"from": [ 0.7, 0.1, 0.05 ],
+																															"to": [ 1.7, 0.8, 0.65 ],
+																															"unwrapMode": 3,
+																															"unwrapRotation": 1,
+																															"uv": [ 105.5, 46.5 ],
+																															"rotationOrigin": [ 0.7, 0.45, 0.35 ],
+																															"rotationX": -15.0,
+																															"rotationY": -5.0,
+																															"rotationZ": -12.0,
+																															"faces": {
+																																"north": { "texture": "#horn", "uv": [ 107.0, 47.0, 107.5, 48.0 ], "rotation": 270 },
+																																"east": { "texture": "#horn", "uv": [ 106.0, 46.5, 106.5, 47.0 ], "rotation": 90 },
+																																"south": { "texture": "#horn", "uv": [ 106.0, 47.0, 106.5, 48.0 ], "rotation": 90 },
+																																"up": { "texture": "#horn", "uv": [ 105.5, 47.0, 106.0, 48.0 ], "rotation": 90 },
+																																"down": { "texture": "#horn", "uv": [ 106.5, 47.0, 107.0, 48.0 ], "rotation": 270, "windMode": [-1,-1,-1,-1], "windData": [1,1,1,1] }
+																															},
+																															"children": [
+																																{
+																																	"name": "R Antler09",
+																																	"from": [ 0.7, 0.05, 0.05 ],
+																																	"to": [ 1.7, 0.65, 0.55 ],
+																																	"unwrapMode": 3,
+																																	"unwrapRotation": 1,
+																																	"uv": [ 105.5, 45.5 ],
+																																	"rotationOrigin": [ 0.7, 0.35, 0.3 ],
+																																	"rotationX": -15.0,
+																																	"rotationY": -5.0,
+																																	"rotationZ": -5.0,
+																																	"faces": {
+																																		"north": { "texture": "#horn", "uv": [ 107.0, 46.0, 107.5, 47.0 ], "rotation": 270 },
+																																		"east": { "texture": "#horn", "uv": [ 106.0, 45.5, 106.5, 46.0 ], "rotation": 90 },
+																																		"south": { "texture": "#horn", "uv": [ 106.0, 46.0, 106.5, 47.0 ], "rotation": 90 },
+																																		"up": { "texture": "#horn", "uv": [ 105.5, 46.0, 106.0, 47.0 ], "rotation": 90 },
+																																		"down": { "texture": "#horn", "uv": [ 106.5, 46.0, 107.0, 47.0 ], "rotation": 270, "windMode": [-1,-1,-1,-1], "windData": [1,1,1,1] }
+																																	}
+																																}
+																															]
+																														}
+																													]
+																												}
+																											]
+																										}
+																									]
+																								}
+																							]
+																						}
+																					]
+																				}
+																			]
+																		}
+																	]
+																}
+															]
+														}
+													]
+												}
+											]
+										}
+									]
+								},
+								{
+									"name": "L Ear",
+									"from": [ 1.6, 4.3, 2.9 ],
+									"to": [ 2.0, 6.9, 4.2 ],
+									"unwrapMode": 4,
+									"uv": [ 54.5, 70.5 ],
+									"rotationOrigin": [ 1.8, 4.3, 3.3 ],
+									"rotationX": 61.0,
+									"rotationY": 15.0,
+									"faces": {
+										"north": { "texture": "#skin", "uv": [ 54.5, 71.0, 55.0, 73.5 ], "windMode": [-1,-1,-1,-1], "windData": [1,1,1,1] },
+										"east": { "texture": "#skin", "uv": [ 56.5, 71.0, 57.5, 73.5 ] },
+										"south": { "texture": "#skin", "uv": [ 56.0, 71.0, 56.5, 73.5 ], "windMode": [-1,-1,-1,-1], "windData": [1,1,1,1] },
+										"west": { "texture": "#skin", "uv": [ 55.0, 71.0, 56.0, 73.5 ] },
+										"up": { "texture": "#skin", "uv": [ 55.0, 70.5, 56.0, 71.0 ], "rotation": 90 },
+										"down": { "texture": "#skin", "uv": [ 55.0, 73.5, 56.0, 74.0 ], "rotation": 90 }
+									},
+									"children": [
+										{
+											"name": "L Ear3",
+											"from": [ 0.0, 2.6, 0.0 ],
+											"to": [ 0.4, 4.4, 1.0 ],
+											"unwrapMode": 4,
+											"uv": [ 54.5, 67.5 ],
+											"rotationOrigin": [ 0.2, 2.6, 0.0 ],
+											"rotationX": 26.0,
+											"rotationY": 1.0,
+											"faces": {
+												"north": { "texture": "#skin", "uv": [ 54.5, 68.0, 55.0, 69.5 ] },
+												"east": { "texture": "#skin", "uv": [ 56.5, 68.0, 57.5, 69.5 ] },
+												"south": { "texture": "#skin", "uv": [ 56.0, 68.0, 56.5, 69.5 ] },
+												"west": { "texture": "#skin", "uv": [ 55.0, 68.0, 56.0, 69.5 ] },
+												"up": { "texture": "#skin", "uv": [ 55.0, 67.5, 56.0, 68.0 ], "rotation": 90 },
+												"down": { "texture": "#skin", "uv": [ 55.0, 69.5, 56.0, 70.0 ], "rotation": 90 }
+											}
+										},
+										{
+											"name": "L Ear2",
+											"from": [ 0.0, 2.4, 1.1 ],
+											"to": [ 0.4, 3.8, 2.4 ],
+											"unwrapMode": 4,
+											"uv": [ 51.0, 68.0 ],
+											"rotationOrigin": [ 0.2, 2.4, 2.0 ],
+											"rotationX": -31.0,
+											"rotationY": -1.0,
+											"faces": {
+												"north": { "texture": "#skin", "uv": [ 51.0, 68.5, 51.5, 69.5 ] },
+												"east": { "texture": "#skin", "uv": [ 53.0, 68.5, 54.0, 69.5 ] },
+												"south": { "texture": "#skin", "uv": [ 52.5, 68.5, 53.0, 69.5 ] },
+												"west": { "texture": "#skin", "uv": [ 51.5, 68.5, 52.5, 69.5 ] },
+												"up": { "texture": "#skin", "uv": [ 51.5, 68.0, 52.5, 68.5 ], "rotation": 90 },
+												"down": { "texture": "#skin", "uv": [ 51.5, 69.5, 52.5, 70.0 ], "rotation": 90 }
+											},
+											"children": [
+												{
+													"name": "L Ear1",
+													"from": [ 0.0, -2.6, 0.0 ],
+													"to": [ 0.4, 0.0, 1.3 ],
+													"unwrapMode": 4,
+													"uv": [ 51.0, 70.5 ],
+													"rotationOrigin": [ 0.2, 0.0, 1.3 ],
+													"rotationX": 55.0,
+													"rotationY": -1.0,
+													"faces": {
+														"north": { "texture": "#skin", "uv": [ 51.0, 71.0, 51.5, 73.5 ] },
+														"east": { "texture": "#skin", "uv": [ 53.0, 71.0, 54.0, 73.5 ] },
+														"south": { "texture": "#skin", "uv": [ 52.5, 71.0, 53.0, 73.5 ] },
+														"west": { "texture": "#skin", "uv": [ 51.5, 71.0, 52.5, 73.5 ] },
+														"up": { "texture": "#skin", "uv": [ 51.5, 70.5, 52.5, 71.0 ], "rotation": 90 },
+														"down": { "texture": "#skin", "uv": [ 51.5, 73.5, 52.5, 74.0 ], "rotation": 90 }
+													}
+												}
+											]
+										}
+									]
+								},
+								{
+									"name": "R Eye",
+									"from": [ -0.01, 3.2, -0.01 ],
+									"to": [ 0.79, 3.6, 0.39 ],
+									"unwrapMode": 5,
+									"uv": [ 1.5, 52.5 ],
+									"rotationOrigin": [ -0.01, 3.6, -0.01 ],
+									"faces": {
+										"north": { "texture": "#skin", "uv": [ 2.0, 52.5, 2.5, 53.0 ], "rotation": 180 },
+										"east": { "texture": "#skin", "uv": [ 2.5, 53.0, 3.0, 53.5 ], "rotation": 90 },
+										"west": { "texture": "#skin", "uv": [ 1.5, 53.0, 2.0, 53.5 ], "rotation": 270 },
+										"up": { "texture": "#skin", "uv": [ 2.0, 53.0, 2.5, 53.5 ] },
+										"down": { "texture": "#skin", "uv": [ 3.0, 53.0, 3.5, 53.5 ] }
+									},
+									"children": [
+										{
+											"name": "R Eye2",
+											"from": [ 0.0, 0.4, 0.0 ],
+											"to": [ 0.8, 0.8, 0.4 ],
+											"unwrapMode": 5,
+											"uv": [ 1.5, 50.5 ],
+											"rotationOrigin": [ 0.0, 0.8, 0.0 ],
+											"faces": {
+												"north": { "texture": "#skin", "uv": [ 2.0, 50.5, 2.5, 51.0 ], "rotation": 180 },
+												"east": { "texture": "#skin", "uv": [ 2.5, 51.0, 3.0, 51.5 ], "rotation": 90 },
+												"west": { "texture": "#skin", "uv": [ 1.5, 51.0, 2.0, 51.5 ], "rotation": 270 },
+												"up": { "texture": "#skin", "uv": [ 2.0, 51.0, 2.5, 51.5 ] },
+												"down": { "texture": "#skin", "uv": [ 3.0, 51.0, 3.5, 51.5 ] }
+											},
+											"children": [
+												{
+													"name": "R Pupil",
+													"from": [ -0.01, -0.2, -0.01 ],
+													"to": [ 0.39, 0.2, 0.19 ],
+													"unwrapMode": 5,
+													"uv": [ 1.5, 54.5 ],
+													"rotationOrigin": [ -0.01, -0.2, -0.01 ],
+													"faces": {
+														"north": { "texture": "#skin", "uv": [ 2.0, 54.5, 2.5, 55.0 ], "rotation": 180, "windMode": [-1,-1,-1,-1], "windData": [1,1,1,1] },
+														"east": { "texture": "#skin", "uv": [ 2.5, 55.0, 3.0, 55.5 ], "rotation": 90 },
+														"west": { "texture": "#skin", "uv": [ 1.5, 55.0, 2.0, 55.5 ], "rotation": 270 },
+														"up": { "texture": "#skin", "uv": [ 2.0, 55.0, 2.5, 55.5 ] },
+														"down": { "texture": "#skin", "uv": [ 3.0, 55.0, 3.5, 55.5 ] }
+													}
+												}
+											]
+										}
+									]
+								},
+								{
+									"name": "R Ear",
+									"from": [ 1.6, 4.3, -0.3 ],
+									"to": [ 2.0, 6.9, 1.0 ],
+									"unwrapMode": 4,
+									"uv": [ 68.0, 40.0 ],
+									"rotationOrigin": [ 1.8, 4.3, 0.6 ],
+									"rotationX": -66.0,
+									"rotationY": -23.0,
+									"faces": {
+										"north": { "texture": "#skin", "uv": [ 68.0, 40.5, 68.5, 43.0 ] },
+										"east": { "texture": "#skin", "uv": [ 70.0, 40.5, 71.0, 43.0 ] },
+										"south": { "texture": "#skin", "uv": [ 69.5, 40.5, 70.0, 43.0 ], "windMode": [-1,-1,-1,-1], "windData": [1,1,1,1] },
+										"west": { "texture": "#skin", "uv": [ 68.5, 40.5, 69.5, 43.0 ] },
+										"up": { "texture": "#skin", "uv": [ 68.5, 40.0, 69.5, 40.5 ], "rotation": 90 },
+										"down": { "texture": "#skin", "uv": [ 68.5, 43.0, 69.5, 43.5 ], "rotation": 90 }
+									},
+									"children": [
+										{
+											"name": "R Ear2",
+											"from": [ 0.0, 2.4, -1.1 ],
+											"to": [ 0.4, 3.8, 0.2 ],
+											"unwrapMode": 4,
+											"uv": [ 71.5, 37.5 ],
+											"rotationOrigin": [ 0.2, 2.4, -0.7 ],
+											"rotationX": 31.0,
+											"rotationY": 1.0,
+											"faces": {
+												"north": { "texture": "#skin", "uv": [ 71.5, 38.0, 72.0, 39.0 ] },
+												"east": { "texture": "#skin", "uv": [ 73.5, 38.0, 74.5, 39.0 ] },
+												"south": { "texture": "#skin", "uv": [ 73.0, 38.0, 73.5, 39.0 ] },
+												"west": { "texture": "#skin", "uv": [ 72.0, 38.0, 73.0, 39.0 ] },
+												"up": { "texture": "#skin", "uv": [ 72.0, 37.5, 73.0, 38.0 ], "rotation": 90 },
+												"down": { "texture": "#skin", "uv": [ 72.0, 39.0, 73.0, 39.5 ], "rotation": 90 }
+											},
+											"children": [
+												{
+													"name": "R Ear1",
+													"from": [ 0.0, -2.6, 0.0 ],
+													"to": [ 0.4, 0.0, 1.3 ],
+													"unwrapMode": 4,
+													"uv": [ 71.5, 40.0 ],
+													"rotationOrigin": [ 0.2, 0.0, 0.0 ],
+													"rotationX": -55.0,
+													"rotationY": 1.0,
+													"faces": {
+														"north": { "texture": "#skin", "uv": [ 71.5, 40.5, 72.0, 43.0 ] },
+														"east": { "texture": "#skin", "uv": [ 73.5, 40.5, 74.5, 43.0 ] },
+														"south": { "texture": "#skin", "uv": [ 73.0, 40.5, 73.5, 43.0 ] },
+														"west": { "texture": "#skin", "uv": [ 72.0, 40.5, 73.0, 43.0 ] },
+														"up": { "texture": "#skin", "uv": [ 72.0, 40.0, 73.0, 40.5 ], "rotation": 90 },
+														"down": { "texture": "#skin", "uv": [ 72.0, 43.0, 73.0, 43.5 ], "rotation": 90 }
+													}
+												}
+											]
+										},
+										{
+											"name": "R Ear3",
+											"from": [ 0.0, 2.6, 0.3 ],
+											"to": [ 0.4, 4.4, 1.3 ],
+											"unwrapMode": 4,
+											"uv": [ 68.0, 37.0 ],
+											"rotationOrigin": [ 0.2, 2.6, 1.3 ],
+											"rotationX": -26.0,
+											"rotationY": -1.0,
+											"faces": {
+												"north": { "texture": "#skin", "uv": [ 68.0, 37.5, 68.5, 39.0 ] },
+												"east": { "texture": "#skin", "uv": [ 70.0, 37.5, 71.0, 39.0 ] },
+												"south": { "texture": "#skin", "uv": [ 69.5, 37.5, 70.0, 39.0 ] },
+												"west": { "texture": "#skin", "uv": [ 68.5, 37.5, 69.5, 39.0 ] },
+												"up": { "texture": "#skin", "uv": [ 68.5, 37.0, 69.5, 37.5 ], "rotation": 90 },
+												"down": { "texture": "#skin", "uv": [ 68.5, 39.0, 69.5, 39.5 ], "rotation": 90 }
+											}
+										}
+									]
+								},
+								{
+									"name": "L Eye",
+									"from": [ -0.01, 3.2, 3.51 ],
+									"to": [ 0.79, 3.6, 3.91 ],
+									"unwrapMode": 5,
+									"uv": [ 1.5, 53.0 ],
+									"rotationOrigin": [ -0.01, 3.5, 3.51 ],
+									"faces": {
+										"east": { "texture": "#skin", "uv": [ 2.5, 53.0, 3.0, 53.5 ], "rotation": 90 },
+										"south": { "texture": "#skin", "uv": [ 2.0, 53.5, 2.5, 54.0 ] },
+										"west": { "texture": "#skin", "uv": [ 1.5, 53.0, 2.0, 53.5 ], "rotation": 270 },
+										"up": { "texture": "#skin", "uv": [ 2.0, 53.0, 2.5, 53.5 ] },
+										"down": { "texture": "#skin", "uv": [ 3.0, 53.0, 3.5, 53.5 ] }
+									},
+									"children": [
+										{
+											"name": "L Eye2",
+											"from": [ 0.0, 0.4, 0.0 ],
+											"to": [ 0.8, 0.8, 0.4 ],
+											"unwrapMode": 5,
+											"uv": [ 1.5, 51.0 ],
+											"rotationOrigin": [ 0.0, 1.0, -0.2 ],
+											"faces": {
+												"east": { "texture": "#skin", "uv": [ 2.5, 51.0, 3.0, 51.5 ], "rotation": 90 },
+												"south": { "texture": "#skin", "uv": [ 2.0, 51.5, 2.5, 52.0 ] },
+												"west": { "texture": "#skin", "uv": [ 1.5, 51.0, 2.0, 51.5 ], "rotation": 270 },
+												"up": { "texture": "#skin", "uv": [ 2.0, 51.0, 2.5, 51.5 ] },
+												"down": { "texture": "#skin", "uv": [ 3.0, 51.0, 3.5, 51.5 ] }
+											},
+											"children": [
+												{
+													"name": "L Pupil",
+													"from": [ -0.01, -0.2, 0.21 ],
+													"to": [ 0.39, 0.2, 0.41 ],
+													"unwrapMode": 5,
+													"uv": [ 1.5, 55.0 ],
+													"rotationOrigin": [ -0.01, -0.2, 0.21 ],
+													"faces": {
+														"east": { "texture": "#skin", "uv": [ 2.5, 55.0, 3.0, 55.5 ], "rotation": 90 },
+														"south": { "texture": "#skin", "uv": [ 2.0, 55.5, 2.5, 56.0 ] },
+														"west": { "texture": "#skin", "uv": [ 1.5, 55.0, 2.0, 55.5 ], "rotation": 270 },
+														"up": { "texture": "#skin", "uv": [ 2.0, 55.0, 2.5, 55.5 ] },
+														"down": { "texture": "#skin", "uv": [ 3.0, 55.0, 3.5, 55.5 ] }
+													}
+												}
+											]
+										}
+									]
+								},
+								{
+									"name": "Jaw",
+									"from": [ -2.1, -0.5, 1.05 ],
+									"to": [ 2.0, 1.3, 2.85 ],
+									"unwrapMode": 5,
+									"unwrapRotation": 1,
+									"uv": [ 4.5, 53.5 ],
+									"rotationOrigin": [ 1.4, 0.5, 1.9 ],
+									"rotationZ": 16.0,
+									"faces": {
+										"north": { "texture": "#skin", "uv": [ 4.5, 53.5, 6.0, 57.5 ], "rotation": 270 },
+										"south": { "texture": "#skin", "uv": [ 7.5, 53.5, 9.0, 57.5 ], "rotation": 90 },
+										"west": { "texture": "#skin", "uv": [ 6.0, 57.5, 7.5, 59.0 ] },
+										"up": { "texture": "#skin", "uv": [ 6.0, 53.5, 7.5, 57.5 ], "rotation": 90 },
+										"down": { "texture": "#skin", "uv": [ 9.0, 53.5, 10.5, 57.5 ], "rotation": 270 }
+									},
+									"children": [
+										{
+											"name": "Jaw2",
+											"from": [ -1.6, 0.3, 0.05 ],
+											"to": [ 0.2, 1.2, 1.75 ],
+											"unwrapMode": 5,
+											"unwrapRotation": 1,
+											"uv": [ 2.5, 62.0 ],
+											"rotationOrigin": [ 0.0, 1.1, 0.9 ],
+											"rotationX": 1.0,
+											"rotationZ": 17.0,
+											"faces": {
+												"north": { "texture": "#skin", "uv": [ 2.5, 62.0, 3.0, 63.5 ], "rotation": 270 },
+												"south": { "texture": "#skin", "uv": [ 4.5, 62.0, 5.0, 63.5 ], "rotation": 90 },
+												"west": { "texture": "#skin", "uv": [ 3.0, 63.5, 4.5, 64.0 ] },
+												"up": { "texture": "#skin", "uv": [ 3.0, 62.0, 4.5, 63.5 ], "rotation": 90 },
+												"down": { "texture": "#skin", "uv": [ 5.0, 62.0, 6.5, 63.5 ], "rotation": 270 }
+											}
+										},
+										{
+											"name": "Tongue",
+											"from": [ -1.2, 0.7, 0.2 ],
+											"to": [ 0.6, 1.5, 1.6 ],
+											"unwrapMode": 5,
+											"unwrapRotation": 1,
+											"uv": [ 17.5, 64.5 ],
+											"rotationOrigin": [ 0.5, 1.6, 0.9 ],
+											"rotationZ": 14.0,
+											"faces": {
+												"north": { "texture": "#skin", "uv": [ 17.5, 64.5, 18.0, 66.0 ], "rotation": 270 },
+												"south": { "texture": "#skin", "uv": [ 19.0, 64.5, 19.5, 66.0 ], "rotation": 90 },
+												"west": { "texture": "#skin", "uv": [ 18.0, 66.0, 19.0, 66.5 ] },
+												"up": { "texture": "#skin", "uv": [ 18.0, 64.5, 19.0, 66.0 ], "rotation": 90 },
+												"down": { "texture": "#skin", "uv": [ 19.5, 64.5, 20.5, 66.0 ], "rotation": 270 }
+											}
+										}
+									]
+								}
+							]
+						},
+						{
+							"name": "Neckmane",
+							"from": [ 5.0, 2.6, 1.9 ],
+							"to": [ 6.0, 7.0, 1.9 ],
+							"shade": false,
+							"renderPass": 1,
+							"unwrapMode": 1,
+							"unwrapRotation": 1,
+							"uv": [ 21.0, 69.5 ],
+							"rotationOrigin": [ 5.0, 2.6, 1.9 ],
+							"rotationY": 4.0,
+							"rotationZ": 4.0,
+							"faces": {
+								"north": { "texture": "#skin", "uv": [ 21.0, 69.5, 25.0, 70.5 ], "rotation": 90 }
+							}
+						},
+						{
+							"name": "Neckmane2",
+							"from": [ 5.0, 0.9, 1.8 ],
+							"to": [ 6.1, 4.4, 1.8 ],
+							"shade": false,
+							"renderPass": 1,
+							"unwrapMode": 1,
+							"unwrapRotation": 1,
+							"uv": [ 25.0, 69.5 ],
+							"rotationOrigin": [ 5.0, 0.9, 1.8 ],
+							"rotationY": -4.0,
+							"rotationZ": 6.0,
+							"faces": {
+								"north": { "texture": "#skin", "uv": [ 25.0, 69.5, 28.5, 70.5 ], "rotation": 90 }
+							}
+						},
+						{
+							"name": "Dewlap1",
+							"from": [ -3.6, -0.9, 1.4 ],
+							"to": [ 0.0, 2.6, 2.4 ],
+							"unwrapMode": 3,
+							"unwrapRotation": 1,
+							"uv": [ 26.0, 3.0 ],
+							"rotationOrigin": [ 0.0, 2.6, 1.9 ],
+							"rotationX": 30.0,
+							"rotationY": -8.0,
+							"rotationZ": 38.0,
+							"faces": {
+								"north": { "texture": "#skin", "uv": [ 31.5, 3.0, 35.0, 6.5 ], "rotation": 270 },
+								"south": { "texture": "#skin", "uv": [ 27.0, 3.0, 30.5, 6.5 ], "rotation": 90 },
+								"west": { "texture": "#skin", "uv": [ 27.0, 6.5, 30.5, 7.5 ], "rotation": 90 },
+								"up": { "texture": "#skin", "uv": [ 26.0, 3.0, 27.0, 6.5 ], "rotation": 90 },
+								"down": { "texture": "#skin", "uv": [ 30.5, 3.0, 31.5, 6.5 ], "rotation": 270 }
+							}
+						}
+					],
+					"attachmentpoints": [
+						{
+							"code": "rope",
+							"posX": "0.0","posY": "2.0","posZ": "2.15",
+							"rotationX": "0.0","rotationY": "0.0","rotationZ": "0.0"
+						}
+					]
+				},
+				{
+					"name": "Neckmane3",
+					"from": [ 7.1, 1.8, 2.6 ],
+					"to": [ 8.1, 7.1, 2.6 ],
+					"shade": false,
+					"renderPass": 1,
+					"unwrapMode": 1,
+					"unwrapRotation": 1,
+					"uv": [ 28.5, 69.5 ],
+					"rotationOrigin": [ 7.1, 1.8, 2.6 ],
+					"rotationY": 2.0,
+					"rotationZ": 2.0,
+					"faces": {
+						"north": { "texture": "#skin", "uv": [ 28.5, 69.5, 33.5, 70.5 ], "rotation": 90 }
+					}
+				},
+				{
+					"name": "Dewlap2",
+					"from": [ -1.8, 0.4, 2.15 ],
+					"to": [ 0.0, 5.7, 3.15 ],
+					"unwrapMode": 3,
+					"unwrapRotation": 1,
+					"uv": [ 18.0, 1.0 ],
+					"rotationOrigin": [ 0.0, 5.7, 2.65 ],
+					"rotationX": 1.0,
+					"rotationZ": 10.0,
+					"faces": {
+						"north": { "texture": "#skin", "uv": [ 25.0, 1.0, 30.0, 2.5 ], "rotation": 270 },
+						"south": { "texture": "#skin", "uv": [ 19.0, 1.0, 24.0, 2.5 ], "rotation": 90 },
+						"west": { "texture": "#skin", "uv": [ 19.0, 2.5, 24.0, 3.5 ], "rotation": 90, "windMode": [-1,-1,-1,-1] },
+						"up": { "texture": "#skin", "uv": [ 18.0, 1.0, 19.0, 2.5 ], "rotation": 90 },
+						"down": { "texture": "#skin", "uv": [ 24.0, 1.0, 25.0, 2.5 ], "rotation": 270 }
+					}
+				}
+			]
+		}
+	]}

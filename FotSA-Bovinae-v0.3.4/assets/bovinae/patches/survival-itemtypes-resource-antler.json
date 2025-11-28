@@ -1,0 +1,2046 @@
+[
+  {
+    "op": "addmerge",
+    "path": "/attributes/onAntlerMountTransformByType/antler-bosprimigeniusprimigenius-*",
+    "value": {
+      "translation": {"x": -0.05,"y": 0.65,"z": 0.1},
+      "rotation": {"x": -180,"y": 0,"z": -50},
+      "origin": {"x": 0.2,"y": 0,"z": 0.2}
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/groundTransformByType/antler-bosprimigeniusprimigenius-*",
+    "value": {
+      "translation": {"x": 0,"y": -0.06,"z": 0},
+      "rotation": {"x": 0,"y": 0,"z": -51},
+      "origin": {"x": 0.5,"y": 0.0,"z": 0.5},
+      "scale": 5
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/guiTransformByType/antler-bosprimigeniusprimigenius-*",
+    "value": {
+      "translation": {"x": 0,"y": 0,"z": 0},
+      "rotation": {"x": 140,"y": -41,"z": -10},
+      "origin": {"x": 0.3,"y": 0.0,"z": 0.3},
+      "scale": 2.0
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/shapeByType/antler-bosprimigeniusprimigenius-*",
+    "value": {
+      "base": "bovinae:entity/bovinae/bosprimigeniusprimigenius/antlers{size}"
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/tpHandTransformByType/antler-bosprimigeniusprimigenius-*",
+    "value": {
+      "translation": {"x": -0.15,"y": -0.9,"z": -0.25},
+      "rotation": {"x": 0,"y": -94,"z": -144},
+      "origin": {"x": 0.53,"y": 0.42,"z": 0.52},
+      "scale": 1
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/variantgroups/0/states/-",
+    "value": "bosprimigeniusprimigenius",
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge","path": "/skipVariants/-","value": "antler-bosprimigeniusprimigenius-07","file": "game:itemtypes/resource/antler.json","side": "Server"
+  },
+  {
+    "op": "addmerge","path": "/skipVariants/-","value": "antler-bosprimigeniusprimigenius-08","file": "game:itemtypes/resource/antler.json","side": "Server"
+  },
+  {
+    "op": "addmerge","path": "/skipVariants/-","value": "antler-bosprimigeniusprimigenius-09","file": "game:itemtypes/resource/antler.json","side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/attributes/onAntlerMountTransformByType/antler-boselaphustragocamelus-*",
+    "value": {
+      "translation": {"x": -0.05,"y": 0.65,"z": 0.1},
+      "rotation": {"x": -180,"y": 0,"z": -50},
+      "origin": {"x": 0.2,"y": 0,"z": 0.2}
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/groundTransformByType/antler-boselaphustragocamelus-*",
+    "value": {
+      "translation": {"x": 0,"y": -0.06,"z": 0},
+      "rotation": {"x": 0,"y": 0,"z": -51},
+      "origin": {"x": 0.5,"y": 0.0,"z": 0.5},
+      "scale": 5
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/guiTransformByType/antler-boselaphustragocamelus-*",
+    "value": {
+      "translation": {"x": 0,"y": 0,"z": 0},
+      "rotation": {"x": 140,"y": -41,"z": -10},
+      "origin": {"x": 0.3,"y": 0.0,"z": 0.3},
+      "scale": 2.0
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/shapeByType/antler-boselaphustragocamelus-*",
+    "value": {
+      "base": "bovinae:entity/bovinae/boselaphustragocamelus/antlers{size}"
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/tpHandTransformByType/antler-boselaphustragocamelus-*",
+    "value": {
+      "translation": {"x": -0.15,"y": -0.9,"z": -0.25},
+      "rotation": {"x": 0,"y": -94,"z": -144},
+      "origin": {"x": 0.53,"y": 0.42,"z": 0.52},
+      "scale": 1
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/variantgroups/0/states/-",
+    "value": "boselaphustragocamelus",
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge","path": "/skipVariants/-","value": "antler-boselaphustragocamelus-05","file": "game:itemtypes/resource/antler.json","side": "Server"
+  },
+  {
+    "op": "addmerge","path": "/skipVariants/-","value": "antler-boselaphustragocamelus-06","file": "game:itemtypes/resource/antler.json","side": "Server"
+  },
+  {
+    "op": "addmerge","path": "/skipVariants/-","value": "antler-boselaphustragocamelus-07","file": "game:itemtypes/resource/antler.json","side": "Server"
+  },
+  {
+    "op": "addmerge","path": "/skipVariants/-","value": "antler-boselaphustragocamelus-08","file": "game:itemtypes/resource/antler.json","side": "Server"
+  },
+  {
+    "op": "addmerge","path": "/skipVariants/-","value": "antler-boselaphustragocamelus-09","file": "game:itemtypes/resource/antler.json","side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/attributes/onAntlerMountTransformByType/antler-bubalusarnee-*",
+    "value": {
+      "translation": {"x": -0.05,"y": 0.65,"z": 0.1},
+      "rotation": {"x": -180,"y": 0,"z": -50},
+      "origin": {"x": 0.2,"y": 0,"z": 0.2}
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/groundTransformByType/antler-bubalusarnee-*",
+    "value": {
+      "translation": {"x": 0,"y": -0.06,"z": 0},
+      "rotation": {"x": 0,"y": 0,"z": -51},
+      "origin": {"x": 0.5,"y": 0.0,"z": 0.5},
+      "scale": 5
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/guiTransformByType/antler-bubalusarnee-*",
+    "value": {
+      "translation": {"x": 0,"y": 0,"z": 0},
+      "rotation": {"x": 140,"y": -41,"z": -10},
+      "origin": {"x": 0.3,"y": 0.0,"z": 0.3},
+      "scale": 2.0
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/shapeByType/antler-bubalusarnee-*",
+    "value": {
+      "base": "bovinae:entity/bovinae/bubalusarnee/antlers{size}"
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/tpHandTransformByType/antler-bubalusarnee-*",
+    "value": {
+      "translation": {"x": -0.15,"y": -0.9,"z": -0.25},
+      "rotation": {"x": 0,"y": -94,"z": -144},
+      "origin": {"x": 0.53,"y": 0.42,"z": 0.52},
+      "scale": 1
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/variantgroups/0/states/-",
+    "value": "bubalusarnee",
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge","path": "/skipVariants/-","value": "antler-bubalusarnee-09","file": "game:itemtypes/resource/antler.json","side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/attributes/onAntlerMountTransformByType/antler-bubalusbrevicornis-*",
+    "value": {
+      "translation": {"x": -0.05,"y": 0.65,"z": 0.1},
+      "rotation": {"x": -180,"y": 0,"z": -50},
+      "origin": {"x": 0.2,"y": 0,"z": 0.2}
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/groundTransformByType/antler-bubalusbrevicornis-*",
+    "value": {
+      "translation": {"x": 0,"y": -0.06,"z": 0},
+      "rotation": {"x": 0,"y": 0,"z": -51},
+      "origin": {"x": 0.5,"y": 0.0,"z": 0.5},
+      "scale": 5
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/guiTransformByType/antler-bubalusbrevicornis-*",
+    "value": {
+      "translation": {"x": 0,"y": 0,"z": 0},
+      "rotation": {"x": 140,"y": -41,"z": -10},
+      "origin": {"x": 0.3,"y": 0.0,"z": 0.3},
+      "scale": 2.0
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/shapeByType/antler-bubalusbrevicornis-*",
+    "value": {
+      "base": "bovinae:entity/bovinae/bubalusbrevicornis/antlers{size}"
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/tpHandTransformByType/antler-bubalusbrevicornis-*",
+    "value": {
+      "translation": {"x": -0.15,"y": -0.9,"z": -0.25},
+      "rotation": {"x": 0,"y": -94,"z": -144},
+      "origin": {"x": 0.53,"y": 0.42,"z": 0.52},
+      "scale": 1
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/variantgroups/0/states/-",
+    "value": "bubalusbrevicornis",
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge","path": "/skipVariants/-","value": "antler-bubalusbrevicornis-05","file": "game:itemtypes/resource/antler.json","side": "Server"
+  },
+  {
+    "op": "addmerge","path": "/skipVariants/-","value": "antler-bubalusbrevicornis-06","file": "game:itemtypes/resource/antler.json","side": "Server"
+  },
+  {
+    "op": "addmerge","path": "/skipVariants/-","value": "antler-bubalusbrevicornis-07","file": "game:itemtypes/resource/antler.json","side": "Server"
+  },
+  {
+    "op": "addmerge","path": "/skipVariants/-","value": "antler-bubalusbrevicornis-08","file": "game:itemtypes/resource/antler.json","side": "Server"
+  },
+  {
+    "op": "addmerge","path": "/skipVariants/-","value": "antler-bubalusbrevicornis-09","file": "game:itemtypes/resource/antler.json","side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/attributes/onAntlerMountTransformByType/antler-bubalusbubalis-*",
+    "value": {
+      "translation": {"x": -0.05,"y": 0.65,"z": 0.1},
+      "rotation": {"x": -180,"y": 0,"z": -50},
+      "origin": {"x": 0.2,"y": 0,"z": 0.2}
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/groundTransformByType/antler-bubalusbubalis-*",
+    "value": {
+      "translation": {"x": 0,"y": -0.06,"z": 0},
+      "rotation": {"x": 0,"y": 0,"z": -51},
+      "origin": {"x": 0.5,"y": 0.0,"z": 0.5},
+      "scale": 5
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/guiTransformByType/antler-bubalusbubalis-*",
+    "value": {
+      "translation": {"x": 0,"y": 0,"z": 0},
+      "rotation": {"x": 140,"y": -41,"z": -10},
+      "origin": {"x": 0.3,"y": 0.0,"z": 0.3},
+      "scale": 2.0
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/shapeByType/antler-bubalusbubalis-*",
+    "value": {
+      "base": "bovinae:entity/bovinae/bubalusbubalis/antlers{size}"
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/tpHandTransformByType/antler-bubalusbubalis-*",
+    "value": {
+      "translation": {"x": -0.15,"y": -0.9,"z": -0.25},
+      "rotation": {"x": 0,"y": -94,"z": -144},
+      "origin": {"x": 0.53,"y": 0.42,"z": 0.52},
+      "scale": 1
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/variantgroups/0/states/-",
+    "value": "bubalusbubalis",
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge","path": "/skipVariants/-","value": "antler-bubalusbubalis-07","file": "game:itemtypes/resource/antler.json","side": "Server"
+  },
+  {
+    "op": "addmerge","path": "/skipVariants/-","value": "antler-bubalusbubalis-08","file": "game:itemtypes/resource/antler.json","side": "Server"
+  },
+  {
+    "op": "addmerge","path": "/skipVariants/-","value": "antler-bubalusbubalis-09","file": "game:itemtypes/resource/antler.json","side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/attributes/onAntlerMountTransformByType/antler-bubaluscebuensis-*",
+    "value": {
+      "translation": {"x": -0.05,"y": 0.65,"z": 0.1},
+      "rotation": {"x": -180,"y": 0,"z": -50},
+      "origin": {"x": 0.2,"y": 0,"z": 0.2}
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/groundTransformByType/antler-bubaluscebuensis-*",
+    "value": {
+      "translation": {"x": 0,"y": -0.06,"z": 0},
+      "rotation": {"x": 0,"y": 0,"z": -51},
+      "origin": {"x": 0.5,"y": 0.0,"z": 0.5},
+      "scale": 5
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/guiTransformByType/antler-bubaluscebuensis-*",
+    "value": {
+      "translation": {"x": 0,"y": 0,"z": 0},
+      "rotation": {"x": 140,"y": -41,"z": -10},
+      "origin": {"x": 0.3,"y": 0.0,"z": 0.3},
+      "scale": 2.0
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/shapeByType/antler-bubaluscebuensis-*",
+    "value": {
+      "base": "bovinae:entity/bovinae/bubaluscebuensis/antlers{size}"
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/tpHandTransformByType/antler-bubaluscebuensis-*",
+    "value": {
+      "translation": {"x": -0.15,"y": -0.9,"z": -0.25},
+      "rotation": {"x": 0,"y": -94,"z": -144},
+      "origin": {"x": 0.53,"y": 0.42,"z": 0.52},
+      "scale": 1
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/variantgroups/0/states/-",
+    "value": "bubaluscebuensis",
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge","path": "/skipVariants/-","value": "antler-bubaluscebuensis-05","file": "game:itemtypes/resource/antler.json","side": "Server"
+  },
+  {
+    "op": "addmerge","path": "/skipVariants/-","value": "antler-bubaluscebuensis-06","file": "game:itemtypes/resource/antler.json","side": "Server"
+  },
+  {
+    "op": "addmerge","path": "/skipVariants/-","value": "antler-bubaluscebuensis-07","file": "game:itemtypes/resource/antler.json","side": "Server"
+  },
+  {
+    "op": "addmerge","path": "/skipVariants/-","value": "antler-bubaluscebuensis-08","file": "game:itemtypes/resource/antler.json","side": "Server"
+  },
+  {
+    "op": "addmerge","path": "/skipVariants/-","value": "antler-bubaluscebuensis-09","file": "game:itemtypes/resource/antler.json","side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/attributes/onAntlerMountTransformByType/antler-bubalusdepressicornis-*",
+    "value": {
+      "translation": {"x": -0.05,"y": 0.65,"z": 0.1},
+      "rotation": {"x": -180,"y": 0,"z": -50},
+      "origin": {"x": 0.2,"y": 0,"z": 0.2}
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/groundTransformByType/antler-bubalusdepressicornis-*",
+    "value": {
+      "translation": {"x": 0,"y": -0.06,"z": 0},
+      "rotation": {"x": 0,"y": 0,"z": -51},
+      "origin": {"x": 0.5,"y": 0.0,"z": 0.5},
+      "scale": 5
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/guiTransformByType/antler-bubalusdepressicornis-*",
+    "value": {
+      "translation": {"x": 0,"y": 0,"z": 0},
+      "rotation": {"x": 140,"y": -41,"z": -10},
+      "origin": {"x": 0.3,"y": 0.0,"z": 0.3},
+      "scale": 2.0
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/shapeByType/antler-bubalusdepressicornis-*",
+    "value": {
+      "base": "bovinae:entity/bovinae/bubalusdepressicornis/antlers{size}"
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/tpHandTransformByType/antler-bubalusdepressicornis-*",
+    "value": {
+      "translation": {"x": -0.15,"y": -0.9,"z": -0.25},
+      "rotation": {"x": 0,"y": -94,"z": -144},
+      "origin": {"x": 0.53,"y": 0.42,"z": 0.52},
+      "scale": 1
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/variantgroups/0/states/-",
+    "value": "bubalusdepressicornis",
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge","path": "/skipVariants/-","value": "antler-bubalusdepressicornis-05","file": "game:itemtypes/resource/antler.json","side": "Server"
+  },
+  {
+    "op": "addmerge","path": "/skipVariants/-","value": "antler-bubalusdepressicornis-06","file": "game:itemtypes/resource/antler.json","side": "Server"
+  },
+  {
+    "op": "addmerge","path": "/skipVariants/-","value": "antler-bubalusdepressicornis-07","file": "game:itemtypes/resource/antler.json","side": "Server"
+  },
+  {
+    "op": "addmerge","path": "/skipVariants/-","value": "antler-bubalusdepressicornis-08","file": "game:itemtypes/resource/antler.json","side": "Server"
+  },
+  {
+    "op": "addmerge","path": "/skipVariants/-","value": "antler-bubalusdepressicornis-09","file": "game:itemtypes/resource/antler.json","side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/attributes/onAntlerMountTransformByType/antler-bubalusgrovesi-*",
+    "value": {
+      "translation": {"x": -0.05,"y": 0.65,"z": 0.1},
+      "rotation": {"x": -180,"y": 0,"z": -50},
+      "origin": {"x": 0.2,"y": 0,"z": 0.2}
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/groundTransformByType/antler-bubalusgrovesi-*",
+    "value": {
+      "translation": {"x": 0,"y": -0.06,"z": 0},
+      "rotation": {"x": 0,"y": 0,"z": -51},
+      "origin": {"x": 0.5,"y": 0.0,"z": 0.5},
+      "scale": 5
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/guiTransformByType/antler-bubalusgrovesi-*",
+    "value": {
+      "translation": {"x": 0,"y": 0,"z": 0},
+      "rotation": {"x": 140,"y": -41,"z": -10},
+      "origin": {"x": 0.3,"y": 0.0,"z": 0.3},
+      "scale": 2.0
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/shapeByType/antler-bubalusgrovesi-*",
+    "value": {
+      "base": "bovinae:entity/bovinae/bubalusgrovesi/antlers{size}"
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/tpHandTransformByType/antler-bubalusgrovesi-*",
+    "value": {
+      "translation": {"x": -0.15,"y": -0.9,"z": -0.25},
+      "rotation": {"x": 0,"y": -94,"z": -144},
+      "origin": {"x": 0.53,"y": 0.42,"z": 0.52},
+      "scale": 1
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/variantgroups/0/states/-",
+    "value": "bubalusgrovesi",
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge","path": "/skipVariants/-","value": "antler-bubalusgrovesi-05","file": "game:itemtypes/resource/antler.json","side": "Server"
+  },
+  {
+    "op": "addmerge","path": "/skipVariants/-","value": "antler-bubalusgrovesi-06","file": "game:itemtypes/resource/antler.json","side": "Server"
+  },
+  {
+    "op": "addmerge","path": "/skipVariants/-","value": "antler-bubalusgrovesi-07","file": "game:itemtypes/resource/antler.json","side": "Server"
+  },
+  {
+    "op": "addmerge","path": "/skipVariants/-","value": "antler-bubalusgrovesi-08","file": "game:itemtypes/resource/antler.json","side": "Server"
+  },
+  {
+    "op": "addmerge","path": "/skipVariants/-","value": "antler-bubalusgrovesi-09","file": "game:itemtypes/resource/antler.json","side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/attributes/onAntlerMountTransformByType/antler-bubalusmephistopheles-*",
+    "value": {
+      "translation": {"x": -0.05,"y": 0.65,"z": 0.1},
+      "rotation": {"x": -180,"y": 0,"z": -50},
+      "origin": {"x": 0.2,"y": 0,"z": 0.2}
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/groundTransformByType/antler-bubalusmephistopheles-*",
+    "value": {
+      "translation": {"x": 0,"y": -0.06,"z": 0},
+      "rotation": {"x": 0,"y": 0,"z": -51},
+      "origin": {"x": 0.5,"y": 0.0,"z": 0.5},
+      "scale": 5
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/guiTransformByType/antler-bubalusmephistopheles-*",
+    "value": {
+      "translation": {"x": 0,"y": 0,"z": 0},
+      "rotation": {"x": 140,"y": -41,"z": -10},
+      "origin": {"x": 0.3,"y": 0.0,"z": 0.3},
+      "scale": 2.0
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/shapeByType/antler-bubalusmephistopheles-*",
+    "value": {
+      "base": "bovinae:entity/bovinae/bubalusmephistopheles/antlers{size}"
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/tpHandTransformByType/antler-bubalusmephistopheles-*",
+    "value": {
+      "translation": {"x": -0.15,"y": -0.9,"z": -0.25},
+      "rotation": {"x": 0,"y": -94,"z": -144},
+      "origin": {"x": 0.53,"y": 0.42,"z": 0.52},
+      "scale": 1
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/variantgroups/0/states/-",
+    "value": "bubalusmephistopheles",
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge","path": "/skipVariants/-","value": "antler-bubalusmephistopheles-05","file": "game:itemtypes/resource/antler.json","side": "Server"
+  },
+  {
+    "op": "addmerge","path": "/skipVariants/-","value": "antler-bubalusmephistopheles-06","file": "game:itemtypes/resource/antler.json","side": "Server"
+  },
+  {
+    "op": "addmerge","path": "/skipVariants/-","value": "antler-bubalusmephistopheles-07","file": "game:itemtypes/resource/antler.json","side": "Server"
+  },
+  {
+    "op": "addmerge","path": "/skipVariants/-","value": "antler-bubalusmephistopheles-08","file": "game:itemtypes/resource/antler.json","side": "Server"
+  },
+  {
+    "op": "addmerge","path": "/skipVariants/-","value": "antler-bubalusmephistopheles-09","file": "game:itemtypes/resource/antler.json","side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/attributes/onAntlerMountTransformByType/antler-bubalusmindorensis-*",
+    "value": {
+      "translation": {"x": -0.05,"y": 0.65,"z": 0.1},
+      "rotation": {"x": -180,"y": 0,"z": -50},
+      "origin": {"x": 0.2,"y": 0,"z": 0.2}
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/groundTransformByType/antler-bubalusmindorensis-*",
+    "value": {
+      "translation": {"x": 0,"y": -0.06,"z": 0},
+      "rotation": {"x": 0,"y": 0,"z": -51},
+      "origin": {"x": 0.5,"y": 0.0,"z": 0.5},
+      "scale": 5
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/guiTransformByType/antler-bubalusmindorensis-*",
+    "value": {
+      "translation": {"x": 0,"y": 0,"z": 0},
+      "rotation": {"x": 140,"y": -41,"z": -10},
+      "origin": {"x": 0.3,"y": 0.0,"z": 0.3},
+      "scale": 2.0
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/shapeByType/antler-bubalusmindorensis-*",
+    "value": {
+      "base": "bovinae:entity/bovinae/bubalusmindorensis/antlers{size}"
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/tpHandTransformByType/antler-bubalusmindorensis-*",
+    "value": {
+      "translation": {"x": -0.15,"y": -0.9,"z": -0.25},
+      "rotation": {"x": 0,"y": -94,"z": -144},
+      "origin": {"x": 0.53,"y": 0.42,"z": 0.52},
+      "scale": 1
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/variantgroups/0/states/-",
+    "value": "bubalusmindorensis",
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge","path": "/skipVariants/-","value": "antler-bubalusmindorensis-06","file": "game:itemtypes/resource/antler.json","side": "Server"
+  },
+  {
+    "op": "addmerge","path": "/skipVariants/-","value": "antler-bubalusmindorensis-07","file": "game:itemtypes/resource/antler.json","side": "Server"
+  },
+  {
+    "op": "addmerge","path": "/skipVariants/-","value": "antler-bubalusmindorensis-08","file": "game:itemtypes/resource/antler.json","side": "Server"
+  },
+  {
+    "op": "addmerge","path": "/skipVariants/-","value": "antler-bubalusmindorensis-09","file": "game:itemtypes/resource/antler.json","side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/attributes/onAntlerMountTransformByType/antler-bubalusmurrensis-*",
+    "value": {
+      "translation": {"x": -0.05,"y": 0.65,"z": 0.1},
+      "rotation": {"x": -180,"y": 0,"z": -50},
+      "origin": {"x": 0.2,"y": 0,"z": 0.2}
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/groundTransformByType/antler-bubalusmurrensis-*",
+    "value": {
+      "translation": {"x": 0,"y": -0.06,"z": 0},
+      "rotation": {"x": 0,"y": 0,"z": -51},
+      "origin": {"x": 0.5,"y": 0.0,"z": 0.5},
+      "scale": 5
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/guiTransformByType/antler-bubalusmurrensis-*",
+    "value": {
+      "translation": {"x": 0,"y": 0,"z": 0},
+      "rotation": {"x": 140,"y": -41,"z": -10},
+      "origin": {"x": 0.3,"y": 0.0,"z": 0.3},
+      "scale": 2.0
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/shapeByType/antler-bubalusmurrensis-*",
+    "value": {
+      "base": "bovinae:entity/bovinae/bubalusmurrensis/antlers{size}"
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/tpHandTransformByType/antler-bubalusmurrensis-*",
+    "value": {
+      "translation": {"x": -0.15,"y": -0.9,"z": -0.25},
+      "rotation": {"x": 0,"y": -94,"z": -144},
+      "origin": {"x": 0.53,"y": 0.42,"z": 0.52},
+      "scale": 1
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/variantgroups/0/states/-",
+    "value": "bubalusmurrensis",
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge","path": "/skipVariants/-","value": "antler-bubalusmurrensis-07","file": "game:itemtypes/resource/antler.json","side": "Server"
+  },
+  {
+    "op": "addmerge","path": "/skipVariants/-","value": "antler-bubalusmurrensis-08","file": "game:itemtypes/resource/antler.json","side": "Server"
+  },
+  {
+    "op": "addmerge","path": "/skipVariants/-","value": "antler-bubalusmurrensis-09","file": "game:itemtypes/resource/antler.json","side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/attributes/onAntlerMountTransformByType/antler-bubalusquarlesi-*",
+    "value": {
+      "translation": {"x": -0.05,"y": 0.65,"z": 0.1},
+      "rotation": {"x": -180,"y": 0,"z": -50},
+      "origin": {"x": 0.2,"y": 0,"z": 0.2}
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/groundTransformByType/antler-bubalusquarlesi-*",
+    "value": {
+      "translation": {"x": 0,"y": -0.06,"z": 0},
+      "rotation": {"x": 0,"y": 0,"z": -51},
+      "origin": {"x": 0.5,"y": 0.0,"z": 0.5},
+      "scale": 5
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/guiTransformByType/antler-bubalusquarlesi-*",
+    "value": {
+      "translation": {"x": 0,"y": 0,"z": 0},
+      "rotation": {"x": 140,"y": -41,"z": -10},
+      "origin": {"x": 0.3,"y": 0.0,"z": 0.3},
+      "scale": 2.0
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/shapeByType/antler-bubalusquarlesi-*",
+    "value": {
+      "base": "bovinae:entity/bovinae/bubalusquarlesi/antlers{size}"
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/tpHandTransformByType/antler-bubalusquarlesi-*",
+    "value": {
+      "translation": {"x": -0.15,"y": -0.9,"z": -0.25},
+      "rotation": {"x": 0,"y": -94,"z": -144},
+      "origin": {"x": 0.53,"y": 0.42,"z": 0.52},
+      "scale": 1
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/variantgroups/0/states/-",
+    "value": "bubalusquarlesi",
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge","path": "/skipVariants/-","value": "antler-bubalusquarlesi-05","file": "game:itemtypes/resource/antler.json","side": "Server"
+  },
+  {
+    "op": "addmerge","path": "/skipVariants/-","value": "antler-bubalusquarlesi-06","file": "game:itemtypes/resource/antler.json","side": "Server"
+  },
+  {
+    "op": "addmerge","path": "/skipVariants/-","value": "antler-bubalusquarlesi-07","file": "game:itemtypes/resource/antler.json","side": "Server"
+  },
+  {
+    "op": "addmerge","path": "/skipVariants/-","value": "antler-bubalusquarlesi-08","file": "game:itemtypes/resource/antler.json","side": "Server"
+  },
+  {
+    "op": "addmerge","path": "/skipVariants/-","value": "antler-bubalusquarlesi-09","file": "game:itemtypes/resource/antler.json","side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/attributes/onAntlerMountTransformByType/antler-pseudoryxnghetinhensis-*",
+    "value": {
+      "translation": {"x": -0.05,"y": 0.65,"z": 0.1},
+      "rotation": {"x": -180,"y": 0,"z": -50},
+      "origin": {"x": 0.2,"y": 0,"z": 0.2}
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/groundTransformByType/antler-pseudoryxnghetinhensis-*",
+    "value": {
+      "translation": {"x": 0,"y": -0.06,"z": 0},
+      "rotation": {"x": 0,"y": 0,"z": -51},
+      "origin": {"x": 0.5,"y": 0.0,"z": 0.5},
+      "scale": 5
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/guiTransformByType/antler-pseudoryxnghetinhensis-*",
+    "value": {
+      "translation": {"x": 0,"y": 0,"z": 0},
+      "rotation": {"x": 140,"y": -41,"z": -10},
+      "origin": {"x": 0.3,"y": 0.0,"z": 0.3},
+      "scale": 2.0
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/shapeByType/antler-pseudoryxnghetinhensis-*",
+    "value": {
+      "base": "bovinae:entity/bovinae/pseudoryxnghetinhensis/antlers{size}"
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/tpHandTransformByType/antler-pseudoryxnghetinhensis-*",
+    "value": {
+      "translation": {"x": -0.15,"y": -0.9,"z": -0.25},
+      "rotation": {"x": 0,"y": -94,"z": -144},
+      "origin": {"x": 0.53,"y": 0.42,"z": 0.52},
+      "scale": 1
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/variantgroups/0/states/-",
+    "value": "pseudoryxnghetinhensis",
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge","path": "/skipVariants/-","value": "antler-pseudoryxnghetinhensis-06","file": "game:itemtypes/resource/antler.json","side": "Server"
+  },
+  {
+    "op": "addmerge","path": "/skipVariants/-","value": "antler-pseudoryxnghetinhensis-07","file": "game:itemtypes/resource/antler.json","side": "Server"
+  },
+  {
+    "op": "addmerge","path": "/skipVariants/-","value": "antler-pseudoryxnghetinhensis-08","file": "game:itemtypes/resource/antler.json","side": "Server"
+  },
+  {
+    "op": "addmerge","path": "/skipVariants/-","value": "antler-pseudoryxnghetinhensis-09","file": "game:itemtypes/resource/antler.json","side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/attributes/onAntlerMountTransformByType/antler-syncerusantiquus-*",
+    "value": {
+      "translation": {"x": -0.05,"y": 0.65,"z": 0.1},
+      "rotation": {"x": -180,"y": 0,"z": -50},
+      "origin": {"x": 0.2,"y": 0,"z": 0.2}
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/groundTransformByType/antler-syncerusantiquus-*",
+    "value": {
+      "translation": {"x": 0,"y": -0.06,"z": 0},
+      "rotation": {"x": 0,"y": 0,"z": -51},
+      "origin": {"x": 0.5,"y": 0.0,"z": 0.5},
+      "scale": 5
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/guiTransformByType/antler-syncerusantiquus-*",
+    "value": {
+      "translation": {"x": 0,"y": 0,"z": 0},
+      "rotation": {"x": 140,"y": -41,"z": -10},
+      "origin": {"x": 0.3,"y": 0.0,"z": 0.3},
+      "scale": 2.0
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/shapeByType/antler-syncerusantiquus-*",
+    "value": {
+      "base": "bovinae:entity/bovinae/syncerusantiquus/antlers{size}"
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/tpHandTransformByType/antler-syncerusantiquus-*",
+    "value": {
+      "translation": {"x": -0.15,"y": -0.9,"z": -0.25},
+      "rotation": {"x": 0,"y": -94,"z": -144},
+      "origin": {"x": 0.53,"y": 0.42,"z": 0.52},
+      "scale": 1
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/variantgroups/0/states/-",
+    "value": "syncerusantiquus",
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge","path": "/skipVariants/-","value": "antler-syncerusantiquus-08","file": "game:itemtypes/resource/antler.json","side": "Server"
+  },
+  {
+    "op": "addmerge","path": "/skipVariants/-","value": "antler-syncerusantiquus-09","file": "game:itemtypes/resource/antler.json","side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/attributes/onAntlerMountTransformByType/antler-synceruscaffer-*",
+    "value": {
+      "translation": {"x": -0.05,"y": 0.65,"z": 0.1},
+      "rotation": {"x": -180,"y": 0,"z": -50},
+      "origin": {"x": 0.2,"y": 0,"z": 0.2}
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/groundTransformByType/antler-synceruscaffer-*",
+    "value": {
+      "translation": {"x": 0,"y": -0.06,"z": 0},
+      "rotation": {"x": 0,"y": 0,"z": -51},
+      "origin": {"x": 0.5,"y": 0.0,"z": 0.5},
+      "scale": 5
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/guiTransformByType/antler-synceruscaffer-*",
+    "value": {
+      "translation": {"x": 0,"y": 0,"z": 0},
+      "rotation": {"x": 140,"y": -41,"z": -10},
+      "origin": {"x": 0.3,"y": 0.0,"z": 0.3},
+      "scale": 2.0
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/shapeByType/antler-synceruscaffer-*",
+    "value": {
+      "base": "bovinae:entity/bovinae/synceruscaffer/antlers{size}"
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/tpHandTransformByType/antler-synceruscaffer-*",
+    "value": {
+      "translation": {"x": -0.15,"y": -0.9,"z": -0.25},
+      "rotation": {"x": 0,"y": -94,"z": -144},
+      "origin": {"x": 0.53,"y": 0.42,"z": 0.52},
+      "scale": 1
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/variantgroups/0/states/-",
+    "value": "synceruscaffer",
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge","path": "/skipVariants/-","value": "antler-synceruscaffer-08","file": "game:itemtypes/resource/antler.json","side": "Server"
+  },
+  {
+    "op": "addmerge","path": "/skipVariants/-","value": "antler-synceruscaffer-09","file": "game:itemtypes/resource/antler.json","side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/attributes/onAntlerMountTransformByType/antler-syncerusnanus-*",
+    "value": {
+      "translation": {"x": -0.05,"y": 0.65,"z": 0.1},
+      "rotation": {"x": -180,"y": 0,"z": -50},
+      "origin": {"x": 0.2,"y": 0,"z": 0.2}
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/groundTransformByType/antler-syncerusnanus-*",
+    "value": {
+      "translation": {"x": 0,"y": -0.06,"z": 0},
+      "rotation": {"x": 0,"y": 0,"z": -51},
+      "origin": {"x": 0.5,"y": 0.0,"z": 0.5},
+      "scale": 5
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/guiTransformByType/antler-syncerusnanus-*",
+    "value": {
+      "translation": {"x": 0,"y": 0,"z": 0},
+      "rotation": {"x": 140,"y": -41,"z": -10},
+      "origin": {"x": 0.3,"y": 0.0,"z": 0.3},
+      "scale": 2.0
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/shapeByType/antler-syncerusnanus-*",
+    "value": {
+      "base": "bovinae:entity/bovinae/syncerusnanus/antlers{size}"
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/tpHandTransformByType/antler-syncerusnanus-*",
+    "value": {
+      "translation": {"x": -0.15,"y": -0.9,"z": -0.25},
+      "rotation": {"x": 0,"y": -94,"z": -144},
+      "origin": {"x": 0.53,"y": 0.42,"z": 0.52},
+      "scale": 1
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/variantgroups/0/states/-",
+    "value": "syncerusnanus",
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge","path": "/skipVariants/-","value": "antler-syncerusnanus-06","file": "game:itemtypes/resource/antler.json","side": "Server"
+  },
+  {
+    "op": "addmerge","path": "/skipVariants/-","value": "antler-syncerusnanus-07","file": "game:itemtypes/resource/antler.json","side": "Server"
+  },
+  {
+    "op": "addmerge","path": "/skipVariants/-","value": "antler-syncerusnanus-08","file": "game:itemtypes/resource/antler.json","side": "Server"
+  },
+  {
+    "op": "addmerge","path": "/skipVariants/-","value": "antler-syncerusnanus-09","file": "game:itemtypes/resource/antler.json","side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/attributes/onAntlerMountTransformByType/antler-taurotragusderbianus-*",
+    "value": {
+      "translation": {"x": -0.05,"y": 0.65,"z": 0.1},
+      "rotation": {"x": -180,"y": 0,"z": -50},
+      "origin": {"x": 0.2,"y": 0,"z": 0.2}
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/groundTransformByType/antler-taurotragusderbianus-*",
+    "value": {
+      "translation": {"x": 0,"y": -0.06,"z": 0},
+      "rotation": {"x": 0,"y": 0,"z": -51},
+      "origin": {"x": 0.5,"y": 0.0,"z": 0.5},
+      "scale": 5
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/guiTransformByType/antler-taurotragusderbianus-*",
+    "value": {
+      "translation": {"x": 0,"y": 0,"z": 0},
+      "rotation": {"x": 140,"y": -41,"z": -10},
+      "origin": {"x": 0.3,"y": 0.0,"z": 0.3},
+      "scale": 2.0
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/shapeByType/antler-taurotragusderbianus-*",
+    "value": {
+      "base": "bovinae:entity/bovinae/taurotragusderbianus/antlers{size}"
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/tpHandTransformByType/antler-taurotragusderbianus-*",
+    "value": {
+      "translation": {"x": -0.15,"y": -0.9,"z": -0.25},
+      "rotation": {"x": 0,"y": -94,"z": -144},
+      "origin": {"x": 0.53,"y": 0.42,"z": 0.52},
+      "scale": 1
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/variantgroups/0/states/-",
+    "value": "taurotragusderbianus",
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge","path": "/skipVariants/-","value": "antler-taurotragusderbianus-07","file": "game:itemtypes/resource/antler.json","side": "Server"
+  },
+  {
+    "op": "addmerge","path": "/skipVariants/-","value": "antler-taurotragusderbianus-08","file": "game:itemtypes/resource/antler.json","side": "Server"
+  },
+  {
+    "op": "addmerge","path": "/skipVariants/-","value": "antler-taurotragusderbianus-09","file": "game:itemtypes/resource/antler.json","side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/attributes/onAntlerMountTransformByType/antler-taurotragusoryx-*",
+    "value": {
+      "translation": {"x": -0.05,"y": 0.65,"z": 0.1},
+      "rotation": {"x": -180,"y": 0,"z": -50},
+      "origin": {"x": 0.2,"y": 0,"z": 0.2}
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/groundTransformByType/antler-taurotragusoryx-*",
+    "value": {
+      "translation": {"x": 0,"y": -0.06,"z": 0},
+      "rotation": {"x": 0,"y": 0,"z": -51},
+      "origin": {"x": 0.5,"y": 0.0,"z": 0.5},
+      "scale": 5
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/guiTransformByType/antler-taurotragusoryx-*",
+    "value": {
+      "translation": {"x": 0,"y": 0,"z": 0},
+      "rotation": {"x": 140,"y": -41,"z": -10},
+      "origin": {"x": 0.3,"y": 0.0,"z": 0.3},
+      "scale": 2.0
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/shapeByType/antler-taurotragusoryx-*",
+    "value": {
+      "base": "bovinae:entity/bovinae/taurotragusoryx/antlers{size}"
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/tpHandTransformByType/antler-taurotragusoryx-*",
+    "value": {
+      "translation": {"x": -0.15,"y": -0.9,"z": -0.25},
+      "rotation": {"x": 0,"y": -94,"z": -144},
+      "origin": {"x": 0.53,"y": 0.42,"z": 0.52},
+      "scale": 1
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/variantgroups/0/states/-",
+    "value": "taurotragusoryx",
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge","path": "/skipVariants/-","value": "antler-taurotragusoryx-06","file": "game:itemtypes/resource/antler.json","side": "Server"
+  },
+  {
+    "op": "addmerge","path": "/skipVariants/-","value": "antler-taurotragusoryx-07","file": "game:itemtypes/resource/antler.json","side": "Server"
+  },
+  {
+    "op": "addmerge","path": "/skipVariants/-","value": "antler-taurotragusoryx-08","file": "game:itemtypes/resource/antler.json","side": "Server"
+  },
+  {
+    "op": "addmerge","path": "/skipVariants/-","value": "antler-taurotragusoryx-09","file": "game:itemtypes/resource/antler.json","side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/attributes/onAntlerMountTransformByType/antler-tetracerusquadricornis-*",
+    "value": {
+      "translation": {"x": -0.05,"y": 0.65,"z": 0.1},
+      "rotation": {"x": -180,"y": 0,"z": -50},
+      "origin": {"x": 0.2,"y": 0,"z": 0.2}
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/groundTransformByType/antler-tetracerusquadricornis-*",
+    "value": {
+      "translation": {"x": 0,"y": -0.06,"z": 0},
+      "rotation": {"x": 0,"y": 0,"z": -51},
+      "origin": {"x": 0.5,"y": 0.0,"z": 0.5},
+      "scale": 5
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/guiTransformByType/antler-tetracerusquadricornis-*",
+    "value": {
+      "translation": {"x": 0,"y": 0,"z": 0},
+      "rotation": {"x": 140,"y": -41,"z": -10},
+      "origin": {"x": 0.3,"y": 0.0,"z": 0.3},
+      "scale": 2.0
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/shapeByType/antler-tetracerusquadricornis-*",
+    "value": {
+      "base": "bovinae:entity/bovinae/tetracerusquadricornis/antlers{size}"
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/tpHandTransformByType/antler-tetracerusquadricornis-*",
+    "value": {
+      "translation": {"x": -0.15,"y": -0.9,"z": -0.25},
+      "rotation": {"x": 0,"y": -94,"z": -144},
+      "origin": {"x": 0.53,"y": 0.42,"z": 0.52},
+      "scale": 1
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/variantgroups/0/states/-",
+    "value": "tetracerusquadricornis",
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge","path": "/skipVariants/-","value": "antler-tetracerusquadricornis-04","file": "game:itemtypes/resource/antler.json","side": "Server"
+  },
+  {
+    "op": "addmerge","path": "/skipVariants/-","value": "antler-tetracerusquadricornis-05","file": "game:itemtypes/resource/antler.json","side": "Server"
+  },
+  {
+    "op": "addmerge","path": "/skipVariants/-","value": "antler-tetracerusquadricornis-06","file": "game:itemtypes/resource/antler.json","side": "Server"
+  },
+  {
+    "op": "addmerge","path": "/skipVariants/-","value": "antler-tetracerusquadricornis-07","file": "game:itemtypes/resource/antler.json","side": "Server"
+  },
+  {
+    "op": "addmerge","path": "/skipVariants/-","value": "antler-tetracerusquadricornis-08","file": "game:itemtypes/resource/antler.json","side": "Server"
+  },
+  {
+    "op": "addmerge","path": "/skipVariants/-","value": "antler-tetracerusquadricornis-09","file": "game:itemtypes/resource/antler.json","side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/attributes/onAntlerMountTransformByType/antler-tragelaphusangasii-*",
+    "value": {
+      "translation": {"x": -0.05,"y": 0.65,"z": 0.1},
+      "rotation": {"x": -180,"y": 0,"z": -50},
+      "origin": {"x": 0.2,"y": 0,"z": 0.2}
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/groundTransformByType/antler-tragelaphusangasii-*",
+    "value": {
+      "translation": {"x": 0,"y": -0.06,"z": 0},
+      "rotation": {"x": 0,"y": 0,"z": -51},
+      "origin": {"x": 0.5,"y": 0.0,"z": 0.5},
+      "scale": 5
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/guiTransformByType/antler-tragelaphusangasii-*",
+    "value": {
+      "translation": {"x": 0,"y": 0,"z": 0},
+      "rotation": {"x": 140,"y": -41,"z": -10},
+      "origin": {"x": 0.3,"y": 0.0,"z": 0.3},
+      "scale": 2.0
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/shapeByType/antler-tragelaphusangasii-*",
+    "value": {
+      "base": "bovinae:entity/bovinae/tragelaphusangasii/antlers{size}"
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/tpHandTransformByType/antler-tragelaphusangasii-*",
+    "value": {
+      "translation": {"x": -0.15,"y": -0.9,"z": -0.25},
+      "rotation": {"x": 0,"y": -94,"z": -144},
+      "origin": {"x": 0.53,"y": 0.42,"z": 0.52},
+      "scale": 1
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/variantgroups/0/states/-",
+    "value": "tragelaphusangasii",
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge","path": "/skipVariants/-","value": "antler-tragelaphusangasii-06","file": "game:itemtypes/resource/antler.json","side": "Server"
+  },
+  {
+    "op": "addmerge","path": "/skipVariants/-","value": "antler-tragelaphusangasii-07","file": "game:itemtypes/resource/antler.json","side": "Server"
+  },
+  {
+    "op": "addmerge","path": "/skipVariants/-","value": "antler-tragelaphusangasii-08","file": "game:itemtypes/resource/antler.json","side": "Server"
+  },
+  {
+    "op": "addmerge","path": "/skipVariants/-","value": "antler-tragelaphusangasii-09","file": "game:itemtypes/resource/antler.json","side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/attributes/onAntlerMountTransformByType/antler-tragelaphusbuxtoni-*",
+    "value": {
+      "translation": {"x": -0.05,"y": 0.65,"z": 0.1},
+      "rotation": {"x": -180,"y": 0,"z": -50},
+      "origin": {"x": 0.2,"y": 0,"z": 0.2}
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/groundTransformByType/antler-tragelaphusbuxtoni-*",
+    "value": {
+      "translation": {"x": 0,"y": -0.06,"z": 0},
+      "rotation": {"x": 0,"y": 0,"z": -51},
+      "origin": {"x": 0.5,"y": 0.0,"z": 0.5},
+      "scale": 5
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/guiTransformByType/antler-tragelaphusbuxtoni-*",
+    "value": {
+      "translation": {"x": 0,"y": 0,"z": 0},
+      "rotation": {"x": 140,"y": -30,"z": 30},
+      "origin": {"x": 0.4,"y": 0.0,"z": 0.2},
+      "scale": 1.34
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/shapeByType/antler-tragelaphusbuxtoni-*",
+    "value": {
+      "base": "bovinae:entity/bovinae/tragelaphusbuxtoni/antlers{size}"
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/tpHandTransformByType/antler-tragelaphusbuxtoni-*",
+    "value": {
+      "translation": {"x": -0.15,"y": -0.9,"z": -0.25},
+      "rotation": {"x": 0,"y": -94,"z": -144},
+      "origin": {"x": 0.53,"y": 0.42,"z": 0.52},
+      "scale": 1
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/variantgroups/0/states/-",
+    "value": "tragelaphusbuxtoni",
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge","path": "/skipVariants/-","value": "antler-tragelaphusbuxtoni-08","file": "game:itemtypes/resource/antler.json","side": "Server"
+  },
+  {
+    "op": "addmerge","path": "/skipVariants/-","value": "antler-tragelaphusbuxtoni-09","file": "game:itemtypes/resource/antler.json","side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/attributes/onAntlerMountTransformByType/antler-tragelaphuseurycerus-*",
+    "value": {
+      "translation": {"x": -0.05,"y": 0.65,"z": 0.1},
+      "rotation": {"x": -180,"y": 0,"z": -50},
+      "origin": {"x": 0.2,"y": 0,"z": 0.2}
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/groundTransformByType/antler-tragelaphuseurycerus-*",
+    "value": {
+      "translation": {"x": 0,"y": -0.06,"z": 0},
+      "rotation": {"x": 0,"y": 0,"z": -51},
+      "origin": {"x": 0.5,"y": 0.0,"z": 0.5},
+      "scale": 5
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/guiTransformByType/antler-tragelaphuseurycerus-*",
+    "value": {
+      "translation": {"x": 0,"y": 0,"z": 0},
+      "rotation": {"x": 140,"y": -30,"z": 30},
+      "origin": {"x": 0.4,"y": 0.0,"z": 0.2},
+      "scale": 1.34
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/shapeByType/antler-tragelaphuseurycerus-*",
+    "value": {
+      "base": "bovinae:entity/bovinae/tragelaphuseurycerus/antlers{size}"
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/tpHandTransformByType/antler-tragelaphuseurycerus-*",
+    "value": {
+      "translation": {"x": -0.15,"y": -0.9,"z": -0.25},
+      "rotation": {"x": 0,"y": -94,"z": -144},
+      "origin": {"x": 0.53,"y": 0.42,"z": 0.52},
+      "scale": 1
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/variantgroups/0/states/-",
+    "value": "tragelaphuseurycerus",
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge","path": "/skipVariants/-","value": "antler-tragelaphuseurycerus-08","file": "game:itemtypes/resource/antler.json","side": "Server"
+  },
+  {
+    "op": "addmerge","path": "/skipVariants/-","value": "antler-tragelaphuseurycerus-09","file": "game:itemtypes/resource/antler.json","side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/attributes/onAntlerMountTransformByType/antler-tragelaphusimberbis-*",
+    "value": {
+      "translation": {"x": -0.05,"y": 0.65,"z": 0.1},
+      "rotation": {"x": -180,"y": 0,"z": -50},
+      "origin": {"x": 0.2,"y": 0,"z": 0.2}
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/groundTransformByType/antler-tragelaphusimberbis-*",
+    "value": {
+      "translation": {"x": 0,"y": -0.06,"z": 0},
+      "rotation": {"x": 0,"y": 0,"z": -51},
+      "origin": {"x": 0.5,"y": 0.0,"z": 0.5},
+      "scale": 5
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/guiTransformByType/antler-tragelaphusimberbis-*",
+    "value": {
+      "translation": {"x": 0,"y": 0,"z": 0},
+      "rotation": {"x": 140,"y": -41,"z": -10},
+      "origin": {"x": 0.3,"y": 0.0,"z": 0.3},
+      "scale": 2.0
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/shapeByType/antler-tragelaphusimberbis-*",
+    "value": {
+      "base": "bovinae:entity/bovinae/tragelaphusimberbis/antlers{size}"
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/tpHandTransformByType/antler-tragelaphusimberbis-*",
+    "value": {
+      "translation": {"x": -0.15,"y": -0.9,"z": -0.25},
+      "rotation": {"x": 0,"y": -94,"z": -144},
+      "origin": {"x": 0.53,"y": 0.42,"z": 0.52},
+      "scale": 1
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/variantgroups/0/states/-",
+    "value": "tragelaphusimberbis",
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/attributes/onAntlerMountTransformByType/antler-tragelaphusscriptus-*",
+    "value": {
+      "translation": {"x": -0.05,"y": 0.65,"z": 0.1},
+      "rotation": {"x": -180,"y": 0,"z": -50},
+      "origin": {"x": 0.2,"y": 0,"z": 0.2}
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/groundTransformByType/antler-tragelaphusscriptus-*",
+    "value": {
+      "translation": {"x": 0,"y": -0.06,"z": 0},
+      "rotation": {"x": 0,"y": 0,"z": -51},
+      "origin": {"x": 0.5,"y": 0.0,"z": 0.5},
+      "scale": 5
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/guiTransformByType/antler-tragelaphusscriptus-*",
+    "value": {
+      "translation": {"x": 0,"y": 0,"z": 0},
+      "rotation": {"x": 140,"y": -30,"z": 30},
+      "origin": {"x": 0.4,"y": 0.0,"z": 0.2},
+      "scale": 1.34
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/shapeByType/antler-tragelaphusscriptus-*",
+    "value": {
+      "base": "bovinae:entity/bovinae/tragelaphussylvaticus/antlers{size}"
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/tpHandTransformByType/antler-tragelaphusscriptus-*",
+    "value": {
+      "translation": {"x": -0.15,"y": -0.9,"z": -0.25},
+      "rotation": {"x": 0,"y": -94,"z": -144},
+      "origin": {"x": 0.53,"y": 0.42,"z": 0.52},
+      "scale": 1
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/variantgroups/0/states/-",
+    "value": "tragelaphusscriptus",
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge","path": "/skipVariants/-","value": "antler-tragelaphusscriptus-06","file": "game:itemtypes/resource/antler.json","side": "Server"
+  },
+  {
+    "op": "addmerge","path": "/skipVariants/-","value": "antler-tragelaphusscriptus-07","file": "game:itemtypes/resource/antler.json","side": "Server"
+  },
+  {
+    "op": "addmerge","path": "/skipVariants/-","value": "antler-tragelaphusscriptus-08","file": "game:itemtypes/resource/antler.json","side": "Server"
+  },
+  {
+    "op": "addmerge","path": "/skipVariants/-","value": "antler-tragelaphusscriptus-09","file": "game:itemtypes/resource/antler.json","side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/attributes/onAntlerMountTransformByType/antler-tragelaphusspekii-*",
+    "value": {
+      "translation": {"x": -0.05,"y": 0.65,"z": 0.1},
+      "rotation": {"x": -180,"y": 0,"z": -50},
+      "origin": {"x": 0.2,"y": 0,"z": 0.2}
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/groundTransformByType/antler-tragelaphusspekii-*",
+    "value": {
+      "translation": {"x": 0,"y": -0.06,"z": 0},
+      "rotation": {"x": 0,"y": 0,"z": -51},
+      "origin": {"x": 0.5,"y": 0.0,"z": 0.5},
+      "scale": 5
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/guiTransformByType/antler-tragelaphusspekii-*",
+    "value": {
+      "translation": {"x": 0,"y": 0,"z": 0},
+      "rotation": {"x": 140,"y": -41,"z": -10},
+      "origin": {"x": 0.3,"y": 0.0,"z": 0.3},
+      "scale": 2.0
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/shapeByType/antler-tragelaphusspekii-*",
+    "value": {
+      "base": "bovinae:entity/bovinae/tragelaphusspekii/antlers{size}"
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/tpHandTransformByType/antler-tragelaphusspekii-*",
+    "value": {
+      "translation": {"x": -0.15,"y": -0.9,"z": -0.25},
+      "rotation": {"x": 0,"y": -94,"z": -144},
+      "origin": {"x": 0.53,"y": 0.42,"z": 0.52},
+      "scale": 1
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/variantgroups/0/states/-",
+    "value": "tragelaphusspekii",
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge","path": "/skipVariants/-","value": "antler-tragelaphusspekii-08","file": "game:itemtypes/resource/antler.json","side": "Server"
+  },
+  {
+    "op": "addmerge","path": "/skipVariants/-","value": "antler-tragelaphusspekii-09","file": "game:itemtypes/resource/antler.json","side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/attributes/onAntlerMountTransformByType/antler-tragelaphusstrepsiceros-*",
+    "value": {
+      "translation": {"x": -0.05,"y": 0.65,"z": 0.1},
+      "rotation": {"x": -180,"y": 0,"z": -50},
+      "origin": {"x": 0.2,"y": 0,"z": 0.2}
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/groundTransformByType/antler-tragelaphusstrepsiceros-*",
+    "value": {
+      "translation": {"x": 0,"y": -0.06,"z": 0},
+      "rotation": {"x": 0,"y": 0,"z": -51},
+      "origin": {"x": 0.5,"y": 0.0,"z": 0.5},
+      "scale": 5
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/guiTransformByType/antler-tragelaphusstrepsiceros-*",
+    "value": {
+      "translation": {"x": 0,"y": 0,"z": 0},
+      "rotation": {"x": 140,"y": -41,"z": -10},
+      "origin": {"x": 0.3,"y": 0.0,"z": 0.3},
+      "scale": 2.0
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/shapeByType/antler-tragelaphusstrepsiceros-*",
+    "value": {
+      "base": "bovinae:entity/bovinae/tragelaphusstrepsiceros/antlers{size}"
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/tpHandTransformByType/antler-tragelaphusstrepsiceros-*",
+    "value": {
+      "translation": {"x": -0.15,"y": -0.9,"z": -0.25},
+      "rotation": {"x": 0,"y": -94,"z": -144},
+      "origin": {"x": 0.53,"y": 0.42,"z": 0.52},
+      "scale": 1
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/variantgroups/0/states/-",
+    "value": "tragelaphusstrepsiceros",
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/attributes/onAntlerMountTransformByType/antler-tragelaphussylvaticus-*",
+    "value": {
+      "translation": {"x": -0.05,"y": 0.65,"z": 0.1},
+      "rotation": {"x": -180,"y": 0,"z": -50},
+      "origin": {"x": 0.2,"y": 0,"z": 0.2}
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/groundTransformByType/antler-tragelaphussylvaticus-*",
+    "value": {
+      "translation": {"x": 0,"y": -0.06,"z": 0},
+      "rotation": {"x": 0,"y": 0,"z": -51},
+      "origin": {"x": 0.5,"y": 0.0,"z": 0.5},
+      "scale": 5
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/guiTransformByType/antler-tragelaphussylvaticus-*",
+    "value": {
+      "translation": {"x": 0,"y": 0,"z": 0},
+      "rotation": {"x": 140,"y": -30,"z": 30},
+      "origin": {"x": 0.4,"y": 0.0,"z": 0.2},
+      "scale": 1.34
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/shapeByType/antler-tragelaphussylvaticus-*",
+    "value": {
+      "base": "bovinae:entity/bovinae/tragelaphussylvaticus/antlers{size}"
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/tpHandTransformByType/antler-tragelaphussylvaticus-*",
+    "value": {
+      "translation": {"x": -0.15,"y": -0.9,"z": -0.25},
+      "rotation": {"x": 0,"y": -94,"z": -144},
+      "origin": {"x": 0.53,"y": 0.42,"z": 0.52},
+      "scale": 1
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/variantgroups/0/states/-",
+    "value": "tragelaphussylvaticus",
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge","path": "/skipVariants/-","value": "antler-tragelaphussylvaticus-06","file": "game:itemtypes/resource/antler.json","side": "Server"
+  },
+  {
+    "op": "addmerge","path": "/skipVariants/-","value": "antler-tragelaphussylvaticus-07","file": "game:itemtypes/resource/antler.json","side": "Server"
+  },
+  {
+    "op": "addmerge","path": "/skipVariants/-","value": "antler-tragelaphussylvaticus-08","file": "game:itemtypes/resource/antler.json","side": "Server"
+  },
+  {
+    "op": "addmerge","path": "/skipVariants/-","value": "antler-tragelaphussylvaticus-09","file": "game:itemtypes/resource/antler.json","side": "Server"
+  },
+  {
+    "op": "remove",
+    "path": "/attributes/onAntlerMountTransformByType/*",
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "remove",
+    "path": "/groundTransformByType/*",
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "remove",
+    "path": "/shapeByType/*",
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "remove",
+    "path": "/tpHandTransformByType/*",
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },{
+    "op": "addmerge",
+    "path": "/attributes/onAntlerMountTransformByType/*",
+    "value": {
+      "translation": {"x": -0.1,"y": 0.133,"z": 0.42},
+      "rotation": {"x": -180,"y": 0,"z": -63},
+      "origin": {"x": 0.2,"y": 0.2,"z": 0.2}
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/groundTransformByType/*",
+    "value": {
+      "translation": {"x": 0,"y": 0.04,"z": 0},
+      "rotation": {"x": 0,"y": 0,"z": 0},
+      "origin": {"x": 0.5,"y": 0.6,"z": 0.5},
+      "scale": 5
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/shapeByType/*",
+    "value": {
+      "base": "entity/animal/mammal/hooved/deer/{type}/antlers{size}"
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/tpHandTransformByType/*",
+    "value": {
+      "translation": {"x": -0.15,"y": -0.9,"z": -0.26},
+      "rotation": {"x": 0,"y": -94,"z": -144},
+      "origin": {"x": 0.53,"y": 0.42,"z": 0.52},
+      "scale": 1.0
+    },
+    "file": "game:itemtypes/resource/antler.json",
+    "side": "Server"
+  }
+]

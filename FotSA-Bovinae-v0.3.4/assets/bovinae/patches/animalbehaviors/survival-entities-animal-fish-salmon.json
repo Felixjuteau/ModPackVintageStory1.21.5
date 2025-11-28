@@ -1,0 +1,9 @@
+[
+  {
+    "op": "addmerge",
+    "path": "/server/behaviors/8/aitasks/1/entityCodes/-",
+    "value": "bovinae-*",
+    "file": "game:entities/animal/fish/salmon.json",
+    "side": "Server"
+  }
+]

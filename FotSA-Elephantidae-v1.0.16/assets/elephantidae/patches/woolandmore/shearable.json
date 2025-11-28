@@ -1,0 +1,115 @@
+[
+  {
+    "op": "add",
+    "path": "/client/behaviors/-",
+    "value": {
+	"code": "shearable",
+	"enabledByType": {
+		"elephantidae-adult-*-mammuthuscolumbi": true,
+		"elephantidae-adult-*-mammuthusprimigenius": true,
+		"*": false
+	},
+	"hoursPerUnitByType" : {
+		"*": 42
+	},
+	"hoursPerUnitGenerationalReduction" : 0.5,
+	"hoursPerUnitMaxReduction" : 16.0,
+	"maxGenBonusByType" : {
+		"*": 16
+	},
+	"generationalMaxGrowthBonus" : 12,
+	"generationalScratchChanceReduction" : 0.05,
+	"minQuantityByType": {
+		"*": 8
+	},
+	"maxQuantityByType": {
+		"*": 14
+	},
+	"minGen": 2,
+	"shearsBonusByType": {
+		"*": 6
+	},
+	"scratchChance": 0.45,
+	"dropByType": {
+		"*-mammuthuscolumbi": "wool:fleece-generic-red",
+		"*": "wool:fleece-generic-brown"
+	},
+	"shearSound": "game:sounds/player/scrape.ogg"
+    },
+    "file": "entities/land/elephantidae.json",
+    "side": "Server",
+    "dependsOn": [{ "modid": "wool" }]
+  },
+
+  {
+    "op": "add",
+    "path": "/server/behaviors/-",
+    "value": {
+	"code": "shearable",
+	"enabledByType": {
+		"elephantidae-adult-*-mammuthuscolumbi": true,
+		"elephantidae-adult-*-mammuthusprimigenius": true,
+		"*": false
+	},
+	"hoursPerUnitByType" : {
+		"*": 42
+	},
+	"hoursPerUnitGenerationalReduction" : 0.5,
+	"hoursPerUnitMaxReduction" : 16.0,
+	"maxGenBonusByType" : {
+		"*": 16
+	},
+	"generationalMaxGrowthBonus" : 12,
+	"generationalScratchChanceReduction" : 0.05,
+	"minQuantityByType": {
+		"*": 8
+	},
+	"maxQuantityByType": {
+		"*": 14
+	},
+	"minGen": 2,
+	"shearsBonusByType": {
+		"*": 6
+	},
+	"scratchChance": 0.45,
+	"dropByType": {
+		"*-mammuthuscolumbi": "wool:fleece-generic-redbrown",
+		"*": "wool:fleece-generic-brown"
+	},
+	"shearSound": "game:sounds/player/scrape.ogg"
+    },
+    "file": "entities/land/elephantidae.json",
+    "side": "Server",
+    "dependsOn": [{ "modid": "wool" }]
+  },
+    {
+      "side": "Server",
+      "dependsOn": [{"modid": "wool"}],
+      "file": "elephantidae:entities/land/elephantidae",
+      "op": "addeach",
+      "path": "/server/behaviors/11/drops/-",
+      "value": [
+          { "type": "item", "code": "wool:fleece-generic-redbrown",
+          "quantityByType": {
+            "*-adult-*-mammuthuscolumbi": {"avg": 18,"var": 6},
+	    "*-baby-*-mammuthuscolumbi":  {"avg": 10,"var": 2},
+            "*": { "avg": 0, "var": 0 }
+            } },
+          { "type": "item", "code": "wool:fleece-generic-lightbrown",
+          "quantityByType": {
+            "*-baby-*-mammuthusprimigenius": {"avg": 4,"var": 2},
+            "*-adult-*-mammuthusexilis": {"avg": 6,"var": 2},
+            "*-baby-*-mammuthusexilis": {"avg": 4,"var": 2},
+            "*": { "avg": 0, "var": 0 }
+            } },
+          { "type": "item", "code": "wool:fleece-generic-brown",
+          "quantityByType": {
+            "*-adult-*-mammuthusprimigenius": {"avg": 14,"var": 6},
+            "*-baby-*-mammuthusprimigenius": {"avg": 6,"var": 4},
+            "*": { "avg": 0, "var": 0 }
+            } }
+      ]
+    }
+]
+
+

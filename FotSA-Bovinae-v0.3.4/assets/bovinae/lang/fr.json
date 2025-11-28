@@ -1,0 +1,58 @@
+{
+  "item-headmount-baby-bosprimigeniusprimigenius-*": "Trophée d'aurochs d'Eurasie (Veau)",
+  "item-headmount-female-bosprimigeniusprimigenius-*": "Trophée d'aurochs d'Eurasie (Femelle)",
+  "item-headmount-male-bosprimigeniusprimigenius-*": "Trophée d'aurochs d'Eurasie (Mâle)",
+  "item-taxidermy-baby-bosprimigeniusprimigenius-*": "Aurochs d'Eurasie naturalisé (Veau)",
+  "item-taxidermy-female-bosprimigeniusprimigenius-*": "Aurochs d'Eurasie naturalisé (Femelle)",
+  "item-taxidermy-male-bosprimigeniusprimigenius-*": "Aurochs d'Eurasie naturalisé (Mâle)",
+  "item-headmount-baby-tragelaphuseurycerus-*": "Trophée de bongo (Veau)",
+  "item-headmount-female-tragelaphuseurycerus-*": "Trophée de bongo (Femelle)",
+  "item-headmount-male-tragelaphuseurycerus-*": "Trophée de bongo (Mâle)",
+  "item-taxidermy-baby-tragelaphuseurycerus-*": "Bongo naturalisé (Veau)",
+  "item-taxidermy-female-tragelaphuseurycerus-*": "Bongo naturalisé (Femelle)",
+  "item-taxidermy-male-tragelaphuseurycerus-*": "Bongo naturalisé (Mâle)",
+
+  "item-creature-bovinae-carcass": "Carcasse de bovin",
+
+  "item-creature-bovinae-adult-male-bosprimigeniusprimigenius": "Aurochs d'Eurasie (Mâle)",
+  "item-creature-bovinae-adult-female-bosprimigeniusprimigenius": "Aurochs d'Eurasie (Femelle)",
+  "item-creature-bovinae-baby-female-bosprimigeniusprimigenius": "Veau d'aurochs d'Eurasie (Femelle)",
+  "item-creature-bovinae-baby-male-bosprimigeniusprimigenius": "Veau d'aurochs d'Eurasie (Mâle)",
+  "item-creature-bovinae-adult-male-tragelaphuseurycerus": "Bongo (Mâle)",
+  "item-creature-bovinae-adult-female-tragelaphuseurycerus": "Bongo (Femelle)",
+  "item-creature-bovinae-baby-female-tragelaphuseurycerus": "Veau de bongo (Femelle)",
+  "item-creature-bovinae-baby-male-tragelaphuseurycerus": "Veau de bongo (Mâle)",
+
+  "item-dead-creature-bovinae-carcass": "Carcasse de bovin",
+
+  "item-dead-creature-bovinae-adult-male-bosprimigeniusprimigenius": "Aurochs d'Eurasie mort (Mâle)",
+  "item-dead-creature-bovinae-adult-female-bosprimigeniusprimigenius": "Aurochs d'Eurasie mort (Femelle)",
+  "item-dead-creature-bovinae-baby-female-bosprimigeniusprimigenius": "Veau d'aurochs d'Eurasie mort (Femelle)",
+  "item-dead-creature-bovinae-baby-male-bosprimigeniusprimigenius": "Veau d'aurochs d'Eurasie mort (Mâle)",
+  "item-dead-creature-bovinae-adult-male-tragelaphuseurycerus": "Bongo mort (Mâle)",
+  "item-dead-creature-bovinae-adult-female-tragelaphuseurycerus": "Bongo mort (Femelle)",
+  "item-dead-creature-bovinae-baby-female-tragelaphuseurycerus": "Veau de bongo mort (Femelle)",
+  "item-dead-creature-bovinae-baby-male-tragelaphuseurycerus": "Veau de bongo mort (Mâle)",
+
+
+  "game:item-antler-bosprimigeniusprimigenius-*": "Cornes (Aurochs d'Eurasie)",
+  "item-pelt-baby-bosprimigeniusprimigenius": "Peau d'aurochs d'Eurasie (Veau)",
+  "item-pelt-female-bosprimigeniusprimigenius": "Peau d'aurochs d'Eurasie (Femelle)",
+  "item-pelt-male-bosprimigeniusprimigenius": "Peau d'aurochs d'Eurasie (Mâle)",
+  "game:item-antler-tragelaphuseurycerus-*": "Cornes (Bongo)",
+  "item-pelt-baby-tragelaphuseurycerus": "Peau de bongo (Veau)",
+  "item-pelt-female-tragelaphuseurycerus": "Peau de bongo (Femelle)",
+  "item-pelt-male-tragelaphuseurycerus": "Peau de bongo (Mâle)",
+
+  "game:creaturegroup-bovinae": "Antilopes, bisons, buffles et vaches",
+
+    "game:prefixandcreature-bovinaeadultfemalebosprimigeniusprimigenius": "une vache aurochs d'Eurasie",
+    "game:prefixandcreature-bovinaeadultmalebosprimigeniusprimigenius": "un taureau aurochs d'Eurasie",
+    "game:prefixandcreature-bovinaebabyfemalebosprimigeniusprimigenius": "un veau aurochs d'Eurasie",
+    "game:prefixandcreature-bovinaebabymalebosprimigeniusprimigenius": "un veau aurochs d'Eurasie",
+    "game:prefixandcreature-bovinaeadultfemaletragelaphuseurycerus": "une vache bongo",
+    "game:prefixandcreature-bovinaeadultmaletragelaphuseurycerus": "un taureau bongo",
+    "game:prefixandcreature-bovinaebabyfemaletragelaphuseurycerus": "un veau de bongo",
+    "game:prefixandcreature-bovinaebabymaletragelaphuseurycerus": "un veau de bongo"
+	
+}

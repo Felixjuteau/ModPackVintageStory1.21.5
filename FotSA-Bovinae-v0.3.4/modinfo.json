@@ -1,0 +1,9 @@
+{
+  "type": "content",
+  "modid": "bovinae",
+  "name": "Fauna of the Stone Age: Bovinae",
+  "authors": [ "Tenth Architect" ],
+  "description": "A collection of cattle, bison, buffalo and antelope from the Holocene.",
+  "version": "0.3.4",
+  "side": "Universal"
+}

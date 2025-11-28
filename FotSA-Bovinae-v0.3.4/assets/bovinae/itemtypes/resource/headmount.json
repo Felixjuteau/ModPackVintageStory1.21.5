@@ -1,0 +1,176 @@
+{
+  "code": "headmount",
+	"maxstacksize": 4,
+  "variantgroups": [
+    {"code": "type","states": [ "baby","female","male" ]},
+    {"code": "species","states": [ "bosprimigeniusprimigenius","boselaphustragocamelus","bubalusarnee","bubalusbrevicornis","bubalusbubalis","bubaluscebuensis","bubalusdepressicornis","bubalusgrovesi","bubalusmephistopheles","bubalusmindorensis","bubalusmurrensis","bubalusquarlesi","pseudoryxnghetinhensis","syncerusantiquus","synceruscaffer","syncerusnanus","taurotragusderbianus","taurotragusoryx","tetracerusquadricornis","tragelaphusangasii","tragelaphusbuxtoni","tragelaphuseurycerus","tragelaphusimberbis","tragelaphusscriptus","tragelaphusspekii","tragelaphusstrepsiceros","tragelaphussylvaticus" ]},
+    {"code": "size","states": [ "00","01", "02", "03", "04", "05", "06", "07", "08", "09"]}
+  ],
+	"allowedVariants": [
+		"*-male-bosprimigeniusprimigenius-01","*-male-bosprimigeniusprimigenius-02","*-male-bosprimigeniusprimigenius-03","*-male-bosprimigeniusprimigenius-04","*-male-bosprimigeniusprimigenius-05","*-male-bosprimigeniusprimigenius-06",
+		"*-female-bosprimigeniusprimigenius-01","*-female-bosprimigeniusprimigenius-02","*-female-bosprimigeniusprimigenius-03","*-female-bosprimigeniusprimigenius-04",
+		"*-male-boselaphustragocamelus-01","*-male-boselaphustragocamelus-02","*-male-boselaphustragocamelus-03","*-male-boselaphustragocamelus-04",
+		"*-male-bubalusarnee-01","*-male-bubalusarnee-02","*-male-bubalusarnee-03","*-male-bubalusarnee-04","*-male-bubalusarnee-05","*-male-bubalusarnee-06","*-male-bubalusarnee-07","*-male-bubalusarnee-08",
+		"*-female-bubalusarnee-01","*-female-bubalusarnee-02","*-female-bubalusarnee-03","*-female-bubalusarnee-04","*-female-bubalusarnee-05",
+		"*-male-bubalusbrevicornis-01","*-male-bubalusbrevicornis-02","*-male-bubalusbrevicornis-03","*-male-bubalusbrevicornis-04",
+		"*-female-bubalusbrevicornis-01","*-female-bubalusbrevicornis-02","*-female-bubalusbrevicornis-03","*-female-bubalusbrevicornis-04",
+		"*-male-bubalusbubalis-01","*-male-bubalusbubalis-02","*-male-bubalusbubalis-03","*-male-bubalusbubalis-04","*-male-bubalusbubalis-05","*-male-bubalusbubalis-06",
+		"*-female-bubalusbubalis-01","*-female-bubalusbubalis-02","*-female-bubalusbubalis-03","*-female-bubalusbubalis-04","*-female-bubalusbubalis-05",
+		"*-male-bubaluscebuensis-01","*-male-bubaluscebuensis-02","*-male-bubaluscebuensis-03","*-male-bubaluscebuensis-04",
+		"*-female-bubaluscebuensis-01","*-female-bubaluscebuensis-02","*-female-bubaluscebuensis-03","*-female-bubaluscebuensis-04",
+		"*-male-bubalusdepressicornis-01","*-male-bubalusdepressicornis-02","*-male-bubalusdepressicornis-03","*-male-bubalusdepressicornis-04",
+		"*-female-bubalusdepressicornis-01","*-female-bubalusdepressicornis-02","*-female-bubalusdepressicornis-03","*-female-bubalusdepressicornis-04",
+		"*-male-bubalusgrovesi-01","*-male-bubalusgrovesi-02","*-male-bubalusgrovesi-03","*-male-bubalusgrovesi-04",
+		"*-female-bubalusgrovesi-01","*-female-bubalusgrovesi-02","*-female-bubalusgrovesi-03","*-female-bubalusgrovesi-04",
+		"*-male-bubalusmephistopheles-01","*-male-bubalusmephistopheles-02","*-male-bubalusmephistopheles-03","*-male-bubalusmephistopheles-04",
+		"*-female-bubalusmephistopheles-01","*-female-bubalusmephistopheles-02","*-female-bubalusmephistopheles-03","*-female-bubalusmephistopheles-04",
+		"*-male-bubalusmindorensis-01","*-male-bubalusmindorensis-02","*-male-bubalusmindorensis-03","*-male-bubalusmindorensis-04","*-male-bubalusmindorensis-05",
+		"*-female-bubalusmindorensis-01","*-female-bubalusmindorensis-02","*-female-bubalusmindorensis-03","*-female-bubalusmindorensis-04",
+		"*-male-bubalusmurrensis-01","*-male-bubalusmurrensis-02","*-male-bubalusmurrensis-03","*-male-bubalusmurrensis-04","*-male-bubalusmurrensis-05","*-male-bubalusmurrensis-06",
+		"*-female-bubalusmurrensis-01","*-female-bubalusmurrensis-02","*-female-bubalusmurrensis-03","*-female-bubalusmurrensis-04","*-female-bubalusmurrensis-05",
+		"*-male-bubalusquarlesi-01","*-male-bubalusquarlesi-02","*-male-bubalusquarlesi-03","*-male-bubalusquarlesi-04",
+		"*-female-bubalusquarlesi-01","*-female-bubalusquarlesi-02","*-female-bubalusquarlesi-03","*-female-bubalusquarlesi-04",
+		"*-male-pseudoryxnghetinhensis-01","*-male-pseudoryxnghetinhensis-02","*-male-pseudoryxnghetinhensis-03","*-male-pseudoryxnghetinhensis-04","*-male-pseudoryxnghetinhensis-05",
+		"*-female-pseudoryxnghetinhensis-01","*-female-pseudoryxnghetinhensis-02","*-female-pseudoryxnghetinhensis-03","*-female-pseudoryxnghetinhensis-04","*-female-pseudoryxnghetinhensis-05",
+		"*-male-syncerusantiquus-01","*-male-syncerusantiquus-02","*-male-syncerusantiquus-03","*-male-syncerusantiquus-04","*-male-syncerusantiquus-05","*-male-syncerusantiquus-06","*-male-syncerusantiquus-07",
+		"*-female-syncerusantiquus-01","*-female-syncerusantiquus-02","*-female-syncerusantiquus-03","*-female-syncerusantiquus-04",
+		"*-male-synceruscaffer-01","*-male-synceruscaffer-02","*-male-synceruscaffer-03","*-male-synceruscaffer-04","*-male-synceruscaffer-05","*-male-synceruscaffer-06","*-male-synceruscaffer-07",
+		"*-female-synceruscaffer-01","*-female-synceruscaffer-02","*-female-synceruscaffer-03","*-female-synceruscaffer-04",
+		"*-male-syncerusnanus-01","*-male-syncerusnanus-02","*-male-syncerusnanus-03","*-male-syncerusnanus-04","*-male-syncerusnanus-05",
+		"*-female-syncerusnanus-01","*-female-syncerusnanus-02","*-female-syncerusnanus-03","*-female-syncerusnanus-04",
+		"*-male-taurotragusderbianus-01","*-male-taurotragusderbianus-02","*-male-taurotragusderbianus-03","*-male-taurotragusderbianus-04","*-male-taurotragusderbianus-05","*-male-taurotragusderbianus-06",
+		"*-female-taurotragusderbianus-01","*-female-taurotragusderbianus-02","*-female-taurotragusderbianus-03","*-female-taurotragusderbianus-04",
+		"*-male-taurotragusoryx-01","*-male-taurotragusoryx-02","*-male-taurotragusoryx-03","*-male-taurotragusoryx-04","*-male-taurotragusoryx-05",
+		"*-female-taurotragusoryx-01","*-female-taurotragusoryx-02","*-female-taurotragusoryx-03","*-female-taurotragusoryx-04","*-female-taurotragusoryx-05",
+		"*-male-tetracerusquadricornis-01","*-male-tetracerusquadricornis-02","*-male-tetracerusquadricornis-03",
+		"*-male-tragelaphusangasii-01","*-male-tragelaphusangasii-02","*-male-tragelaphusangasii-03","*-male-tragelaphusangasii-04","*-male-tragelaphusangasii-05",
+		"*-male-tragelaphusbuxtoni-01","*-male-tragelaphusbuxtoni-02","*-male-tragelaphusbuxtoni-03","*-male-tragelaphusbuxtoni-04","*-male-tragelaphusbuxtoni-05","*-male-tragelaphusbuxtoni-06","*-male-tragelaphusbuxtoni-07",
+		"*-male-tragelaphuseurycerus-01","*-male-tragelaphuseurycerus-02","*-male-tragelaphuseurycerus-03","*-male-tragelaphuseurycerus-04","*-male-tragelaphuseurycerus-05","*-male-tragelaphuseurycerus-06","*-male-tragelaphuseurycerus-07",
+		"*-female-tragelaphuseurycerus-01","*-female-tragelaphuseurycerus-02","*-female-tragelaphuseurycerus-03","*-female-tragelaphuseurycerus-04","*-female-tragelaphuseurycerus-05",
+		"*-male-tragelaphusimberbis-01","*-male-tragelaphusimberbis-02","*-male-tragelaphusimberbis-03","*-male-tragelaphusimberbis-04","*-male-tragelaphusimberbis-05","*-male-tragelaphusimberbis-06","*-male-tragelaphusimberbis-07","*-male-tragelaphusimberbis-08","*-male-tragelaphusimberbis-09",
+		"*-male-tragelaphusscriptus-01","*-male-tragelaphusscriptus-02","*-male-tragelaphusscriptus-03","*-male-tragelaphusscriptus-04","*-male-tragelaphusscriptus-05",
+		"*-male-tragelaphusspekii-01","*-male-tragelaphusspekii-02","*-male-tragelaphusspekii-03","*-male-tragelaphusspekii-04","*-male-tragelaphusspekii-05","*-male-tragelaphusspekii-06","*-male-tragelaphusspekii-07",
+		"*-male-tragelaphusstrepsiceros-01","*-male-tragelaphusstrepsiceros-02","*-male-tragelaphusstrepsiceros-03","*-male-tragelaphusstrepsiceros-04","*-male-tragelaphusstrepsiceros-05","*-male-tragelaphusstrepsiceros-06","*-male-tragelaphusstrepsiceros-07","*-male-tragelaphusstrepsiceros-08","*-male-tragelaphusstrepsiceros-09",
+		"*-male-tragelaphussylvaticus-01","*-male-tragelaphussylvaticus-02","*-male-tragelaphussylvaticus-03","*-male-tragelaphussylvaticus-04","*-male-tragelaphussylvaticus-05",
+		"*-00"
+	],
+  "attributes": {
+    "handbook": {
+      "groupBy": [ "headmount-*" ]
+    },
+		"antlerMountableByType": {
+			"*": true
+		},
+		"onAntlerMountTransformByType": {
+			"*-male-boselaphustragocamelus-*": {"translation": { "x": -0.9, "y": 0, "z": 0 },"rotation": { "x": 0, "y": 180, "z": 0 },"origin": { "x": 1, "y": 0.5, "z": 0.5 },"scale": 1.03},
+			"*-baby-bubalusarnee-*": {"translation": { "x": -0.9, "y": 0, "z": 0 },"rotation": { "x": 0, "y": 180, "z": 0 },"origin": { "x": 1, "y": 0.5, "z": 0.5 },"scale": 1.05},"*-female-bubalusarnee-*": {"translation": { "x": -0.9, "y": 0, "z": 0 },"rotation": { "x": 0, "y": 180, "z": 0 },"origin": { "x": 1, "y": 0.5, "z": 0.5 },"scale": 1.05},"*-male-bubalusarnee-*": {"translation": { "x": -0.9, "y": 0, "z": 0 },"rotation": { "x": 0, "y": 180, "z": 0 },"origin": { "x": 1, "y": 0.5, "z": 0.5 },"scale": 1.05},
+			"*-baby-bubalusbrevicornis-*": {"translation": { "x": -0.9, "y": 0, "z": 0 },"rotation": { "x": 0, "y": 180, "z": 0 },"origin": { "x": 1, "y": 0.5, "z": 0.5 },"scale": 0.95},"*-female-bubalusbrevicornis-*": {"translation": { "x": -0.9, "y": 0, "z": 0 },"rotation": { "x": 0, "y": 180, "z": 0 },"origin": { "x": 1, "y": 0.5, "z": 0.5 },"scale": 0.95},
+			"*-female-bubalusbubalis-*": {"translation": { "x": -0.9, "y": 0, "z": 0 },"rotation": { "x": 0, "y": 180, "z": 0 },"origin": { "x": 1, "y": 0.5, "z": 0.5 },"scale": 0.95},
+			"*-baby-bubaluscebuensis-*": {"translation": { "x": -0.9, "y": 0, "z": 0 },"rotation": { "x": 0, "y": 180, "z": 0 },"origin": { "x": 1, "y": 0.5, "z": 0.5 },"scale": 1.05},"*-male-bubaluscebuensis-*": {"translation": { "x": -0.9, "y": 0, "z": 0 },"rotation": { "x": 0, "y": 180, "z": 0 },"origin": { "x": 1, "y": 0.5, "z": 0.5 },"scale": 1.05},
+			"*-baby-bubalusdepressicornis-*": {"translation": { "x": -0.9, "y": 0, "z": 0 },"rotation": { "x": 0, "y": 180, "z": 0 },"origin": { "x": 1, "y": 0.5, "z": 0.5 },"scale": 0.95},"*-female-bubalusdepressicornis-*": {"translation": { "x": -0.9, "y": 0, "z": 0 },"rotation": { "x": 0, "y": 180, "z": 0 },"origin": { "x": 1, "y": 0.5, "z": 0.5 },"scale": 0.95},
+			"*-female-bubalusgrovesi-*": {"translation": { "x": -0.9, "y": 0, "z": 0 },"rotation": { "x": 0, "y": 180, "z": 0 },"origin": { "x": 1, "y": 0.5, "z": 0.5 },"scale": 0.95},
+			"*-female-bubalusmephistopheles-*": {"translation": { "x": -0.9, "y": 0, "z": 0 },"rotation": { "x": 0, "y": 180, "z": 0 },"origin": { "x": 1, "y": 0.5, "z": 0.5 },"scale": 0.95},
+			"*-male-bubalusmindorensis-*": {"translation": { "x": -0.9, "y": 0, "z": 0 },"rotation": { "x": 0, "y": 180, "z": 0 },"origin": { "x": 1, "y": 0.5, "z": 0.5 },"scale": 1.05},
+			"*-female-bubalusmurrensis-*": {"translation": { "x": -0.9, "y": 0, "z": 0 },"rotation": { "x": 0, "y": 180, "z": 0 },"origin": { "x": 1, "y": 0.5, "z": 0.5 },"scale": 0.97},"*-male-bubalusmurrensis-*": {"translation": { "x": -0.9, "y": 0, "z": 0 },"rotation": { "x": 0, "y": 180, "z": 0 },"origin": { "x": 1, "y": 0.5, "z": 0.5 },"scale": 1.03},
+			"*-female-bubalusquarlesi-*": {"translation": { "x": -0.9, "y": 0, "z": 0 },"rotation": { "x": 0, "y": 180, "z": 0 },"origin": { "x": 1, "y": 0.5, "z": 0.5 },"scale": 0.95},
+			"*-female-pseudoryxnghetinhensis-*": {"translation": { "x": -0.9, "y": 0, "z": 0 },"rotation": { "x": 0, "y": 180, "z": 0 },"origin": { "x": 1, "y": 0.5, "z": 0.5 },"scale": 0.95},
+			"*-baby-syncerusantiquus-*": {"translation": { "x": -0.9, "y": 0, "z": 0 },"rotation": { "x": 0, "y": 180, "z": 0 },"origin": { "x": 1, "y": 0.5, "z": 0.5 },"scale": 1.05},"*-female-syncerusantiquus-*": {"translation": { "x": -0.9, "y": 0, "z": 0 },"rotation": { "x": 0, "y": 180, "z": 0 },"origin": { "x": 1, "y": 0.5, "z": 0.5 },"scale": 1.05},
+			"*-male-taurotragusderbianus-*": {"translation": { "x": -0.9, "y": 0, "z": 0 },"rotation": { "x": 0, "y": 180, "z": 0 },"origin": { "x": 1, "y": 0.5, "z": 0.5 },"scale": 0.95},
+			"*-male-taurotragusoryx-*": {"translation": { "x": -0.9, "y": 0, "z": 0 },"rotation": { "x": 0, "y": 180, "z": 0 },"origin": { "x": 1, "y": 0.5, "z": 0.5 },"scale": 1.05},
+			"*-female-tetracerusquadricornis-*": {"translation": { "x": -0.9, "y": 0, "z": 0 },"rotation": { "x": 0, "y": 180, "z": 0 },"origin": { "x": 1, "y": 0.5, "z": 0.5 },"scale": 0.95},
+			"*-baby-tragelaphusangasii-*": {"translation": { "x": -0.9, "y": 0, "z": 0 },"rotation": { "x": 0, "y": 180, "z": 0 },"origin": { "x": 1, "y": 0.5, "z": 0.5 },"scale": 0.95},"*-male-tragelaphusangasii-*": {"translation": { "x": -0.9, "y": 0, "z": 0 },"rotation": { "x": 0, "y": 180, "z": 0 },"origin": { "x": 1, "y": 0.5, "z": 0.5 },"scale": 0.95},
+			"*-female-tragelaphusbuxtoni-*": {"translation": { "x": -0.9, "y": 0, "z": 0 },"rotation": { "x": 0, "y": 180, "z": 0 },"origin": { "x": 1, "y": 0.5, "z": 0.5 },"scale": 1.05},
+			"*-baby-tragelaphusimberbis-*": {"translation": { "x": -0.9, "y": 0, "z": 0 },"rotation": { "x": 0, "y": 180, "z": 0 },"origin": { "x": 1, "y": 0.5, "z": 0.5 },"scale": 0.95},"*-female-tragelaphusimberbis-*": {"translation": { "x": -0.9, "y": 0, "z": 0 },"rotation": { "x": 0, "y": 180, "z": 0 },"origin": { "x": 1, "y": 0.5, "z": 0.5 },"scale": 0.95},
+			"*-baby-tragelaphusscriptus-*": {"translation": { "x": -0.9, "y": 0, "z": 0 },"rotation": { "x": 0, "y": 180, "z": 0 },"origin": { "x": 1, "y": 0.5, "z": 0.5 },"scale": 0.9},"*-female-tragelaphusscriptus-*": {"translation": { "x": -0.9, "y": 0, "z": 0 },"rotation": { "x": 0, "y": 180, "z": 0 },"origin": { "x": 1, "y": 0.5, "z": 0.5 },"scale": 0.95},"*-male-tragelaphusscriptus-*": {"translation": { "x": -0.9, "y": 0, "z": 0 },"rotation": { "x": 0, "y": 180, "z": 0 },"origin": { "x": 1, "y": 0.5, "z": 0.5 }, "scale": 1.05},
+			"*-baby-tragelaphussylvaticus-*": {"translation": { "x": -0.9, "y": 0, "z": 0 },"rotation": { "x": 0, "y": 180, "z": 0 },"origin": { "x": 1, "y": 0.5, "z": 0.5 },"scale": 0.9},"*-female-tragelaphussylvaticus-*": {"translation": { "x": -0.9, "y": 0, "z": 0 },"rotation": { "x": 0, "y": 180, "z": 0 },"origin": { "x": 1, "y": 0.5, "z": 0.5 },"scale": 0.95},"*-male-tragelaphussylvaticus-*": {"translation": { "x": -0.9, "y": 0, "z": 0 },"rotation": { "x": 0, "y": 180, "z": 0 },"origin": { "x": 1, "y": 0.5, "z": 0.5 }, "scale": 1.05},	
+			"*": {"translation": { "x": -0.9, "y": 0, "z": 0 },"rotation": { "x": 0, "y": 180, "z": 0 },"origin": { "x": 1, "y": 0.5, "z": 0.5 }}			
+		}
+  },
+  "shapebytype": {
+    "*": {"base": "item/bovinae/{species}/headmount-{type}-{size}"}
+  },
+  "creativeinventory": {"general": [ "*" ], "decorative": [ "*" ]
+  },
+  "texturesByType": {
+    "*-baby-*": {"skin": {"base": "entity/bovinae/{species}-baby"}},
+    "*-tetracerusquadricornis-*": {"skin": {"base": "entity/bovinae/{species}-adult"}},
+    "*-female-*": {"skin": {"base": "entity/bovinae/{species}-female"}},
+    "*-male-*": {"skin": {"base": "entity/bovinae/{species}-male"}}
+  },
+  "combustibleProps": {
+    "burnTemperature": 400,
+    "burnDuration": 10
+  },
+  "sounds": {
+    "place": "game:block/cloth",
+    "walk": "game:walk/cloth"
+  },
+  "guiTransformByType": {
+		"*-baby-tetracerus*": {
+			"rotate": true,
+			"translation": { "x": 1, "y": -1, "z": 0 },
+			"rotation": { "x": -11, "y": -52, "z": -180 },
+			"origin": { "x": 0.9, "y": 0.7, "z": 0.5 },
+			"scale": 5.2
+		},
+		"*-baby-tragelaphus*": {
+			"rotate": true,
+			"translation": { "x": 1, "y": -1, "z": 0 },
+			"rotation": { "x": -11, "y": -52, "z": -180 },
+			"origin": { "x": 0.9, "y": 0.7, "z": 0.5 },
+			"scale": 2.8
+		},
+		"*-baby-*": {
+			"rotate": true,
+			"translation": { "x": 1, "y": -1, "z": 0 },
+			"rotation": { "x": -11, "y": -52, "z": -180 },
+			"origin": { "x": 0.9, "y": 0.7, "z": 0.5 },
+			"scale": 2.8
+		},		
+		"*-bos*": {
+			"rotate": true,
+			"translation": { "x": 3, "y": 0, "z": 0 },
+			"rotation": { "x": -11, "y": -52, "z": -180 },
+			"origin": { "x": 0.9, "y": 0.7, "z": 0.5 },
+			"scale": 1.8
+		},
+		"*-tetracerus*": {
+			"rotate": true,
+			"translation": { "x": 3, "y": 0, "z": 0 },
+			"rotation": { "x": -11, "y": -52, "z": -180 },
+			"origin": { "x": 0.9, "y": 0.7, "z": 0.5 },
+			"scale": 3
+		},
+		"*-tragelaphus*": {
+			"rotate": true,
+			"translation": { "x": 3, "y": 0, "z": 0 },
+			"rotation": { "x": -11, "y": -52, "z": -180 },
+			"origin": { "x": 0.9, "y": 0.7, "z": 0.5 },
+			"scale": 2.4
+		},
+		"*": {
+			"rotate": true,
+			"translation": { "x": 1, "y": -1, "z": 0 },
+			"rotation": { "x": -11, "y": -52, "z": -180 },
+			"origin": { "x": 0.9, "y": 0.7, "z": 0.5 },
+			"scale": 2.0
+		}			
+  },
+  "groundTransform": {
+    "translation": {"x": 0.5,"y": 0,"z": 0},
+    "rotation": {"x": 0,"y": 135,"z": 0},
+    "origin": {"x": 0.5,"y": -0.02,"z": 0.5},
+    "scale": 1
+  },
+  "tpHandTransform": {
+    "translation": {"x": -0.55,"y": -0.6,"z": -0.15},
+    "rotation": {"x": 0,"y": 0,"z": 0},
+    "origin": {"x": 0.5,"y": 0.5,"z": 0.1},
+    "scale": 1.0
+  },
+  "fpHandTransform": {
+    "rotation": {"x": 0,"y": 0,"z": 0},
+    "origin": {"x": 0.5,"y": -1,"z": 1.5}
+  },
+  "materialDensity": 200
+}

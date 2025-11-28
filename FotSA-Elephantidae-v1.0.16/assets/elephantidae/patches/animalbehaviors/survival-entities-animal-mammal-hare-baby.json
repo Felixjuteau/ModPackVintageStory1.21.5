@@ -1,0 +1,9 @@
+[
+  {
+    "op": "addmerge",
+    "path": "/server/behaviors/9/aitasks/0/entityCodes/-",
+    "value": "elephantidae-*",
+    "file": "game:entities/animal/mammal/hare-baby.json",
+    "side": "Server"
+  }
+]

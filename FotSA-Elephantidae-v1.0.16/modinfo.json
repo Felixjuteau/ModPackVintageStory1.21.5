@@ -1,0 +1,9 @@
+{
+  "type": "content",
+  "modid": "elephantidae",
+  "name": "Fauna of the Stone Age: Elephantidae",
+  "authors": [ "Tenth Architect" ],
+  "description": "A collection of elephants from the Holocene.",
+  "version": "1.0.16",
+  "side": "Universal"
+}

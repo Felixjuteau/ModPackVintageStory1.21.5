@@ -1,0 +1,9 @@
+[
+  {
+    "op": "addmerge",
+    "path": "/server/behaviors/11/aitasks/0/entityCodes/-",
+    "value": "bovinae-*",
+    "file": "game:entities/animal/mammal/hyena-baby.json",
+    "side": "Server"
+  }
+]

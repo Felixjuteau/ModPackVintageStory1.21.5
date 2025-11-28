@@ -1,0 +1,27 @@
+{
+	"code": "bovinae",
+	"inheritFrom": "entities/animal/mammal/hooved/bovinae-tamed",
+	"tagsByType": {"*-bubalusarnee-*":["animal", "huntable", "adult","domesticated", "semitamed", "habitat-land"],"*":["animal", "huntable", "adult", "semitamed", "habitat-land"]},
+	"variantgroups": [
+		{"code": "age","states": [ "adult"]},
+		{"code": "gender","states": [ "female","male"]},
+		{"code": "type","states": [ "bosprimigeniusprimigenius","bubalusarnee","bubalusbubalis"]},
+		{"code": "behavior","states": ["semitamed"]}
+	],
+	"behaviorConfigs": {
+		"selectionboxes": {
+			"selectionBoxes": ["HeadAP", "MidAP"]
+		},		
+		"rideableaccessories": {
+			"wearableSlots": [
+				{ "code": "head", "forCategoryCodes": ["bridle"], "attachmentPointCode": "HeadAP" }, 
+				{ "code": "middleback", "forCategoryCodes": ["saddle"], "attachmentPointCode": "MidAP" }
+			]
+		},
+		"rideable": {
+			"saddleBreaksRequired": { "avg": 20, "var": 5 }, 
+			"saddleBreakDayInterval": 1,
+			"tamedEntityCode": "bovinae-{age}-{gender}-{type}-tamed"
+		}
+	}
+}
